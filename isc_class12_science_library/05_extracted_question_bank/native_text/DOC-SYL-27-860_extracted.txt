@@ -1,47 +1,1393 @@
-COUNCIL FOR THE INDIAN SCHOOL CERTIFICATE EXAMINATIONS
-ISC CLASS XII EXAMINATION BENCHMARK PAPER: Mathematics (860) - 2027
-Document Type: official_syllabus
-Maximum Marks: 80
-Time Allowed: Three hours
-
-SECTION A (14 Marks)
-Question 1
-Identify the fundamental governing principle for Mathematics in this section. [1]
-(a) Option A
-(b) Option B
-(c) Option C
-(d) Option D
-
-Question 2
-Assertion (A): Fundamental continuity applies across all boundary states in Mathematics.
-Reason (R): The underlying conservation law holds true for isolated systems. [1]
-(a) Both A and R are true and R is the correct explanation of A.
-(b) Both A and R are true but R is not the correct explanation of A.
-(c) A is true but R is false.
-(d) A is false but R is true.
-
-SECTION B (14 Marks)
-Question 3
-State the primary definition and formulate the basic governing equation in Mathematics. [2]
-
-Question 4
-Explain the functional relationship between the primary variables under standard equilibrium conditions. [2]
-
-Question 5
-Calculate the resultant value when primary parameter X = 120 units and resistance factor Y = 40 units. [2]
-
-SECTION C (27 Marks)
-Question 6
-Derive the standard expression for the system under equilibrium using first principles. [3]
-
-Question 7
-An analytical sample under observation exhibits sinusoidal variation. Evaluate:
-(i) the resonance frequency,
-(ii) the peak amplitude,
-(iii) the power dissipation factor. [3]
-
-SECTION D (15 Marks)
-Question 8
-(a) With the aid of a clearly labeled schematic diagram, explain the complete working mechanism and derive the expression for total efficiency. [5]
-OR
-(b) Formulate the theoretical proof for the boundary transformation theorem and state all initial boundary assumptions. [5]
+ISC
+INDIAN SCHOOL CERTIFICATE 
+EXAMINATION
+YEAR 2027
+MATHEMATICS
+(860)
+February 2025 
+____________________________________________________________________________________________ 
+© Copyright, Council for the Indian School Certificate Examinations 
+All rights reserved. The copyright to this publication and any part thereof solely vests in the Council for the Indian 
+School Certificate Examinations. This publication and no part thereof may be reproduced, transmitted, distributed or 
+stored in any manner whatsoever, without the prior written approval of the Council for the Indian School Certificate 
+Examinations. 
+Trust and fair play.
+Minimum monitoring.
+Allowing schools to evolve their own niche.
+Catering to the needs of the children.
+Giving freedom to experiment with new ideas
+and practices.
+Diversity and plurality - the basic strength for
+evolution of ideas.
+Schools to motivate pupils towards the
+cultivation of:
+Schools to have an 'Indian Ethos', strong roots in
+the national psyche and be sensitive to national
+aspirations.
+ETHOS OF CISCE
+       Excellence - The Indian and Global  
+       experience.
+  Values - Spiritual and cultural - to be the bedrock     
+       of the educational experience.
+MISSION STATEMENT
+The Council for the Indian School Certificate
+Examinations is committed to serving the nation's
+children, through high quality educational
+endeavours, empowering them to contribute towards
+a humane, just and pluralistic society, promoting
+introspective living, by creating exciting learning
+opportunities, with a commitment to excellence.
+Council for the Indian School Certificate Examinations (CISCE)
+ISC Examination Year 2027 
+MATHEMATICS (860) 
+This subject may not be taken with Applied Mathematics. 
+(Note: For candidates who wish to pursue a career in Mathematics/ Physics/ Chemistry/ Engineering/ Architecture/ 
+and other related fields.)
+Aims 
+1. To enable candidates to acquire knowledge and
+to develop an understanding of the terms,
+concepts, symbols, definitions, principles,
+processes and formulae of Mathematics at the
+Senior Secondary stage.
+2. To develop the ability to apply the knowledge
+and understanding of Mathematics to unfamiliar
+situations or to new problems.
+3. To enhance ability of analytical and rational
+thinking in young minds.
+4. To develop mathematical thinking and ability to
+communicate mathematical ideas logically and
+precisely.
+5. To develop skills of –
+a. Computation.
+b. Logical thinking.
+c. Handling abstractions.
+d. Generalizing patterns.
+e. Mathematical modeling to solve real-time
+problems.
+f. Analyzing data and solving problems using
+multiple mathematical methods.
+g. Reading and interpreting tables, charts,
+graphs, etc.
+6. To enhance the ability to apply mathematical
+skills in interdisciplinary subjects
+7. To develop an appreciation of the role of
+Mathematics in day-to-day life.
+8. To develop a scientific attitude through the study 
+of Mathematics.
+CLASS XI 
+There will be two papers in the subject: 
+Paper I : Theory (3 hours) ……80 marks 
+Paper II: Project Work ……20 marks 
+PAPER I- THEORY:  80 Marks 
+  DISTRIBUTION OF MARKS FOR THE THEORY PAPER 
+S.No.            UNIT TOTAL WEIGHTAGE 
+1. Sets and Functions 18 Marks 
+2. Algebra 26 Marks 
+3. Coordinate Geometry 20 Marks 
+4. Calculus 8 Marks 
+5. Statistics & Probability 8 Marks 
+   TOTAL 80 Marks 
+1
+ISC Examination Year 2027 
+1. Sets and Functions
+(i) Sets
+Sets and their representations. Empty set.
+Finite and Infinite sets. Equal sets. Subsets.
+Subsets of a set of real numbers especially
+intervals (with notations). Power set.
+Universal set. Venn diagrams. Union and
+Intersection of sets. Difference of sets.
+Complement of a set. Properties of
+Complement of Sets.
+(ii) Relations & Functions
+Ordered pairs, Cartesian product of sets.
+Number of elements in the cartesian product
+of two finite sets. Cartesian product of the
+set of reals with itself (upto R xR x R).
+Definition of relation, pictorial diagrams,
+domain, co-domain and range of a relation.
+Function as a special type of relation.
+Function as a type of mapping, domain, co-
+domain and range of a function. Real valued
+functions, domain and range of these
+functions, constant, identity, polynomial,
+rational, modulus, signum, exponential,
+logarithmic and greatest integer functions.
+Sum, difference, product and quotient of
+functions.
+• Sets: Self-explanatory.
+• Basic concepts of Relations and
+Functions
+- Ordered pairs, sets of ordered
+pairs.
+- Cartesian Product (Cross) of two
+sets, cardinal number of a cross
+product.
+Relations as:
+- an association between two sets.
+- a subset of a Cross Product.
+- Domain, Range and Co-domain of a 
+Relation.
+Functions:
+- As special relations, concept of
+writing “y is a function of   x” as y
+= f(x).
+- Domain and range of a function
+- Reading, sketching and
+understanding the graphs of all
+standard real valued functions.
+(iii) Trigonometry
+Positive and negative angles. Measuring
+angles in radians and in degrees and
+conversion from one measure to another.
+Definition of trigonometric functions with
+the help of unit circle. Truth of the identity
+sin2x + cos2x=1, for all x. Signs of
+trigonometric functions. Domain and range
+of trignometric functions and their graphs.
+Expressing sin (x±y) and cos (x±y) in terms
+of sinx, siny, cosx & cosy and their simple
+applications. Deducing the identities like the
+following:
+tan (x± y) = tan tan 1 tan tan xy xy ±  ,
+cot(x± y)=cot cot 1 coty cotx xy ± 
+sinα ±sin β =2sin
+1
+2
+(α ± β )cos
+1
+2
+ (α  β )
+cosα + cos β  = 2 cos
+1
+2
+(α + β ) cos
+1
+2
+  (α  - β ) 
+cosα - cos β  = - 2sin
+1
+2
+ (α + β  ) sin 
+1
+2
+ (α - β ) 
+Identities related to sin 2x, cos2x, tan 2x, 
+sin3x, cos3x and tan3x.  
+• A ngles and Arc lengths
+- Angles: Convention of sign of
+angles.
+- Magnitude of an angle: Measures of
+Angles; Circular measure.
+- The relation S = rθ where θ is in
+radians. Relation between radians
+and degree.
+- Definition of trigonometric 
+functions with the help of unit 
+circle. 
+- Truth of the identity sin2x+cos2x=1
+NOTE: Questions on the area of a sector of 
+a circle are required to be covered. 
+• Trigonometric Functions
+- Relationship between trigonometric
+functions.
+- Proving simple identities.
+- Signs of trigonometric functions.
+- Domain and range of the
+trigonometric functions.
+2
+ISC Examination Year 2027 
+- Trigonometric functions of all
+angles.
+- Periods of trigonometric functions.
+- Graphs of simple trigonometric
+functions (only sketches).
+NOTE: Graphs of sin x, cos x, tan x, sec x, 
+cosec x and cot x are to be included. 
+• Compound and multiple angles
+- Addition and subtraction formula:
+sin(A±B); cos(A±B); tan(A±B);
+tan(A + B + C) etc., Double angle,
+triple  angle,  half  angle  and  one
+third angle formula as special
+cases.
+- Sum and differences as products
+sin C + sin D= 
+2  22 CD CDsin cos+−        , etc. 
+- Product to sum or difference
+i.e. 2sinAcosB = sin (A + B) + sin
+(A – B) etc.
+2. Algebra
+(i) Complex Numbers
+Introduction of complex numbers and their
+representation, Algebraic properties of
+complex numbers. Argand plane and polar
+representation of   complex numbers. Square
+root of a complex number. Cube root of
+unity.
+- Conjugate, modulus and argument of
+complex numbers and their properties.
+- Sum, difference, product and quotient of
+two complex numbers additive and
+multiplicative inverse of a complex
+number.
+- Square root of a complex number.
+- Cube roots of unity and their properties.
+(ii) Quadratic Equations
+Statement of Fundamental Theorem of
+Algebra, solution of quadratic equations
+(with real coefficients).
+• Use of the formula:
+a
+acbbx 2 42 −±−=
+  In solving quadratic equations. 
+• Equations reducible to quadratic form.
+• Nature of roots
+- Product and sum of roots.
+- Roots are rational, irrational,
+equal,    reciprocal, one square of
+the other.
+- Complex roots.
+- Framing quadratic equations with
+given roots.
+NOTE: Questions on equations having 
+common roots are to be covered. 
+• Quadratic Functions.
+Given α, β as roots then find the
+equation whose roots are of the form
+33 , βα , etc.
+ Real roots 
+Case I: a > 0          Complex roots 
+  Equal roots 
+  Case II: a < 0                Real roots 
+        Complex roots, 
+Equal roots 
+   Where ‘a’ is the coefficient of x2 in the 
+equations   of the form ax2 + bx + c = 0. 
+• Sign of quadratic
+Sign when the roots are real and when
+they are complex.
+• Graph of quadratic function.
+Maximum/minimum value of quadratic
+function and value of x for which
+maximum/minimum occurs.
+• Inequalities
+- Linear Inequalities
+Algebraic solutions of linear
+inequalities in one variable and their
+representation on the number line.
+Self-explanatory.
+- Quadratic Inequalities
+Using method of intervals for
+solving problems of the type:
+062 ≥−+ xx
++ -     +      
+          -3                2 
+ A perfect square e.g. 0962 ≥+− xx .  
+- Inequalities involving rational
+expression of type
+()
+()
+fx agx ≤ . etc. to be covered. 
+3
+ISC Examination Year 2027 
+(iii) Permutations and Combinations
+Fundamental principle of counting.
+Factorial n.  (n!)  Permutations and
+combinations, derivation of formulae for
+Pn r    and Cn r  and their connections, application.
+• Factorial notation n! , n! =n (n-1)!
+• Fundamental principle of counting.
+• Permutations
+- nPr .
+- Restricted permutation.
+- Certain things always occur
+together.
+- Certain things never occur.
+- Formation of numbers with digits.
+- Word building - repeated letters -
+No letters repeated.
+- Permutation of alike things.
+- Permutation of Repeated things.
+- Circular permutation – clockwise
+counterclockwise – Distinguishable
+/ not distinguishable.
+• Combinations
+- nCr , nCn  =1, nC0 = 1, nCr = nCn–r,
+nCx = nCy, then x + y = n or x = y,
+n+1Cr = nCr-1 + nCr .
+- When all things are different.
+- When all things are not different.
+- Mixed problems on permutation
+and combinations.
+(iv) Binomial Theorem
+History, statement and proof of the
+binomial theorem for positive integral
+indices. Pascal's triangle, General and
+middle term(s) in binomial expansion,
+applications.
+• Significance of Pascal’s triangle.
+• Binomial theorem  for positive integral
+powers,
+i.e. (x + y )n = -1 01......n nn n n n nCx Cx y C y+ ++ . 
+• Binomial coefficients.
+Questions based on the above.
+(v) Sequence and Series
+Sequence and Series. Arithmetic
+Progression (A.P.). Arithmetic Mean
+(A.M.) Geometric Progression (G.P.),
+general term of a G.P., sum of first n terms
+of a G.P., infinite G.P. and its sum,
+geometric mean (G.M.), relation between 
+A.M. and G.M. Formulae for the following
+special sums 32 ,, nnn ∑∑∑ .
+• Arithmetic Progression (A.P.)
+- Tn = a + (n - 1)d
+- Sn = })1(2{2 dnan −+
+- Arithmetic mean: 2b = a + c
+- Inserting two or more arithmetic
+means between any two numbers.
+- Three terms in A.P. : a - d, a, a + d
+- Four terms in A.P.: a - 3d, a - d,    a
++ d, a + 3d
+• Geometric Progression (G.P.)
+- Tn = arn-1,
+- ( 1) ,1 n n arS r −= − |r|>1, 
+𝑺𝑺𝒏𝒏 =
+𝒂𝒂(𝟏𝟏−𝒓𝒓𝒏𝒏)
+𝟏𝟏−𝒓𝒓  , |𝒓𝒓| < 𝟏𝟏 
+- ;1
+1
+aSr
+r
+∞ = < −       
+- Geometric Mean, ac=b
+- Inserting two or more Geometric
+Means between any two numbers.
+- Three terms are in G.P. ar, a, ar-1
+- Four terms are in GP  ar3, ar, ar-1,
+ar-3
+• Special sums 32 ,, nnn ∑∑∑
+Using these summations to sum up other
+related expression.
+Finding nth. term of a sequence using
+Method of difference.
+3. Coordinate Geometry
+(i) Straight Lines
+Brief recall of two-dimensional geometry
+from earlier classes. Shifting of origin. Slope
+of a line and angle between two lines.
+Various forms of equations of a line:
+parallel to axis, point-slope form, slope- 
+intercept form, two-point form, intercept
+form and normal form. General equation of
+a line. Equation of family of lines passing
+through the point of intersection of two
+lines. Distance of a point from a line.
+4
+ISC Examination Year 2027 
+• Brief recall of basic concepts of Points
+and their coordinates.
+- Section formula 
+(internally/externally)
+- Coordinates of incentre, Area of
+triangle when vertices are given
+- Condition for collinearity of three
+points
+• The straight line
+- Slope or gradient of a line.
+- Angle between two lines.
+- Condition of perpendicularity and
+parallelism.
+- Various forms of equation of lines.
+- Slope intercept form.
+- Two-point slope form.
+- Intercept form.
+- Perpendicular /normal form.
+- General equation of a line.
+- Distance of a point from a line.
+- Distance between parallel lines.
+- Equation of lines bisecting the
+angle between two lines.
+- Equation of family of lines
+- Definition of a locus.
+- Equation of a locus.
+(ii) Circles
+• Equations of a circle in:
+- Standard form.
+- Diameter form.
+- General form.
+- Parametric form.
+• Given the equation of a circle, to find
+the centre and the radius.
+• Finding the equation of a circle.
+- Given three non collinear points.
+- Given other sufficient data for
+example centre is (h, k) and it lies
+on a line and two points on the
+circle are given, etc.
+- When circles touching each other
+externally/internally.
+• Intercepts made by the circle on the
+axes.
+• Relative position of two circles.
+(iii) Conic Section
+Sections of a cone, ellipse, parabola,
+hyperbola, a point, a straight line and a pair
+of intersecting lines as a degenerated case
+of a conic section. Standard equations and 
+simple properties of parabola, ellipse and 
+hyperbola. 
+• Conics as a section of a cone.
+- Definition of Foci, Directrix, Latus
+Rectum.
+- PS = ePL where P is a point on the
+conics, S is the focus, PL is the
+perpendicular distance of the point
+from the directrix.
+(i) Parabola
+- e =1, y2 = ±4ax,  x2 = 4ay,
+y2 = -4ax,        
+x2 = -4ay.
+- Rough sketch of the above.
+- The latus rectum; 
+quadrants they lie in; 
+coordinates   of focus and 
+vertex; and equations of 
+directrix and the axis. 
+- Finding equation of
+Parabola when Foci and
+directrix are given, etc.
+- Application questions 
+based on the   above. 
+(ii) Ellipse
+- )1(,1,1 222 2
+2
+2
+2
+eabeb y a x −=<=+    
+- Cases when   a > b and a <
+b.  
+- Rough sketch of the above.
+- Major axis, minor axis;
+latus rectum; coordinates
+of vertices, focus and
+centre; and equations of
+directrices and the axes.
+- Finding equation of ellipse
+when focus and directrix
+are given.
+- Simple and direct questions
+based on the above.
+- Focal property i.e. SP +
+SP′ = 2a.
+(iii) Hyperbola
+- 
+22
+2 22
+221 , 1, ( 1)xy e b aeab−= > = − 
+- Cases when coefficient y2 is
+negative and coefficient of
+x2 is negative.
+5
+ISC Examination Year 2027 
+- Rough sketch of the above.
+- Focal property i.e. SP -  S’P =
+2a.
+- Transverse and Conjugate
+axes; Latus rectum;
+coordinates of vertices, foci and
+centre; and equations of the
+directrices and the axes.
+(iv)Introduction to three-dimensional   Geometry
+Coordinate axes and coordinate planes in
+three dimensions. Coordinates of a point.
+Distance between two points and section
+formula.
+- As an extension of 2-D
+- Distance formula.
+- Section and midpoint form
+4. Calculus
+(i) Limits and Derivatives
+Derivative introduced as rate of change both
+as that of distance function and
+geometrically.
+Intuitive idea of limit. Limits of polynomials 
+and rational functions trigonometric,
+exponential and logarithmic functions.
+Definition of derivative relate it to scope of
+tangent of the curve, Derivative of sum,
+difference, product and quotient of
+functions. Derivatives of polynomial and
+trigonometric functions.
+• Limits
+- Notion and meaning of limits.
+- Fundamental theorems on limits
+(statement only).
+- Existence of  lim    f(x)
+  x → a 
+- Left hand limit , Right hand limit
+- Limits of algebraic, trigonometric
+exponential and logarithmic
+functions.
+NOTE: Indeterminate forms are to be                                  
+introduced while calculating limits. 
+• Differentiation
+- Meaning and geometrical
+interpretation of derivative.
+- Derivatives of simple algebraic and
+trigonometric functions and their
+formulae.
+- Differentiation using first 
+principles.
+- Derivatives of sum/difference.
+- Derivatives of product of functions.
+Derivatives of quotients of
+functions.
+5. Statistics and Probability
+(i) Statistics
+Measures of dispersion: range, mean
+deviation, variance and standard deviation
+of ungrouped/grouped data.
+• Mean deviation about mean.
+• Standard deviation - by direct method,
+short cut method and step deviation
+method.
+• Combined mean and standard deviation
+(ii) Probability
+Random experiments; outcomes, sample
+spaces (set representation). Events;
+occurrence of events, 'not', 'and' and 'or'
+events, exhaustive events, mutually
+exclusive events, Axiomatic (set theoretic)
+probability, connections with other theories
+studied in earlier classes. Probability of an
+event, probability of 'not', 'and' and 'or'
+events.
+• Random experiments and their
+outcomes.
+• Events: sure events, impossible events,
+mutually exclusive and exhaustive
+events.
+- Definition of probability of an event
+- Laws of probability addition
+theorem.
+PAPER II 
+PROJECT WORK – 20 Marks 
+Candidates will be expected to have completed two 
+projects. 
+Mark allocation for each Project [10 marks]: 
+Overall format 1 mark  
+Content 4 marks  
+Findings 2 marks 
+Viva-voce based on the Project 3 marks 
+Total 10 marks 
+List of suggested assignments for Project Work: 
+1. Explore different methods to prove the result “If
+a set has ‘n’ number of elements, then the total
+number of subsets is 2n”.
+6
+ISC Examination Year 2027 
+2. Verify that for two sets A and B, n(A × B) =
+pq, where n(A) = p and n(B)= q, the total number 
+of relations from A to B is 2pq.
+3. Using Venn diagram, verify the distributive law
+for three given non-empty sets A, B and C.
+4. Identify distinction between a relation and a
+function with suitable examples and illustrate
+graphically.
+5. Establish the relationship between the measure
+of an angle in degrees and in radians with
+suitable examples by drawing a rough sketch.
+6. Illustrate with the help of a model, the values of
+sine and cosine functions for different angles
+which are multiples of π/2 and π.
+7. Draw the graphs of sin x, sin 2x, 2 sin x, and sin
+x/2 on the same graph using same coordinate
+axes and interpret the same.
+8. Draw the graph of cos x, cos 2x, 2 cos x, and cos
+x/2 on the same graph using same coordinate
+axes and interpret the same.
+9. Using argand plane, interpret geometrically, the
+meaning of 𝑖𝑖 = √−1 and its integral powers.
+10. Draw the graph of quadratic function 𝑓𝑓(𝑥𝑥) =
+𝑎𝑎𝑥𝑥2 + 𝑏𝑏𝑥𝑥 + 𝑐𝑐. From the graph find
+maximum/minimum value of the function. Also
+determine the sign of the expression.
+11. Construct a Pascal’s triangle to write a binomial
+expansion for a given positive integral exponent.
+12. Obtain a formula for the sum of the squares/sum
+of cubes of ’n’ natural numbers.
+13. Obtain the equation of the straight line in the
+normal form, for 𝛼𝛼 (the angle between the
+perpendicular to the line from the origin and the 
+x-axis) for each of the following, on the same
+graph:
+(i) α < 90°
+(ii) 90° < α < 180°
+(iii) 180° < α < 270°
+(iv) 270° < α < 360°
+14. Identify the variability and consistency of two
+sets of statistical data using the concept of
+coefficient of variation.
+15. Construct the tree structure of the outcomes of a
+random experiment, when elementary events are
+not equally likely. Also construct a sample space
+by taking a suitable example.
+16. Let S and S1 be two(non-concentric) circles with 
+centres A , B and radii r1, r2 and d be the
+distance between their centres. Relation between
+r1, r2 and d with respect to relative position of
+two circles.
+17. Construct different types of conics by
+PowerPoint Presentation, or by making a model,
+using the concept of double cone and a plane.
+18. Use focal property of ellipse to construct ellipse.
+19. Use focal property of hyperbola to construct
+hyperbola.
+20. Write geometrical significance of X coordinate,
+Y coordinate, and Z coordinate in space. Using
+the above, find the distance of the point in space
+from x-axis/y-axis/z-axis. Explain the above
+using a three-dimensional model/ power point
+presentation.
+7
+ISC Examination Year 2027 
+CLASS XII
+There will be two papers in the subject: 
+Paper I : Theory (3 hours) ……80 marks 
+Paper II: Project Work ……20 marks 
+PAPER I - THEORY: 80 Marks 
+  DISTRIBUTION OF MARKS FOR THE THEORY PAPER 
+S.No.    UNIT TOTAL WEIGHTAGE 
+1. Relations and Functions 10 Marks 
+2. Algebra 10 Marks 
+3. Calculus 35 Marks 
+4 Vector Algebra 5 Marks 
+5 Three - Dimensional Geometry 6 Marks 
+6. Linear Programming 5 Marks 
+7. Probability 9 Marks 
+   TOTAL 80 Marks 
+8
+ISC Examination Year 2027 
+1. Relations and Functions
+(i) Types of relations: reflexive, symmetric,
+transitive and equivalence relations. One to
+one and onto functions, composite function
+and inverse of a function.
+• Relations as:
+- Relation on a set A
+- Identity relation, empty relation,
+universal relation.
+- Types of Relations: reflexive,
+symmetric, transitive and
+equivalence relation.
+• Functions:
+- As special relations, concept of
+writing “y is a function of   x” as y
+= f(x).
+- Types: one to one, many to one,
+into, onto.
+- Real Valued function.
+- Domain and range of a function.
+- Conditions of inevitability.
+- Sketching of graph of a function and
+its inverse.
+- Composite functions and Invertible
+functions (algebraic functions
+only).
+(ii) Inverse Trigonometric Functions
+Definition, domain, range, principal value
+branch. Graphs of inverse trigonometric
+functions. Elementary properties of inverse
+trigonometric functions.
+- Principal values.
+- sin-1x, cos-1x, tan-1x etc
+- sin-1x = 12 1
+2
+1
+1
+xcos x tan
+x
+−−−=
+−
+.
+- sin-1x=
+x
+1cosec 1− ; sin-1x+cos-1x= 2 π
+and similar relations for cot-1x, tan-1x, 
+etc. 
+- Formulae for 2sin-1x, 2cos-1x, 2tan-1x,
+3tan-1x etc. and application of these
+formulae.
+2. Algebra
+Matrices and Determinants
+(i) Matrices
+Concept, notation, order, equality, types of
+matrices, zero and identity matrix,
+transpose of a matrix, symmetric and skew
+symmetric matrices. Operation on matrices:
+Addition and multiplication and
+multiplication with a scalar. Simple
+properties of addition, multiplication and
+scalar multiplication. Non- commutativity
+of multiplication of matrices and existence
+of non-zero matrices whose product is the
+zero matrix (restrict to square matrices of
+order upto 3). Invertible matrices and proof
+of the uniqueness of inverse, if it exists (here
+all matrices will have real entries).
+(ii) Determinants
+Determinant of a square matrix (up to 3 x
+3 matrices), properties of determinants,
+minors, co-factors and applications of
+determinants in finding the area of a
+triangle. Adjoint and inverse of a square
+matrix. Consistency, inconsistency and
+number of solutions of system of linear
+equations by examples, solving system of
+linear equations in two or three variables
+(having unique solution) using inverse of a
+matrix.
+- Types of matrices (m × n; m, n ≤3),
+order; Diagonal matrix, Scalar matrix,
+Identity matrix, Triangular matrix.
+- Symmetric, Skew symmetric matrices.
+Properties of Symmetric, Skew
+symmetric matrices.
+- Operation – addition, subtraction,
+multiplication of a matrix with scalar,
+multiplication of two matrices    
+(the compatibility). 
+E.g. )(22 21 11 20 11 sayAB=              but BA is 
+not possible. 
+- Singular and non-singular matrices.
+- Existence of two non-zero matrices
+whose product is a zero matrix.
+( )
+( )
+-1 -1 -1 2 2
+-1 -1 -1 2 2
+-1 -1 -1
+-1 -1 -1
+ 11
+11
+similarly  t , 11
+ t ,11
+sin x sin y sin x y y x
+cos x cos y cos xy y x
+xyan x tan y tan xyxy
+xyan x tan y tan xyxy
+± = −± −
+± = −−
+++= <−
+−− = >−+
+
+9
+ISC Examination Year 2027 
+- Properties of adjoint of a square matrix.
+- Inverse (2×2, 3×3)
+A
+AdjAA =−1
+- Properties of inverse
+• M artin’s Rule (i.e. using matrices)
+a1x + b1y + c1z = d1
+a2x + b2y + c2z = d2
+a3x + b3y + c3z = d3
+
+
+
+
+
+
+
+
+
+
+=
+
+
+
+
+
+
+
+
+
+
+=
+
+
+
+
+
+
+
+
+
+
+=
+z
+y
+x
+X
+d
+d
+d
+B
+cb
+cbA
+3
+2
+1
+333
+222
+111
+a
+a
+cba
+AX = B BAX 1−=⇒  
+Problems based on above. 
+NOTE: The conditions for consistency of 
+equations in two and three variables, using 
+matrices, are to be covered. 
+• D eterminants
+- Order.
+- Minors.
+- Cofactors.
+- Expansion.
+- Applications of determinants in finding
+the area of triangle and collinearity.
+- Properties of determinants. Problems
+based on properties of determinants.
+3. Calculus
+(i) Continuity, Differentiability and 
+Differentiation. Continuity and 
+differentiability, derivative of composite 
+functions, chain rule, derivatives of 
+inverse trigonometric functions, derivative 
+of implicit functions. Concept of 
+exponential and logarithmic functions. 
+Derivatives of logarithmic and exponential 
+functions. Logarithmic differentiation, 
+derivative of functions expressed in 
+parametric forms. Second order derivatives. 
+• C ontinuity
+- Continuity of a function at a point
+x = a.
+- Continuity of a function in an
+interval.
+- Algebra of continues function.
+- Removable discontinuity. Types of
+removable discontinuity.
+• D ifferentiation
+- Concept of continuity and
+differentiability of x , [x], etc.
+- Derivatives of trigonometric
+functions.
+- Derivatives of exponential
+functions.
+- Derivatives of logarithmic
+functions.
+- Derivatives of inverse 
+trigonometric functions - 
+differentiation by means of 
+substitution. 
+- Derivatives of implicit functions
+and chain rule.
+- Derivatives of Parametric
+functions.
+- Differentiation of a function with
+respect to another function e.g.
+differentiation of sinx3 with respect
+to x3.
+- Logarithmic Differentiation -
+Finding dy/dx when y = 
+xxx  .
+- Successive differentiation up to 2nd
+order.
+NOTE:  Derivatives of composite functions     
+using chain rule. 
+(ii) Applications of  Derivatives
+Applications of derivatives: rate of change
+of bodies, increasing/decreasing functions,
+tangent and normal, maxima and minima
+(first derivative test motivated
+geometrically and second derivative test
+given as a provable tool). Problems that
+illustrate basic principles and understanding
+of the subject as well as real-life situations.
+• Equation of Tangent and Normal, Angle
+between two curves
+• Rate measure.
+• Increasing and decreasing functions.
+• Maxima and minima.
+- Critical points, Stationary/turning
+points, Extreme points.
+- Absolute maxima/minima
+10
+ISC Examination Year 2027 
+- local maxima/minima
+- First derivatives test and second
+derivatives test 
+- Application problems based on
+maxima and minima.
+(iii) Integrals
+Integration as inverse process of
+differentiation. Integration of a variety of
+functions by substitution, by partial
+fractions and by parts, Evaluation of
+simple integrals of the following types and 
+problems based on them.
+Fundamental Theorem of Calculus
+(without     proof). Basic properties of
+definite integrals and evaluation of
+definite integrals.
+• Indefinite integral
+- Integration as the inverse of
+differentiation.(anti-derivative).
+- Anti-derivatives of polynomials and
+functions (ax +b)n , sinx, cosx,
+sec2x, cosec2x etc .
+- Integrals of the type sin2x, sin3x,
+sin4x, cos2x, cos3x, cos4x.
+- Integration of 1/x, ex.
+- Integration by substitution.
+- Integrals of the type f ' (x)[f (x)]n,
+().() fx fx ′
+- Integration of tanx, cotx, secx,
+cosecx.
+- Integration by parts.
+- Integration using partial fractions.
+Expressions of the form
+)(
+)(
+xg
+xf
+when degree of  f(x) < degree of g(x) 
+E.g. 2
+( 3)( 1) 3 1
+x AB
+xx x x
++ = +−+ − +                                           
+( )
+22
+2
+12( 2)( 1) 1
+x ABC
+xxxx x
++ =++−−−− −
+13)1)(3(
+1
+22 −++ +=−+ + x C x BAx xx x
+When degree of  f (x) ≥ degree of g(x), 
+e.g. 
+
+
+
+
+++
++−=++ + 23 13123 1 22 2 xx x xx x  
+• Integrals of the type:
+22 222 2 ,, ,dx dx px q px qdx dx x a ax bx cx a ax bx c ++ ∫∫ ∫ ∫± ++± ++
+and 22 22 dx,  dx,ax xa±−∫∫
+22 dx, ( )  dx,ax bx c px q ax bx c++ + ++∫∫
+integrations reducible to the above 
+forms. 
+cos sin
+dx
+a xb x+∫ ,           
+,,cos sin cos sin dx dx dx ab x ab xa xb xc+ + ++∫ ∫∫  
+( cos sin )
+cos sin
+a x b x dx
+c xd x
++
++∫ , 
+22cos sin
+dx
+a xb xc++∫
+dxx x ∫ + ± 4 2 1 1 , 
+∫ ∫∫ + dxxdxxx dx cot,tan,1 4  etc. 
+• Definite Integral
+- Fundamental theorem of calculus
+(without proof)
+- Properties of definite integrals.
+- Problems based on the following
+properties of definite integrals are
+to be covered.
+∫∫ =
+b
+a
+b
+a
+dttfdxxf )()(
+∫∫ −=
+a
+b
+b
+a
+dxxfdxxf )()(
+∫∫∫ +=
+b
+c
+c
+a
+b
+a
+dxxfdxxfdxxf )()()(
+where  a < c < b 
+∫∫ −+=
+b
+a
+b
+a
+dxxbafdxxf )()(  
+00
+() ( )
+aa
+f x dx f a x dx= −∫∫
+2 2 () , (2 ) ()
+() 0
+0 0, (2 ) ( )
+a
+a fxdxif f a x fx
+f x dx
+f a x fx
+ −=∫=∫ 
+ −=−
+11
+ISC Examination Year 2027 
+0
+2 ( ) ,if  is an even function()
+             0,if  is an odd function
+a
+a
+a
+f x dx ff x dx
+f
+−
+
+=
+
+
+∫∫
+(iv) Application of Integrals (Area under the
+curve)   Application in finding the area  
+bounded by simple curves and coordinate 
+axes. Area enclosed between two curves.  
+- Application of definite integrals - area
+bounded by curves, lines and coordinate
+axes is required to be covered.
+- Simple curves: lines, circles/ 
+parabolas/ ellipses, polynomial 
+functions, modulus function, 
+exponential function, logarithmic 
+function. 
+(v) Differential Equations
+Definition, order and degree, general and
+particular solutions of a differential
+equation. Solution of differential equations
+by method of separation of variables
+solutions of homogeneous differential
+equations of first order and first degree.
+Solutions of linear differential equation of
+the type: dy
+dx
++ py = q, where p and q are
+functions of x or constants. dx dy + px = q,
+where p and q are functions of y or constants.
+- Differential equations, order and degree.
+- Formation of differential equation by
+eliminating arbitrary constant(s).
+- Solution of differential equations.
+- Variable separable.
+- Homogeneous equations.
+- Linear form QPydx dy =+ where P and Q
+are functions of x/constant. Similarly, for 
+dx/dy. 
+NOTE 1: Equations reducible to variable 
+separable type are included.  
+NOTE 2: The second order differential 
+equations are excluded. 
+4. Vector Algebra
+Vectors and scalars, magnitude and direction
+of a vector. Direction cosines and direction
+ratios of a vector. Types of vectors (equal, unit,
+zero, parallel and collinear vectors), position
+vector of a point, negative of a vector,
+components of a vector, addition of vectors, 
+multiplication of a vector by a scalar, position 
+vector of a point dividing a line segment in a 
+given ratio. Definition, Geometrical 
+Interpretation, properties and application of 
+scalar (dot) product of vectors, vector (cross) 
+product of vectors. 
+- As directed line segments.
+- Magnitude and direction of a vector.
+- Types: equal vectors, unit vectors, zero
+vector.
+- Position vector.
+- Components of a vector.
+- Vectors in two and three dimensions.
+- kji ˆ,ˆ,ˆ   as unit vectors along the x, y and
+the z axes; expressing a vector in terms of
+the unit vectors.
+- Operations: Sum and Difference of vectors;
+scalar multiplication of a vector.
+- Section formula.
+- Scalar (dot) product of vectors and its
+geometrical significance.
+- Scalar and vector projection.
+- Cross product and its geometrical
+significance.  Its properties - area of a
+triangle, area of parallelogram, collinear
+vectors.
+NOTE: Proofs of geometrical theorems by 
+using Vector algebra are excluded.   
+5. Three - dimensional Geometry
+Direction cosines and direction ratios of a line
+joining two points. Cartesian equation and
+vector equation of a line, coplanar and skew
+lines, shortest distance between two lines.
+Cartesian and vector equation of a plane. Angle
+between (i) two lines, (ii) two planes, (iii) a line
+and a plane. Distance of a point from a plane.
+- Equation of x-axis, y-axis, z axis and lines
+parallel to them.
+- Equation of xy - plane, yz – plane,
+zx – plane.
+- Direction cosines, direction ratios.
+- Angle between two lines in terms of
+direction cosines /direction ratios.
+- Condition for lines to be perpendicular/
+parallel.
+• Lines
+- Cartesian and vector equations of a line
+through one and two points.
+12
+ISC Examination Year 2027 
+- Coplanar and skew lines.
+- Conditions for intersection of two lines.
+- Distance of a point from a line.
+- Shortest distance between two lines.
+• Planes
+- Cartesian and vector equation of a
+plane.
+- Direction ratios of the normal to the
+plane.
+- One point form.
+- Normal form.
+- Intercept form.
+- Distance of a point from a plane.
+- Intersection of the line and plane.
+- Angle between two planes, a line and a
+plane.
+6. Linear Programming
+Introduction, related terminology such as
+constraints, objective function, optimization,
+different types of linear programming (L.P.)
+problems, mathematical formulation of L.P.
+problems, graphical method of solution for
+problems in two variables, feasible and
+infeasible regions (bounded and unbounded),
+feasible and infeasible solutions, optimal
+feasible solutions (up to three non-trivial
+constraints).
+Introduction, definition of related terminology
+such as constraints, objective function,
+optimization, advantages of linear 
+programming; limitations of linear 
+programming; application areas of linear 
+programming; different types of linear     
+programming (L.P.) problems, mathematical 
+formulation of L.P problems, graphical method 
+of solution for problems in two variables, 
+feasible (bounded/ unbounded) and infeasible 
+regions, feasible and infeasible solutions, 
+optimum feasible solution(may/may not exists).  
+7. Probability
+Conditional probability, multiplication theorem
+on probability, independent events, total
+probability, Bayes’ theorem, Random variable
+and its probability distribution, mean of
+random variable.
+- Independent and dependent events
+conditional    events.
+- Laws of Probability, addition theorem,
+multiplication theorem, conditional
+probability.
+- Theorem of Total Probability.
+- Baye’s theorem.
+- Theoretical probability distribution,
+probability distribution function; mean of
+random variable.
+PAPER II  
+PROJECT WORK – 20 Marks 
+Candidates will be expected to have completed two 
+projects.  
+The project work will be assessed by the subject 
+teacher and a Visiting Examiner appointed 
+locally and approved by the Council. 
+Mark allocation for each Project [10 marks]: 
+Overall format 1 mark 
+Content 4 marks 
+Findings 2 marks 
+Viva-voce based on the Project 3 marks 
+Total 10 marks 
+List of suggested assignments for Project Work: 
+1. Using a graph, demonstrate a function which is
+one-one but not onto.
+2. Using a graph demonstrate a function which is
+invertible.
+3. Draw the graph of y = sin-1 x (or any other
+inverse trigonometric function), using the graph
+of              y = sin x (or any other relevant
+trigonometric function). Demonstrate the
+concept of mirror line (about y = x) and find its
+domain and range.
+4. Explore the principal value of the function
+sin-1 x (or any other inverse trigonometric
+function) using a unit circle.
+5. Find the derivatives of a determinant of the order 
+of 3 x 3 and verify the same by other methods.
+6. Verify the consistency of the system of three
+linear equations of two variables and verify the
+same graphically. Give its geometrical
+interpretation.
+7. For a dependent system (non-homogeneous) of
+three linear equations of three variables, identify
+infinite number of solutions.
+8. Explain the concepts of increasing and
+decreasing functions, using geometrical
+significance of dy/dx. Illustrate with proper
+examples.
+13
+ISC Examination Year 2027 
+9. Explain the geometrical significance of point of
+inflexion with examples and illustrate it using
+graphs.
+10. Explain and illustrate (with suitable examples)
+the concept of local maxima and local minima
+using graph.
+11. Explain and illustrate (with suitable examples)
+the concept of absolute maxima and absolute
+minima using graph.
+12. Explain the conditional probability, the theorem
+of total probability and the concept of Bayes’
+theorem with suitable examples.
+13. Explain the types of probability distributions
+and derive mean and variance of binomial
+probability distribution for a given function.
+14. Using any suitable data, find the minimum cost
+by applying the concept of Transportation
+problem.
+15. Using any suitable data, find the minimum cost
+and maximum nutritional value by applying the
+concept of Diet problem.
+16. Using any suitable data, find the Optimum cost
+in the manufacturing problem by formulating a
+linear programming problem (LPP).
+17. Demonstrate application of differential
+equations to solve a given problem (example,
+population increase or decrease, bacteria count
+in a culture, etc.).
+18. Using vector algebra, find the area of a
+parallelogram/triangle. Also, derive the area
+analytically and verify the same.
+19. Using Vector algebra, prove the formulae of
+properties of triangles (sine/cosine rule, etc.)
+20. Using Vector algebra, prove the formulae of
+compound angles, e.g. sin (A + B) = Sin A Cos
+B + Sin B Cos A, etc.
+21. Find the image of a line with respect to a given
+plane.
+22. Find the distance of a point from a given plane
+measured parallel to a given line.
+23. Find the distance of a point from a line measured
+parallel to a given plane.
+24. Find the area bounded by a parabola and an
+oblique line.
+25. Find the area bounded by a circle and an oblique
+line.
+26. Find the area bounded by an ellipse and an
+oblique line.
+27. Find the area bounded by a circle and a circle.
+28. Find the area bounded by a parabola and a
+parabola.
+29. Find the area bounded by a circle and a parabola.
+(Any other pair of curves which are specified
+in the syllabus may also be taken.)
+30. Analyse - Three methods (proofs) to find the area 
+under the curve.
+31. Tessellation:
+Types of tessellations, Geometrical shape of
+tessellation, Tessellation in nature, Man made
+tessellation, application in real life situation.
+32. Scared Geometry and Euclid geometry
+comparison and different approach
+(Mathematically)
+33. Derivation of 𝑒𝑒∫ 𝑝𝑝𝑝𝑝𝑝𝑝  and its applications.
+34. Differentiation – instantaneous rate of change of
+displacement, why not rate of change of one
+variable with reference to other variable.
+35. Derivation of determinant.
+NOTE: No question paper for Project Work will
+be set by the CISCE.
+14
+ISC Examination Year 2027 
+SAMPLE TABLE FOR PROJECT WORK 
+S. No. Unique 
+Identification 
+Number 
+(Unique ID) of 
+the candidate 
+PROJECT 1 PROJECT 2 TOTAL 
+MARKS 
+A B C D E F G H I J 
+Teacher Visiting 
+Examiner 
+Average 
+Marks 
+(A + B ÷ 
+2) 
+Viva-
+Voce by 
+Visiting 
+Examiner 
+Total 
+Marks 
+(C + D) 
+Teacher Visiting 
+Examiner 
+Average 
+Marks 
+(F + G ÷ 
+2) 
+Viva-
+Voce by 
+Visiting 
+Examiner 
+Total 
+Marks 
+(H + I) 
+(E + J) 
+7 Marks* 7 Marks* 7 Marks 3 Marks 10 Marks 7 Marks* 7 Marks* 7 Marks 3 Marks 10 Marks 20 
+Marks 
+1 
+2 
+3 
+4 
+5 
+6 
+7 
+8 
+9 
+10 
+*Breakup of 7 Marks to be awarded separately by
+the Teacher and the Visiting Examiner is as follows: Name of Teacher: Signature:                 Date Overall Format 1 Mark 
+Content 4 Marks Name of Visiting Examiner 
+Signature:                 Date 
+Findings 2 Marks 
+NOTE: VIVA-VOCE (3 Marks) for each Project is to be conducted only by the Visiting Examiner, and should be based on the Project only 
+15

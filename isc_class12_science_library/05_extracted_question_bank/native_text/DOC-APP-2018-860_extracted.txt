@@ -1,0 +1,2510 @@
+ 
+ 
+Analysis of Pupil 
+Performance 
+ 
+ 
+ 
+Research Development and Consultancy Division 
+Council for the Indian School Certificate Examinations
+ 
+New Delhi 
+MATHEMATICS 
+
+ 
+ 
+ 
+ 
+ 
+ 
+Year 2018 
+__________________________________________________________________________________ 
+ 
+Published by:  
+Research Development and Consultancy Division (RDCD) 
+Council for the Indian School Certificate Examinations 
+Pragati House, 3rd Floor 
+47-48, Nehru Place  
+New Delhi-110019 
+ 
+Tel: (011) 26413820/26411706 
+E-mail: council@cisce.org 
+ 
+ 
+© Copyright, Council for the Indian School Certificate Examinations 
+All rights reserved. The copyright to this publication and any part thereof solely vests in the Council for 
+the Indian School Certificate Examinations. This publication and no part thereof may be reproduced, 
+transmitted, distributed or stored in any manner whatsoever, without the prior written approval of the 
+Council for the Indian School Certificate Examinations. 
+ 
+ i 
+ 
+ 
+ 
+ 
+ 
+ 
+This document of the Analysis of Pupils’ Performance at the ISC Year 12 and ICSE Year 10 
+Examination is one of its kind.  It has grown and evolved over the years to provide feedback to 
+schools in terms of the strengths and weaknesses of the candidates in handling the examinations. 
+ 
+We commend the work of Mrs. Shilpi Gupta (Deputy Head) of the Research Development and 
+Consultancy Division (RDCD) of the Council and her team, who have painstakingly prepared this 
+analysis. We are grateful to the examiners who have contributed through their comments on the 
+performance of the candidates under examination as well as for their suggestions to teachers and 
+students for the effective transaction of the syllabus. 
+ 
+We hope the schools will find this document useful.  We invite comments from schools on its 
+utility and quality. 
+ 
+ 
+                        
+ 
+ 
+           Gerry Arathoon 
+October 2018                                                                                   Chief Executive & Secretary 
+                                                                                           
+ 
+ 
+                        
+  
+FOREWORD 
+ 
+ii 
+ 
+ 
+ 
+The Council has been involved in the preparation of the ICSE and ISC Analysis of Pupil Performance 
+documents since the year 1994. Over these years, these documents have facilitated the teaching-learning 
+process by providing subject/ paper wise feedback to teachers regarding performance of students at the ICSE 
+and ISC Examinations. With the aim of ensuring wider accessibility to all stakeholders, from the year 2014, 
+the ICSE and the ISC documents have been made available on the Council’s website www.cisce.org.  
+The documents include a detailed qualitative analysis of the performance of students in different subjects 
+which comprises of examiners’ comments on common errors made by candidates, topics found difficult or 
+confusing, marking scheme for each answer and suggestions for teachers/ candidates.   
+In addition to a detailed qualitative analysis, the Analysis of Pupil Performance documents for the Examination 
+Year 2018 have a component of a detailed quantitative analysis. For each subject dealt with in the document, 
+both at the ICSE and the ISC levels, a detailed statistical analysis has been done, which has been presented in 
+a simple user-friendly manner.    
+It is hoped that this document will not only enable teachers to understand how their students have performed 
+with respect to other students who appeared for the ICSE/ISC Year 2018 Examinations, but also provide 
+information on how they have performed within the Region or State, their performance as compared to other 
+Regions or States, etc. It will also help develop a better understanding of the assessment/ evaluation process. 
+This will help teachers in guiding their students more effectively and comprehensively so that students prepare 
+for the ICSE/ ISC Examinations, with a better understanding of what is required from them. 
+The Analysis of Pupil Performance document for ICSE for the Examination Year 2018 covers the following 
+subjects: English (English Language, Literature in English), Hindi, History, Civics and Geography (History 
+and Civics, Geography), Mathematics, Science (Physics, Chemistry, Biology), Commercial Studies, 
+Economics, Computer Applications, Economic Applications, Commercial Applications. 
+Subjects covered in the ISC Analysis of Pupil Performance document for the Year 2018 include English 
+(English Language and Literature in English), Hindi, Elective English, Physics (Theory), Chemistry (Theory), 
+Biology (Theory), Mathematics, Computer Science, History, Political Science, Geography, Sociology, 
+Psychology, Economics, Commerce, Accounts and Business Studies. 
+I would like to acknowledge the contribution of all the ICSE and the ISC examiners who have been an integral 
+part of this exercise, whose valuable inputs have helped put this document together. 
+I would also like to thank the RDCD team of, Dr. M.K. Gandhi, Dr. Manika Sharma, Mrs. Roshni George and 
+Mrs. Mansi Guleria who have done a commendable job in preparing this document.  
+ 
+                                                     Shilpi Gupta 
+October 2018                                                                                                              Deputy Head - RDCD 
+PREFACE 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ Page No. 
+FOREWORD i 
+PREFACE ii 
+INTRODUCTION   1 
+QUANTITATIVE ANALYSIS  3 
+QUALITATIVE ANALYSIS 10 
+ 
+ 
+ 
+ 
+  
+CONTENTS 
+
+1 
+ 
+ 
+ 
+ 
+ 
+This document aims to provide a comprehensive picture of the performance of candidates in the 
+subject. It comprises of two sections, which provide Quantitative and Qualitative analysis results in 
+terms of performance of candidates in the subject for the ISC Year 2018 Examination. The details of 
+the Quantitative and the Qualitative analysis are given below. 
+Quantitative Analysis 
+This section provides a detailed statistical analysis of the following: 
+ Overall Performance of candidates in the subject (Statistics at a Glance) 
+ State wise Performance of Candidates 
+ Gender wise comparison of Overall Performance 
+ Region wise comparison of Performance 
+ Comparison of Region wise performance on the basis of Gender 
+ Comparison of performance in different Mark Ranges and comparison on the basis of Gender for 
+the top and bottom ranges 
+ Comparison of performance in different Grade categories and comparison on the basis of Gender 
+for the top and bottom grades 
+The data has been presented in the form of means, frequencies and bar graphs. 
+Understanding the tables 
+Each of the comparison tables shows N (Number of candidates), Mean Marks obtained, Standard 
+Errors and t-values with the level of significance. For t-test, mean values compared with their 
+standard errors indicate whether an observed difference is likely to be a true difference or whether it 
+has occurred by chance. The t-test has been applied using a confidence level of 95%, which means 
+that if a difference is marked as ‘statistically significant’ (with * mark, refer to t-value column of the 
+table), the probability of the difference occurring by chance is less than 5%. In other words, we are 
+95% confident that the difference between the two values is true.   
+t-test has been used to observe significant differences in the performance of boys and girls, gender 
+wise differences within regions (North, East, South and West), gender wise differences within marks 
+ranges (Top and bottom ranges) and gender wise differences within grades awarded (Grade 1 and 
+Grade 9) at the ISC Year 2018 Examination.  
+The analysed data has been depicted in a simple and user-friendly manner. 
+         INTRODUCTION 
+
+2 
+ 
+ 
+Given below is an example showing the comparison tables used in this section and the manner in 
+which they should be interpreted. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Qualitative Analysis 
+The purpose of the qualitative analysis is to provide insights into how candidates have performed in 
+individual questions set in the question paper.  This section is based on inputs provided by examiners 
+from examination centres across the country. It comprises of question wise feedback on the 
+performance of candidates in the form of Comments of Examiners on the common errors made by 
+candidates along with Suggestions for Teachers to rectify/ reduce these errors. The Marking Scheme 
+for each question has also been provided to help teachers understand the criteria used for marking.  
+Topics in the question paper that were generally found to be difficult or confusing by candidates, 
+have also been listed down, along with general suggestions for candidates on how to prepare for the 
+examination/ perform better in the examination.  
+ 
+ 
+Comparison on the basis of Gender 
+ 
+Gender N Mean SE t-value 
+Girls 2,538 66.1 0.29 11.91* Boys 1,051 60.1 0.42 
+*Significant at 0.05 level 
+ 
+ 
+ 
+ 
+                                                                                                                    
+ 
+ 
+                                
+                                
+The table shows comparison 
+between the performances of boys 
+and girls in a particular subject.    
+The t-value of 11.91 is significant at 
+0.05 level (mentioned below the 
+table) with a mean of girls as 66.1 
+and that of boys as 60.1. It means 
+that there is significant difference 
+between the performance of boys 
+and girls in the subject. The 
+probability of this difference 
+occurring by chance is less than 5%. 
+The mean value of girls is higher 
+than that of boys. It can be 
+interpreted that girls are performing 
+significantly better than boys.  
+ 
+The results have also been depicted 
+pictographically. In this case, the girls 
+performed significantly better than the 
+boys. This is depicted by the girl with a 
+medal. 
+3 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Total Number of 
+Candidates: 48,166 
+Mean Marks: 
+58.5 
+Highest Marks: 100 
+Lowest Marks: 0 
+STATISTICS AT A GLANCE 
+4 
+ 
+ 
+ 
+ 
+ 
+  
+74.2
+63.0
+81.7
+60.0
+65.5
+52.9
+64.6
+61.9
+74.2
+65.1
+51.1
+69.0
+59.6
+60.8
+72.4
+15.6
+51.9
+71.2
+48.3
+56.6
+52.6
+43.5
+69.3
+61.2
+37.1
+58.0
+62.2
+56.9
+Foreign
+Andhra Pradesh
+Assam
+Bihar
+Chandigarh
+Chhattisgarh
+Goa
+Gujarat
+Haryana
+Himachal Pradesh
+Jharkhand
+Karnataka
+Kerala
+Madhya Pradesh
+Maharashtra
+Manipur
+Meghalaya
+New Delhi
+Odisha
+Punjab
+Rajasthan
+Sikkim
+Tamil Nadu
+Telangana
+Tripura
+Uttar Pradesh
+Uttarakhand
+West Bengal
+ 
+ 
+ 
+PERFORMANCE (STATE-WISE & FOREIGN) 
+The States of Assam, Haryana and Maharashtra secured 
+highest mean marks.  Mean marks secured by candidates 
+studying in schools abroad were 74.2. 
+5 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Comparison on the basis of Gender 
+ 
+Gender N Mean SE t-value 
+Girls 18,926 61.1 0.17 18.76* Boys 29,240 56.9 0.15 
+*Significant at 0.05 level  
+ 
+ 
+ 
+ 
+ 
+ 
+                                                                                                                    
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+           
+GIRLS    
+Mean Marks: 61.1 
+Number of 
+Candidates: 18,926 
+ 
+   
+         BOYS 
+Mean Marks: 56.9 
+Number of 
+Candidates: 29,240 
+ 
+GENDER-WISE COMPARISON 
+                                
+
+6 
+ 
+  
+REGION-WISE COMPARISON 
+Mean Marks: 55.4
+Number of  
+Candidates: 19,778
+Highest Marks: 100
+Lowest Marks: 0
+Mean Marks: 59.0
+Number of  
+Candidates: 20,920
+Highest Marks: 100
+Lowest Marks: 0
+Mean Marks: 63.5
+Number of  
+Candidates: 4,846
+Highest Marks: 100
+Lowest Marks: 0
+Mean Marks: 68.1
+Number of  
+Candidates: 2,413
+Highest Marks: 100
+Lowest Marks: 0
+East  
+ North 
+West 
+South 
+Mean Marks: 74.2 
+ 
+Number of 
+Candidates: 209 
+ 
+Highest Marks: 100 
+Lowest Marks: 18 
+Foreign 
+REGION 
+7 
+ 
+Mean Marks obtained by Boys and Girls-Region wise 
+ 
+ 
+62.6
+57.1
+65.2
+71.8
+81.0
+57.1 54.1
+62.0 65.6 70.0
+North East South West Foreign
+Comparison on the basis of Gender within Region 
+Region Gender N Mean SE t-value 
+North (N) Girls  7,215 62.6 0.26 16.11* Boys 13,705 57.1 0.21 
+East (E) Girls 8,338 57.1 0.26 8.40* Boys 11,440 54.1 0.25 
+South (S) Girls 2,326 65.2 0.41 5.25* Boys 2,520 62.0 0.44 
+West (W) Girls 968 71.8 0.69 6.58* Boys 1,445 65.6 0.64 
+Foreign (F) Girls 79 81.0 1.80 4.31* Boys 130 70.0 1.80 
+*Significant at 0.05 level  
+ 
+ 
+ 
+The performance of girls was 
+significantly better than that of 
+boys in all the regions. 
+                                 
+
+8 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+10.9
+33.8
+50.1
+70.5
+89.9
+12.0
+34.1
+50.3
+70.6
+89.8
+10.5
+33.6
+49.9
+70.4
+90.0
+0 - 20
+21 - 40
+41 - 60
+61 - 80
+81 - 100
+Boys Girls All Candidates
+ 
+Comparison on the basis of gender in top and bottom mark ranges 
+Marks Range Gender N Mean SE t-value 
+Top Range (81-100) Girls 4,415 89.8 0.08 -1.63 Boys 6,245 90.0 0.07 
+Bottom Range (0-20) Girls 1,194 12.0 0.17 7.32* Boys 3,256 10.5 0.11 
+*Significant at 0.05 level  
+ 
+ 
+MARK RANGES : 
+COMPARISON GENDER-WISE 
+ 
+Marks Range (0-20) 
+ 
+ 
+ 
+Marks Range (81-100) 
+ 
+Marks Range (0-20) 
+ 
+ 
+9 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+                                                                                                     
+ 15.4
+39.7
+47.0
+52.2
+56.9
+64.5
+74.6
+84.6
+94.8
+16.7
+39.8
+47.1
+52.1
+56.9
+64.5
+74.6
+84.6
+94.8
+14.9
+39.6
+47.0
+52.2
+56.9
+64.4
+74.5
+84.6
+94.8
+9
+8
+7
+6
+5
+4
+3
+2
+1
+Boys Girls All Candidates
+ 
+Comparison on the basis of gender in Grade 1 and Grade 9 
+ 
+Grades Gender N Mean SE t-value 
+Grade 1 Girls 2,142 94.8 0.07 -0.12 Boys 3,141 94.8 0.05 
+Grade 9 Girls 1,872 16.7 0.18 8.13* Boys 4,675 14.9 0.12 
+*Significant at 0.05 level  
+ 
+ 
+ 
+ 
+ 
+GRADES AWARDED :  
+COMPARISON GENDER-WISE 
+ 
+Grade 1 
+ 
+Grade 9 
+ 
+ 
+Grade 9 
+ 
+ 
+
+10 
+ 
+ 
+ 
+ 
+ 
+SECTION A (80 Marks) 
+ 
+Question 1 [10×2] 
+(i) The binary operation ∗ : R × R → R is defined as a ∗ b = 2a + b. 
+Find (2 ∗ 3) ∗ 4.   
+(ii) If A = �5 𝑎𝑎 𝑏𝑏 0� and A is symmetric matrix, show that 𝑎𝑎 = 𝑏𝑏  
+(iii) Solve: 3tan-1x + cot-1x = 𝜋𝜋  
+(iv) Without expanding at any stage, find the value of: 
+             �
+𝑎𝑎 𝑏𝑏 𝑐𝑐
+𝑎𝑎 + 2𝑥𝑥 𝑏𝑏 + 2𝑦𝑦 𝑐𝑐 + 2𝑧𝑧
+𝑥𝑥 𝑦𝑦 𝑧𝑧
+� 
+ 
+(v) Find the value of constant ‘k’ so that the function f(x) defined as: 
+           f(x) =    
+𝑥𝑥2−2𝑥𝑥−3
+𝑥𝑥+1  , 𝑥𝑥 ≠  −1 
+                            k       ,   x = −1 
+is continuous at  𝑥𝑥 =  −1. 
+ 
+(vi) Find the approximate change in the volume ‘𝑉𝑉’ of a cube of side x metres caused 
+by decreasing the side by 1%. 
+ 
+(vii) Evaluate: ∫
+𝑥𝑥3+5𝑥𝑥2+4𝑥𝑥+1
+𝑥𝑥2 𝑑𝑑𝑥𝑥.  
+(viii) Find the differential equation of the family of concentric circles x2+ y2 = a2   
+(ix) If A and B are events such that P(A) = 1 2 , P(B) = 1 3 and P(A∩B) = 1 4 , then find:  
+ (a) P (𝐴𝐴 𝐵𝐵⁄ )  
+ (b) P (𝐵𝐵 𝐴𝐴⁄ )  
+(x) In a race, the probabilities of A and B winning the race are 
+1
+3  and 
+1
+6  respectively.  
+Find the probability of neither of them winning the race. 
+ 
+ 
+                                                
+QUALITATIVE ANALYSIS 
+ 
+11 
+ 
+Comments of Examiners 
+(i) Many candidates used conventional 
+multiplication operation instead of the operation 
+as defined in the question. 
+(ii) A few candidates could not solve the problem 
+based on symmetric matrix.  
+(iii) A large number of candidates attempted to solve 
+by using formula of 3tan-1x but could not 
+succeed solving further. Most candidates 
+attempted this question using long calculations 
+instead of using simple fundamental concepts. 
+(iv) Many candidates expanded the determinant to 
+solve it, though it was clearly mentioned in the 
+question - find the value of the determinant 
+without expansion at any stage. 
+(v) Many candidates made errors in calculating 
+LHL and RHL and some of the candidates could 
+not solve it further. 
+(vi) Many candidates did not have an idea of 
+approximation concept as application of 
+differentiation and a few candidates made 
+mistakes in writing the final answer in the 
+correct form. 
+(vii) This question was attempted correctly by most 
+of the candidates. Some of the candidates made 
+errors in simplifying the expression before 
+integration. 
+(viii) Many candidates did not have an idea of 
+formation of differential equation and made 
+errors while solving it. 
+(ix) Most of the candidates attempted this question 
+correctly but a few got confused while 
+presenting the solution and result in proper 
+manner. 
+(x) A large number of candidates could not find the 
+probability of neither of them winning the race 
+correctly. 
+ 
+ 
+ 
+  
+  
+    Suggestions for teachers 
+− Give adequate practice for the 
+comprehension of well-defined 
+mathematical operations. 
+− Explain basic concepts, definitions 
+thoroughly to students and give 
+ample practice of solving problems 
+based on fundamental concepts. 
+− Clarify the conversion of inverse 
+circular functions (one to another 
+form) to students. Also provide 
+sufficient practice for conversion 
+through diagram and by using 
+formulae.  
+− Train students to solve questions by 
+using proper logic and reasoning. 
+− Illustrate properties of determinants 
+in detail. Give extensive practice in 
+different types of questions based on 
+properties of determinants.   
+− Interpret the concept of continuous 
+and   discontinuous functions giving 
+illustrations. 
+− Explain the concept of 
+approximation as one of the 
+applications of differentiation and 
+give enough practice to students. 
+− Train students to simplify different 
+types of algebraic expressions in the 
+form of required simplest form for 
+integration. 
+− Inculcate in students the 
+fundamentals on formation of 
+differential equations and concepts 
+of identifying the order and degree 
+of the equation. 
+− Emphasise the concept of 
+conditional probability with 
+illustrations. 
+− Discuss the concept of an event, 
+complement of an event and the idea 
+of finding the probability of neither 
+of the events occurring at a time. 
+12 
+ 
+                                        MARKING SCHEME 
+Question 1 
+(i) a∗b = 2a + b 
+        2∗3 = 2.2 + 3 = 7                                                        
+        (2∗3) ∗4 = 7∗4 
+                     = 2·7+4 = 18                                                 
+(ii) A = �5 𝑎𝑎 𝑏𝑏 0� 
+A is symmetric matrix → A = A1 
+    A1 =  �5 𝑏𝑏 𝑎𝑎 0� 
+∵ A = A1⇒�5 𝑎𝑎 𝑏𝑏 0� =  �5 𝑏𝑏 𝑎𝑎 0� 
+⇒ a = b. 
+(iii)     3tan-1x + cot-1x = 𝜋𝜋 
+⇒ 2𝑡𝑡𝑎𝑎𝑛𝑛−1 + tan−1 𝑥𝑥 + 𝑐𝑐𝑐𝑐𝑡𝑡−1𝑥𝑥 = 𝜋𝜋 
+     2tan-1x + 𝜋𝜋 2 =  𝜋𝜋 
+     2tan-1x = 𝜋𝜋 − 𝜋𝜋 2 = 𝜋𝜋 2 
+      tan-1x = 𝜋𝜋 4  ⇒ 𝑥𝑥 = 1 
+(iv) R: R1 + 2R3  
+�
+𝑎𝑎 𝑏𝑏 𝑐𝑐
+𝑎𝑎 + 2𝑥𝑥 𝑏𝑏 + 2𝑦𝑦 𝑐𝑐 + 2𝑧𝑧
+𝑥𝑥 𝑦𝑦 𝑧𝑧
+� = �
+𝑎𝑎 + 2𝑥𝑥 𝑏𝑏 + 2𝑦𝑦 𝑐𝑐 + 2𝑧𝑧
+𝑎𝑎 + 2𝑥𝑥 𝑏𝑏 + 2𝑦𝑦 𝑐𝑐 + 2𝑧𝑧
+𝑥𝑥 𝑦𝑦 𝑧𝑧
+� = 0 
+ 
+(v) 
+The function f(x) is continuous 
+∴  𝑙𝑙𝑡𝑡 𝑥𝑥 → −1 𝑥𝑥2 − 2𝑥𝑥 − 3 𝑥𝑥 + 1 =   𝑙𝑙𝑡𝑡 𝑥𝑥 → −1 (𝑥𝑥 + 1)(𝑥𝑥 − 3) 𝑥𝑥 + 1  
+                                         = 𝑙𝑙𝑡𝑡  𝑥𝑥 → −1(𝑥𝑥 − 3) =  −4 
+𝑙𝑙𝑡𝑡   𝑓𝑓(𝑥𝑥)
+ 𝑥𝑥 → −1  = 𝑓𝑓(−1) 
+∴   𝑘𝑘 =  −4 
+(vi) v = x3 
+𝑑𝑑𝑑𝑑
+𝑑𝑑𝑥𝑥 = 3𝑥𝑥2, 𝛿𝛿𝑥𝑥 =  1 100 𝑥𝑥 
+𝛿𝛿𝑑𝑑 =  𝑑𝑑𝑑𝑑 𝑑𝑑𝑥𝑥 . 𝛿𝛿𝑥𝑥 = 3𝑥𝑥2. 𝑥𝑥 100 = 3𝑥𝑥3 100 = 0 · 03𝑥𝑥3   𝑚𝑚3 
+ 
+(vii) ∫
+𝑥𝑥3+5𝑥𝑥2+4𝑥𝑥+1
+𝑥𝑥2 dx 
+          = ∫(𝑥𝑥 + 5 +
+4
+𝑥𝑥 +  
+1
+𝑥𝑥2) 𝑑𝑑𝑥𝑥 
+13 
+ 
+          = 
+𝑥𝑥2
+2 + 5𝑥𝑥 + 4𝑙𝑙𝑐𝑐𝑙𝑙𝑥𝑥 +
+−1
+𝑥𝑥 + 𝑐𝑐 
+(viii) x2+ y2=a2 
+differentiate with respect to x 
+        2x + 2y
+𝑑𝑑𝑑𝑑
+𝑑𝑑𝑥𝑥 = 0 
+⇒ x + y
+𝑑𝑑𝑑𝑑
+𝑑𝑑𝑥𝑥 = 0                                                
+(ix) (a) P (𝐴𝐴 𝐵𝐵⁄ ) = 𝑃𝑃(𝐴𝐴∩𝑩𝑩) 𝑃𝑃(𝐵𝐵)   = 1 4 1 3� =  3 4 
+ (b) P (𝐵𝐵 𝐴𝐴⁄ ) 𝑃𝑃(𝐴𝐴∩𝑩𝑩) 𝑃𝑃(𝐴𝐴)  = 1 4 1 2� =  2 4 =  1 2 
+(x) P(A) = 
+1
+3    𝑃𝑃(𝐴𝐴̅) = 2 3 
+P(B) = 
+1
+6 𝑃𝑃(𝐵𝐵�) = 5 6 
+Probability of neither of them winning the race: 𝑃𝑃(𝐴𝐴̅). 𝑃𝑃(𝐵𝐵�) 
+                                                                     = 
+2
+3 .
+5
+6 =  
+5
+9 
+Question 2 
+ 
+[4] 
+If the function f(x) = √2𝑥𝑥 − 3 is invertible then find its inverse.  Hence prove that     
+(𝑓𝑓𝑐𝑐𝑓𝑓−1) (𝑥𝑥)  =  𝑥𝑥. 
+ 
+Comments of Examiners 
+A number of candidates did not read the question 
+carefully and made an attempt to prove that the given 
+function is invertible instead of proving (fof-1) (x)=x. 
+ 
+MARKING SCHEME 
+Question 2 
+Let y = f(x) = √2𝑥𝑥 − 3 
+y2 = 2x – 3  
+x = 
+𝑑𝑑2+3
+2  
+⇒ 𝑓𝑓−1(y) = 𝑑𝑑2+3 2  
+𝑓𝑓−1(x) = 𝑥𝑥2+3 2  
+(𝑓𝑓𝑐𝑐𝑓𝑓−1)(x) = 𝑓𝑓[𝑓𝑓−1(𝑥𝑥)] 
+             = f (
+𝑥𝑥2+3
+2 ) =�2. 𝑥𝑥2+3 2 − 3  = x 
+ 
+ 
+ 
+   Suggestions for teachers 
+Instruct students to read the questions 
+carefully. 
+ 
+14 
+ 
+Question 3 
+[4] 
+If  tan−1 𝑎𝑎 + tan−1 𝑏𝑏 + tan−1 𝑐𝑐 = 𝜋𝜋, prove that  𝑎𝑎 +  𝑏𝑏 +  𝑐𝑐 =  𝑎𝑎𝑏𝑏𝑐𝑐.  
+Comments of Examiners 
+Many candidates applied the correct formula but 
+made errors while solving further hence, couldn’t get 
+the required result.   
+ 
+ 
+MARKING SCHEME 
+Question 3 
+tan-1a + tan-1b + tan-1c =𝜋𝜋 
+tan-1� 𝑎𝑎+𝑏𝑏 1−𝑎𝑎𝑏𝑏� + tan−1 𝑐𝑐=𝜋𝜋 
+tan-1�
+𝑎𝑎+𝑏𝑏
+1−𝑎𝑎𝑏𝑏+𝑐𝑐
+1− 𝑎𝑎+𝑏𝑏 1−𝑎𝑎𝑏𝑏𝑐𝑐 �=𝜋𝜋 
+        tan-1 𝑎𝑎+𝑏𝑏+𝑐𝑐−𝑎𝑎𝑏𝑏𝑐𝑐 1−𝑎𝑎𝑏𝑏−𝑎𝑎𝑐𝑐−𝑏𝑏𝑐𝑐  = 𝜋𝜋 
+ 
+⇒
+𝑎𝑎+𝑏𝑏+𝑐𝑐−𝑎𝑎𝑏𝑏𝑐𝑐
+1−𝑎𝑎𝑏𝑏−𝑎𝑎𝑐𝑐−𝑏𝑏𝑐𝑐 = tan 𝜋𝜋 = 0 
+                                 ⇒ a+b+c = abc 
+ 
+Alternate:    tan-1� 𝑎𝑎+𝑏𝑏 1−𝑎𝑎𝑏𝑏� = 𝜋𝜋−tan-1c 
+𝑎𝑎+𝑏𝑏
+1−𝑎𝑎𝑏𝑏 = tan (𝜋𝜋 − 𝑡𝑡𝑎𝑎𝑛𝑛−1c) 
+𝑎𝑎+𝑏𝑏
+1−𝑎𝑎𝑏𝑏 = − c                                                                 
+a+b+c = abc 
+ 
+Question 4 [4] 
+Use properties of determinants to solve for x: 
+               �
+𝑥𝑥 + 𝑎𝑎 𝑏𝑏 𝑐𝑐
+𝑐𝑐 𝑥𝑥 + 𝑏𝑏 𝑎𝑎
+𝑎𝑎 𝑏𝑏 𝑥𝑥 + 𝑐𝑐
+� =  0 𝑎𝑎𝑛𝑛𝑑𝑑 𝑥𝑥 ≠ 0. 
+ 
+Comments of Examiners 
+Most of the candidates made errors while applying 
+the properties of determinants in the correct order. 
+Hence, they failed to take common factor                               
+(x+ a+ b+ c) and could not simplify the 
+determinant. 
+ 
+ 
+  Suggestions for teachers 
+Elucidate all properties of 
+determinants and their application. 
+ 
+   Suggestions for teachers 
+Give adequate practice in solving 
+problems on different types of inverse 
+trigonometric functions. 
+15 
+ 
+MARKING SCHEME 
+Question 4 
+C1 + C2 + C3 
+�
+𝑥𝑥 + 𝑎𝑎 + 𝑏𝑏 + 𝑐𝑐 𝑏𝑏 𝑐𝑐
+𝑥𝑥 + 𝑎𝑎 + 𝑏𝑏 + 𝑐𝑐 𝑥𝑥 + 𝑏𝑏 𝑎𝑎
+𝑥𝑥 + 𝑎𝑎 + 𝑏𝑏 + 𝑐𝑐 𝑏𝑏 𝑥𝑥 + 𝑐𝑐
+� = (x + a + b + c) �
+1 𝑏𝑏 𝑐𝑐
+1 𝑥𝑥 + 𝑏𝑏 𝑎𝑎
+1 𝑏𝑏 𝑥𝑥 + 𝑐𝑐
+� 
+R1−R3 
+(x+a+b+c). �
+0 0 −𝑥𝑥
+1 𝑥𝑥 + 𝑏𝑏 𝑎𝑎
+1 𝑏𝑏 𝑥𝑥 + 𝑐𝑐
+� 
+(x + a+ b + c). [-𝑥𝑥 (b – x – b)] 
+x2 (x + a + b + c) = 0 
+⇒x = - (a + b + c)                                                   
+ 
+Question 5      [4] 
+(a) Show that the function f(x) =     
+𝑥𝑥2, 𝑥𝑥 ≤ 1
+1
+𝑥𝑥  , 𝑥𝑥 > 1  is continuous at x = 1 but not 
+differentiable. 
+ 
+OR  
+(b) Verify Rolle’s theorem for the following function: 𝑓𝑓(𝑥𝑥) =  𝑒𝑒−𝑥𝑥 𝑠𝑠𝑠𝑠𝑛𝑛 𝑥𝑥   on   [0, 𝜋𝜋]  
+ 
+Comments of Examiners 
+(a) Many candidates successfully attempted 
+continuity of the function correctly but failed to 
+calculate LH derivative and RH derivative. 
+(b) While this question was attempted correctly by 
+majority of  the candidates, a few candidates could 
+not write the correct intervals. 
+ 
+ 
+ 
+MARKING SCHEME 
+Question 5 
+(a) LHL:  𝑙𝑙𝑡𝑡         𝑓𝑓(𝑥𝑥) = 𝑙𝑙𝑡𝑡  𝑥𝑥2
+𝑥𝑥 → 1− 𝑥𝑥 → 1− = 1 
+RHL   𝑙𝑙𝑡𝑡         𝑓𝑓(𝑥𝑥) = 𝑙𝑙𝑡𝑡  1 𝑥𝑥
+𝑥𝑥 → 1+ 𝑥𝑥 → 1+
+= 1 
+∴ 𝐿𝐿𝐿𝐿𝐿𝐿 = 𝑅𝑅𝐿𝐿𝐿𝐿 
+    The f(x) is continuous at x = 1 
+𝐿𝐿𝐿𝐿𝐿𝐿 =  𝑙𝑙𝑡𝑡        ℎ → 0− 𝑓𝑓(1 + ℎ) − 𝑓𝑓(1) ℎ =  𝑙𝑙𝑡𝑡            ℎ → 0− (1 + ℎ)2 − 1 ℎ = 2 
+   Suggestions for teachers 
+− Explain the concept of continuity and 
+differentiability of a function with 
+ample examples. 
+− Explain the Mean value theorem in 
+detail including difference between the 
+closed and open intervals with their 
+significance by sketching the graph of 
+the same. 
+ 
+16 
+ 
+   RHD = 𝑙𝑙𝑡𝑡        ℎ → 0+ 𝑓𝑓(1+ℎ)−𝑓𝑓(1) ℎ =  𝑙𝑙𝑡𝑡            ℎ → 0+
+1
+1+ℎ−1
+ℎ =  
+−ℎ
+ℎ(1+ℎ) 
+ 
+         LHD ≠ RHD                                                                        
+⇒f is not derivable at x = 1.                         
+OR 
+(b) f(x) = e-x sin x is continuous in [0, 𝜋𝜋] 
+        f1(x) = e-x (cos x − sin x) exists in (0, 𝜋𝜋)                         
+        f (0) = f (𝜋𝜋) = 0 
+Rolle’s theorem conditions are satisfied. 
+∴ there exists at least one value of x = c 
+   such that f1(c) = 0 
+∴  f1(c) =  e−𝑐𝑐(cos c –  sinc) = 0 
+⇒𝑐𝑐𝑐𝑐𝑠𝑠𝑐𝑐 − 𝑠𝑠𝑠𝑠𝑛𝑛𝑐𝑐 = 0 
+⇒𝑐𝑐 =  𝜋𝜋 4� 𝜖𝜖 (0, 𝜋𝜋) 
+Question 6 
+[4] 
+If 𝑥𝑥 =  𝑡𝑡𝑎𝑎𝑛𝑛 �
+1
+𝑎𝑎 𝑙𝑙𝑐𝑐𝑙𝑙 𝑦𝑦� , 𝑝𝑝𝑝𝑝𝑐𝑐𝑑𝑑𝑒𝑒 𝑡𝑡ℎ𝑎𝑎𝑡𝑡 (1 +  𝑥𝑥2) 𝑑𝑑2𝑑𝑑 𝑑𝑑𝑥𝑥2 +  (2𝑥𝑥 − 𝑎𝑎) 𝑑𝑑𝑑𝑑 𝑑𝑑𝑥𝑥 = 0  
+Comments of Examiners 
+Most of the candidates successfully attempted the 
+first derivative part but made errors in differentiating 
+second time by applying chain rule. Some candidates 
+could not simplify to get the required result. 
+ 
+ 
+MARKING SCHEME 
+Question 6 
+x = tan �
+1
+𝑎𝑎 log 𝑦𝑦� 
+1
+𝑎𝑎 log 𝑦𝑦 = 𝑡𝑡𝑎𝑎𝑛𝑛−1𝑥𝑥 
+1
+𝑦𝑦 . 𝑑𝑑𝑦𝑦 𝑑𝑑𝑥𝑥 = 𝑎𝑎. 1 1 + 𝑥𝑥2 
+(1 + 𝑥𝑥2) 𝑑𝑑𝑦𝑦 𝑑𝑑𝑥𝑥 = 𝑎𝑎𝑦𝑦 
+(1 + 𝑥𝑥2) 𝑑𝑑2𝑦𝑦 𝑑𝑑𝑥𝑥2 + 2𝑥𝑥. 𝑑𝑑𝑦𝑦 𝑑𝑑𝑥𝑥 = 𝑎𝑎 𝑑𝑑𝑦𝑦 𝑑𝑑𝑥𝑥 
+(1 + 𝑥𝑥2) 𝑑𝑑2𝑦𝑦 𝑑𝑑𝑥𝑥2 + (2𝑥𝑥 − 𝑎𝑎) 𝑑𝑑𝑦𝑦 𝑑𝑑𝑥𝑥 = 0 
+ 
+ 
+ 
+ 
+   Suggestions for teachers 
+Train students to solve different types of 
+questions and proving the result in the 
+process of differentiating and 
+simplifying the equation. 
+ 
+17 
+ 
+Question 7     [4] 
+Evaluate:  ∫ 𝑡𝑡𝑎𝑎𝑛𝑛−1 √𝑥𝑥 𝑑𝑑𝑥𝑥 
+ 
+ 
+ 
+Comments of Examiners 
+Most of the candidates made errors in 
+substitution and simplification or applying 
+integration by parts concept for further 
+simplification. 
+ 
+MARKING SCHEME 
+Question 7 
+ ∫ 𝑡𝑡𝑎𝑎𝑛𝑛−1 √𝑥𝑥dx   let √𝑥𝑥 = 𝑡𝑡 
+x = t2 
+dx = 2tdt 
+2 � 𝑡𝑡 𝑡𝑡𝑎𝑎𝑛𝑛−1 (𝑡𝑡)𝑑𝑑𝑡𝑡 
+2 �𝑡𝑡𝑎𝑎𝑛𝑛−1(𝑡𝑡). 𝑡𝑡2
+2 −  ∫
+1
+1+𝑡𝑡2 .
+𝑡𝑡2
+𝑑𝑑𝑡𝑡�                                     
+= 𝑡𝑡2. 𝑡𝑡𝑎𝑎𝑛𝑛−1(𝑡𝑡) − � 𝑡𝑡2
+1 + 𝑡𝑡2  𝑑𝑑𝑡𝑡 
+       = 𝑡𝑡2. 𝑡𝑡𝑎𝑎𝑛𝑛−1(𝑡𝑡) −  ∫ 1𝑑𝑑𝑡𝑡 + ∫ 1 1+𝑡𝑡2 𝑑𝑑𝑡𝑡                 
+       = 𝑡𝑡2. 𝑡𝑡𝑎𝑎𝑛𝑛−1(𝑡𝑡) − 𝑡𝑡 + 𝑡𝑡𝑎𝑎𝑛𝑛−1(𝑡𝑡) + 𝑐𝑐                   
+       = 𝑥𝑥𝑡𝑡𝑎𝑎𝑛𝑛−1√𝑥𝑥 − √𝑥𝑥 + 𝑡𝑡𝑎𝑎𝑛𝑛−1√𝑥𝑥 +  𝑐𝑐  
+Question 8 [4] 
+(a) Find the points on the curve 𝑦𝑦 =  4𝑥𝑥3 –  3𝑥𝑥 +  5 at which the equation of the 
+tangent is parallel to the x-axis.  
+OR  
+(b) Water is dripping out from a conical funnel of semi-vertical angle  𝜋𝜋 4  at the uniform 
+rate of 2 cm2/sec in the surface, through a tiny hole at the vertex of the bottom. When 
+the slant height of the water level is 4 cm, find the rate of decrease of the slant height 
+of the water. 
+ 
+Comments of Examiners 
+(a) This question was solved correctly by most of 
+the candidates.  A few candidates made 
+mistakes while finding the point of contact at 
+which the equation of tangent to the curve 
+where tangent is parallel to the x-axis. 
+(b) Many candidates considered volume as 
+function instead of surface area. Majority of 
+candidates did not apply proper sign though it 
+   Suggestions for teachers 
+− Explain geometrical interpretation of     
+differentiation with ample examples.  
+− Interpret all concepts of application of     
+derivatives and allow students to 
+practice a number of problems based 
+on derivatives.   
+− Emphasise the difference between rate 
+of increase and rate of decrease. 
+ 
+   Suggestions for teachers 
+Give adequate practice in solving 
+problems based on integration by parts. 
+18 
+ 
+was specified in the question that find the rate of decrease of the slant height of the water. 
+ 
+MARKING SCHEME 
+Question 8 
+(a) y = 4x3 – 3x + 5  
+ 
+𝑑𝑑𝑑𝑑
+𝑑𝑑𝑥𝑥 = 12𝑥𝑥3 − 3                                      
+∵tangent is parallel to x – axis 
+𝑑𝑑𝑑𝑑
+𝑑𝑑𝑥𝑥 = 0  
+∴ 12𝑥𝑥2 − 3 = 0 ⇒ 𝑥𝑥 =  ± 1 2                      
+when x = 1 2  ,   � y = 4· 1 8 − 3 2 + 5 =  1 2 − 3 2 + 5 = 1−3+10 2 = 4 
+                                                     (
+1
+2 , 4) 
+𝑥𝑥 =  −
+1
+2  , 𝑦𝑦 = 4 ·
+−1
+8 +
+3
+2 + 5 = 
+−1
+2 +
+3
+2 + 5 
+−1 + 3 + 10
+2 = 6 
+                                                    (−
+1
+2 , 6)  
+ 
+OR 
+(b) Let 𝑝𝑝 be the radius and 𝑙𝑙 be the slant height of water surface. 
+                    sin 𝜋𝜋 4� =  𝑟𝑟 𝑙𝑙  
+S = 𝜋𝜋𝑝𝑝𝑙𝑙    𝑎𝑎𝑛𝑛𝑑𝑑 𝑝𝑝 = 𝑙𝑙 ·
+1
+√2        
+ 
+=  𝜋𝜋. 𝑙𝑙.
+𝑙𝑙
+√2 =
+1
+√2  𝜋𝜋 𝑙𝑙2         
+𝑑𝑑𝑑𝑑
+𝑑𝑑𝑡𝑡 =
+1
+√2  𝜋𝜋. 2𝑙𝑙.
+𝑑𝑑𝑙𝑙
+𝑑𝑑𝑡𝑡               
+given that
+𝑑𝑑𝑑𝑑
+𝑑𝑑𝑡𝑡 =  −2 𝑐𝑐𝑚𝑚2/𝑠𝑠 
+ 
+        −2 =  
+𝜋𝜋
+√2 .2 𝑙𝑙.
+𝑑𝑑𝑙𝑙
+𝑑𝑑𝑡𝑡 
+𝑎𝑎𝑡𝑡 𝑙𝑙 = 4 𝑐𝑐𝑚𝑚 ,
+𝑑𝑑𝑙𝑙
+𝑑𝑑𝑡𝑡 =  
+−√2
+4𝜋𝜋  𝑐𝑐𝑚𝑚/𝑠𝑠   
+ 
+ 
+Question 9 [4] 
+(a) Solve: 𝑠𝑠𝑠𝑠𝑛𝑛𝑥𝑥 𝑑𝑑𝑑𝑑 𝑑𝑑𝑥𝑥 − 𝑦𝑦 = 𝑠𝑠𝑠𝑠𝑛𝑛𝑥𝑥. tan 𝑥𝑥 2    
+OR  
+(b) The population of a town grows at the rate of 10% per year. Using differential 
+equation, find how long will it take for the population to grow 4 times. 
+ 
+r 
+l 
+𝜋𝜋 4�  
+……..
+……. ……… ……. …. … … … … … … … … … … … 
+ … 
+… 
+ … 
+… 
+19 
+ 
+Comments of Examiners 
+(a) Most candidates made errors while 
+transforming into linear differential equation 
+and in finding the integrating factor. Many 
+candidates did not express the answer in terms 
+of constant ‘C’. 
+(b)  Not many candidates attempted this question    
+correctly. Some candidates did not have any 
+basic knowledge of applications of differential 
+equations while a few candidates did not use 
+the initial value correctly. 
+ 
+MARKING SCHEME 
+Question 9 
+Sin x 
+𝑑𝑑𝑑𝑑
+𝑑𝑑𝑥𝑥 − 𝑦𝑦 = 𝑠𝑠𝑠𝑠𝑛𝑛𝑥𝑥.  𝑡𝑡𝑎𝑎𝑛𝑛 
+𝑥𝑥
+2 
+𝑑𝑑𝑑𝑑
+𝑑𝑑𝑥𝑥 − 𝑦𝑦. 𝑐𝑐𝑐𝑐𝑠𝑠𝑒𝑒𝑐𝑐 𝑥𝑥 = tan
+𝑥𝑥
+2  
+� 𝑃𝑃𝑑𝑑𝑥𝑥 =  − � 𝑐𝑐𝑐𝑐𝑠𝑠𝑒𝑒𝑥𝑥 𝑑𝑑𝑥𝑥 =  − log  𝑡𝑡𝑎𝑎𝑛𝑛�𝑥𝑥 2� � 
+                    I.F = 𝑒𝑒∫ 𝑃𝑃𝑑𝑑𝑥𝑥 =  𝑒𝑒− log tan𝑥𝑥 2 = 1 𝑡𝑡𝑎𝑎𝑡𝑡𝑥𝑥 2�               
+                     Sol. 𝑦𝑦.
+1
+𝑡𝑡𝑎𝑎𝑡𝑡𝑥𝑥 2� =  ∫ 𝑡𝑡𝑎𝑎𝑛𝑛 𝑥𝑥 2� . 1 𝑡𝑡𝑎𝑎𝑡𝑡𝑥𝑥 2� 𝑑𝑑𝑥𝑥 + 𝑐𝑐              
+𝑦𝑦.
+1
+𝑡𝑡𝑎𝑎𝑡𝑡𝑥𝑥 2� = 𝑥𝑥 + 𝑐𝑐                                                    
+𝑦𝑦. cot 𝑥𝑥 2� = 𝑥𝑥 + 𝑐𝑐 
+ 
+(b) Let initial population be: 𝑃𝑃0 and population after 𝑡𝑡 years be 𝑃𝑃. 
+𝑑𝑑𝑝𝑝
+𝑑𝑑𝑡𝑡 = 10% 𝑐𝑐𝑓𝑓 𝑃𝑃 ⟹  𝑑𝑑𝑃𝑃 𝑃𝑃 =  1 10  𝑑𝑑𝑡𝑡 
+� 1 𝑃𝑃 𝑑𝑑𝑃𝑃 = 1 10 � 𝑑𝑑𝑡𝑡 
+log 𝑃𝑃 = 1 10 . 𝑡𝑡 + 𝑐𝑐 
+When 𝑡𝑡 = 0, 𝑃𝑃 = 𝑃𝑃0 ⟹ log 𝑃𝑃0 = 𝑐𝑐 
+log 𝑃𝑃 = 1 10 . 𝑡𝑡 + log 𝑃𝑃0 
+log 𝑃𝑃 𝑃𝑃0 = 1 10 . 𝑡𝑡 
+Since population grows 4 times,  𝑃𝑃 = 4𝑃𝑃0 
+∴  log 4 =
+1
+10 . 𝑡𝑡 ⟹ 𝑡𝑡 = 10 log 4 =  20 log 2years 
+ 
+ 
+ 
+    Suggestions for teachers 
+- Illustrate all types of differential 
+equations with their applications and 
+give adequate practice on various 
+types of problems.  
+- Explain the significance of constant 
+in the solution of differential 
+equation. 
+ 
+20 
+ 
+Question 10 [6] 
+(a) Using matrices, solve the following system of equations: 
+2𝑥𝑥 –  3𝑦𝑦 +  5𝑧𝑧 =  11 
+               3𝑥𝑥 +  2𝑦𝑦 –  4𝑧𝑧 =  −5 
+               𝑥𝑥 +  𝑦𝑦 –  2𝑧𝑧 = – 3 
+ 
+OR  
+(b) Using elementary transformation, find the inverse of the matrix: 
+             �
+0 1 2
+1 2 3
+3 1 1
+� 
+ 
+Comments of Examiners 
+(a) Most of the candidates attempted the question 
+correctly. A few candidates made errors while 
+calculating cofactors which resulted in incorrect 
+adjoint matrix. 
+(b) A few candidates applied both row and column 
+operations in the same matrix. In a number of 
+cases, errors were committed by at the third 
+stage of simplification and further. 
+ 
+ 
+ 
+ 
+ 
+MARKING SCHEME 
+Question 10 
+(a) Solve the following system of equations: 
+2𝑥𝑥 − 3𝑦𝑦 + 5𝑧𝑧 = 11 
+3𝑥𝑥 + 2𝑦𝑦 − 4𝑧𝑧 = −5 
+𝑥𝑥 + 𝑦𝑦 − 2𝑧𝑧 = −3 
+�
+2 −3 5
+3 2 −4
+1 1 −2
+� �
+𝑥𝑥
+𝑦𝑦
+𝑧𝑧
+� =  �
+11
+−5
+−3
+�     det A = −1      
+       𝐴𝐴𝐴𝐴 = 𝐵𝐵 
+𝐴𝐴 =  𝐴𝐴−1𝐵𝐵                             
+ 
+Adj A= �
+0 −1 2
+2 −9 23
+1 −5 13
+�                 
+ 
+   Suggestions for teachers 
+− Explain every property of matrices 
+with a number of examples.  
+− Stress upon developing logical and 
+reasoning skills to apply the correct 
+property of matrix. 
+− Ensure that basic concepts of inverse of 
+a matrix and its properties are clear to 
+students. Adequate practice should be 
+given to students for solving equations 
+by inverse matrix method. 
+ 
+21 
+ 
+𝐴𝐴 = �
+𝑥𝑥
+𝑦𝑦
+𝑧𝑧
+� =  1 𝑑𝑑𝑒𝑒𝑡𝑡𝐴𝐴 . 𝑎𝑎𝑑𝑑𝑎𝑎𝐴𝐴. 𝐵𝐵 
+=  
+1
+−1 �
+0 −1 2
+2 −9 23
+1 −5 13
+� �
+11
+−5
+−3
+�               
+        = �
+1
+2
+3
+�                    
+     ∴ 𝑥𝑥 = 1, 𝑦𝑦 = 2. 𝑧𝑧 = 3 
+OR 
+(b) Using 
+�
+0 1 2
+1 2 3
+3 1 1
+� = �
+1 0 0
+0 1 0
+0 0 1
+�   𝐴𝐴  
+R3:R3−3𝑅𝑅2 
+�
+0 1 2
+1 2 3
+0 −5 −8
+� = �
+1 0 0
+0 1 0
+0 −3 1
+�   𝐴𝐴 
+R1↔   R2                                                                                
+�
+1 2 3
+0 1 2
+0 −5 −8
+� = �
+0 1 0
+1 0 0
+0 −3 1
+�   𝐴𝐴 
+R3: R3 + 5R2 
+�
+1 2 3
+0 1 2
+0 0 2
+� = �
+0 1 0
+1 0 0
+5 −3 1
+�   𝐴𝐴 
+R1: R1 −2R2 
+�
+1 0 −1
+0 1 2
+0 0 2
+� = �
+−2 1 0
+1 0 0
+5 −3 1
+�   𝐴𝐴 
+R2:  R2 – R3 
+�
+1 0 −1
+0 1 0
+0 0 2
+� = �
+−2 1 0
+−4 3 −1
+5 −3 1
+�   𝐴𝐴                                                         
+R1: R1 + 
+1
+2 R3 
+∴ �
+1 0 0
+0 1 0
+0 0 2
+� = �
+1
+2 − 1 2 1 2
+−4 3 −1
+5 −3 1
+�   𝐴𝐴 
+R3: 
+1
+2 R3 
+22 
+ 
+�
+1 0 0
+0 1 0
+0 0 1
+� = �−
+1
+2 −
+1
+2
+1
+2
+4 3 −1
+5
+2 −
+3
+2
+1
+2
+�   𝐴𝐴                                                       
+∴    𝐴𝐴−1 =  
+⎣
+⎢
+⎢
+⎢
+⎡ 1 2 − 1 2 1 2
+−4 3 −1
+5
+2 − 3 2 1 2 ⎦ ⎥ ⎥
+⎥
+⎤
+ 
+ 
+ 
+Question 11 [4] 
+A speaks truth in 60% of the cases, while B in 40% of the cases.  In what percent of cases 
+are they likely to contradict each other in stating the same fact? 
+ 
+Comments of Examiners 
+Most of the candidates attempted this question 
+correctly but left the result as a fraction/decimal 
+fraction. A few candidates made errors while applying 
+the concept of p. q1 +q. p1. 
+ 
+ 
+ 
+ 
+MARKING SCHEME 
+Question 11 
+Let A speaks truth is event A and B speaks truth is event B. 
+P(A) = 60% = 
+60
+100      P(A�) = 40 100                        
+P(B) = 40% = 
+40
+100      P(B�) = 60 100                        
+Required probability = P(A). P(B�) +  P(A�). P(B) 
+                                  = 
+60
+100 ×
+60
+100 +
+40
+100 ×
+40
+100      
+                                 =
+5200
+10000 =
+52
+100  × 100 = 52%   
+ 
+ 
+ 
+Question 12 [6] 
+A cone is inscribed in a sphere of radius 12 cm.  If the volume of the cone is maximum, find 
+its height. 
+ 
+   Suggestions for teachers 
+− Advise students to read the question 
+paper and each question carefully and 
+note what is to be answered. 
+− Ensure exhaustive understanding on the 
+concepts of probability. 
+ 
+23 
+ 
+Comments of Examiners 
+Most of the candidates attempted this question 
+incorrectly.  Some candidates could not express 
+volume of the cone as a function in mathematical 
+form. A number of calculation mistakes were also 
+made while differentiating. 
+ 
+ 
+ 
+ 
+MARKING SCHEME 
+Question 12 
+ Let 𝑝𝑝 be the radius of cone and  
+Radius of sphere = 12cm and 
+Height of the cone = ℎ 
+∴  ℎ =  12 +  𝑥𝑥 
+Volume of cone = 
+1
+3 𝜋𝜋𝑝𝑝2ℎ 
+= 
+1
+3 𝜋𝜋(122 − 𝑥𝑥2)(12 + 𝑥𝑥) 
+= 
+1
+3 𝜋𝜋(144 − 𝑥𝑥2)(12 + 𝑥𝑥)                     
+𝑑𝑑𝑑𝑑
+𝑑𝑑𝑥𝑥= 
+1
+3 𝜋𝜋[(144 − 𝑥𝑥2) 1 +  (12 + 𝑥𝑥)(−2𝑥𝑥)] 
+= 
+1
+3 𝜋𝜋[144 − 𝑥𝑥2 − 24𝑥𝑥 − 2𝑥𝑥2]               
+= 
+1
+3 𝜋𝜋[144 − 24𝑥𝑥 − 3𝑥𝑥2] 
+𝑑𝑑𝑑𝑑
+𝑑𝑑𝑥𝑥 = 0 ⇒ 144 − 24𝑥𝑥 −  3𝑥𝑥2 = 0A1 
+𝑥𝑥2 + 8𝑥𝑥 − 48 = 0                            
+(𝑥𝑥 + 12)(𝑥𝑥 − 4) = 0 
+𝑥𝑥 =  −12      𝑐𝑐𝑝𝑝 𝑥𝑥 = 4 
+at x = 4 
+𝑑𝑑2𝑑𝑑 
+𝑑𝑑𝑥𝑥2 =
+1
+3 𝜋𝜋[−24 − 𝑏𝑏𝑥𝑥] < 0                              
+at 𝑥𝑥 = 4  𝑑𝑑.  of cone is maximum 
+∴  height of cone = h = 12 + x 
+= 16 cm                                                                                
+ 
+ 
+Question 13 [6] 
+(a) Evaluate:   ∫ 𝑥𝑥−1 √𝑥𝑥2−𝑥𝑥 dx  
+OR  
+(b) Evaluate: ∫ 𝑐𝑐𝑐𝑐𝑑𝑑2𝑥𝑥 1+𝑑𝑑𝑠𝑠𝑡𝑡𝑥𝑥 𝑐𝑐𝑐𝑐𝑑𝑑𝑥𝑥 𝜋𝜋 2⁄ 0 𝑑𝑑𝑥𝑥  
+  Suggestions for teachers 
+- Explain exhaustively the concept of 
+maxima, minima and its application. 
+Give practice in problems based on 
+maxima and minima.  
+− Give adequate practice on mensuration 
+related concepts and problems. 
+r 
+x 
+12 
+12 
+24 
+ 
+Comments of Examiners 
+(a) Many candidates applied incorrect techniques for 
+solution of different types of integrals. 
+(b) A number of candidates could not attempt the 
+question correctly due to incorrect use of properties 
+of definite integrals and using incorrect  methods  
+to evaluate integrals. 
+ 
+ 
+ 
+ 
+ 
+MARKING SCHEME 
+Question 13 
+(a)          =  � 𝑥𝑥 − 1
+√𝑥𝑥2 − 𝑥𝑥 𝑑𝑑𝑥𝑥,    𝑥𝑥 − 1 =  𝜆𝜆(2𝑥𝑥 − 1) + 𝜇𝜇 
+⇒𝜆𝜆 =  
+1
+2 , 𝜇𝜇 =
+1
+2 
+   = 
+1
+2 ∫
+(2𝑥𝑥−1)
+√𝑥𝑥2−𝑥𝑥  𝑑𝑑𝑥𝑥 −
+1
+2
+1
+√𝑥𝑥2−𝑥𝑥  𝑑𝑑𝑥𝑥                 
+ 
+  = 
+1
+2 . 2  √𝑥𝑥2 − 𝑥𝑥   −  1 2 1 ��𝑥𝑥−1 2� 2 −�1 2� 2                             
+  = √𝑥𝑥2 − 𝑥𝑥   − 1 2  . log[(𝑥𝑥 − 1 2) + √𝑥𝑥2 − 𝑥𝑥] 
+ 
+ = √𝑥𝑥2 − 𝑥𝑥 − 1 2 log[(𝑥𝑥 − 1 2 ) + √𝑥𝑥2 − 𝑥𝑥] +  𝐶𝐶                     
+OR 
+(b) ∫ 𝑐𝑐𝑐𝑐𝑑𝑑2𝑥𝑥 1+𝑑𝑑𝑠𝑠𝑡𝑡𝑥𝑥 cos 𝑥𝑥 𝜋𝜋 2⁄ 0 dx 
+I =  ∫
+𝑐𝑐𝑐𝑐𝑑𝑑2(𝜋𝜋 2− ⁄ 𝑥𝑥)
+1+sin (𝜋𝜋 𝑥𝑥−⁄ 𝑥𝑥) cos(𝜋𝜋 2−𝑥𝑥)⁄
+𝜋𝜋 2⁄
+0 dx 
+I = ∫
+𝑑𝑑𝑠𝑠𝑡𝑡2𝑥𝑥
+1+𝑐𝑐𝑐𝑐𝑑𝑑𝑥𝑥.𝑑𝑑𝑠𝑠𝑡𝑡𝑥𝑥
+𝜋𝜋 2⁄
+0 𝑑𝑑𝑥𝑥     
+ 
+Adding (1) and (2) 
+2I = ∫
+1
+1+sin𝑥𝑥 𝑐𝑐𝑐𝑐𝑑𝑑𝑥𝑥
+𝜋𝜋 2⁄
+0 dx 
+ 
+Dividing N & D by cos2x 
+ 
+=∫
+𝑑𝑑𝑠𝑠𝑐𝑐2𝑥𝑥𝑑𝑑𝑥𝑥
+𝑑𝑑𝑠𝑠𝑐𝑐2𝑥𝑥+𝑡𝑡𝑎𝑎𝑡𝑡𝑥𝑥 𝑑𝑑𝑥𝑥
+𝜋𝜋 2⁄
+0               
+ Let tan x = t  sec2 xdx = dt and 𝑥𝑥 =  0 t = 0: x = 𝜋𝜋 2⁄  t = ∞ 
+= ∫
+𝑑𝑑𝑡𝑡
+𝑡𝑡2+𝑡𝑡+1
+∞
+0                    
+ 
+   Suggestions for teachers 
+− Teach comprehensively all standard 
+methods of integrals, problems based on 
+them, definite integrals, their basic 
+properties and the problems based on 
+them. 
+− Ample practice of solving different 
+types of problems should be given to 
+students. 
+25 
+ 
+= � 𝑑𝑑𝑡𝑡
+�𝑡𝑡 + 1 2� 2 + �√3 2 � 2
+∞
+0
+ 
+= �tan−1 �2𝑡𝑡 + 1
+√3
+��
+0
+∞
+ 
+  2I = 
+2𝜋𝜋
+3√3 ⟹  I = 
+𝜋𝜋
+3√3 
+ 
+Question 14  [6] 
+From a lot of 6 items containing 2 defective items, a sample of 4 items are drawn at random.  
+Let the random variable 𝐴𝐴 denote the number of defective items in the sample.  If the sample 
+is drawn without replacement, find: 
+ 
+(a) The probability distribution of  𝐴𝐴  
+(b) Mean of 𝐴𝐴  
+(c) Variance of 𝐴𝐴  
+Comments of Examiners 
+Most of the candidates used the concept of Binomial 
+probability distribution to solve this problem. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+MARKING SCHEME 
+Question 14 
+Random variable X: 0 , 1, 2, values (defective items) 
+P(X=0) = 
+4𝐶𝐶4
+6𝐶𝐶4
+ = 
+1
+15 , 𝑃𝑃(𝐴𝐴 = 1) =  2𝐶𝐶1×4𝐶𝐶3 6𝐶𝐶4 = 8 15 
+P(X=2) = 
+2𝐶𝐶2×4𝐶𝐶2
+6𝐶𝐶4
+=
+6
+15 
+Probability Distribution    
+Defective items (xi)          0           1        2 
+Probability, 𝑃𝑃𝑠𝑠                      
+1
+15           
+8
+15            
+6
+15 
+                 𝑃𝑃𝑠𝑠𝑥𝑥𝑠𝑠 2                        0          8 15            24 15 
+Mean = ∑ 𝑝𝑝𝑠𝑠 𝑥𝑥𝑠𝑠 =           1 15 . 0 + 8 15 . 1 + 6 15 . 2 
+                         =           
+8
+15 +  
+12
+15                       =  
+20
+15 =  
+4
+3     
+Variance:                       ∑ 𝑝𝑝𝑠𝑠 𝑥𝑥𝑠𝑠 2 −  (∑ 𝑝𝑝𝑠𝑠 𝑥𝑥𝑠𝑠)2      
+                         =             
+32
+15 −  �
+20
+15�
+2
+ 
+ 
+                         =            
+32
+15 −  
+400
+225                 =  
+480−400
+225   = 
+80
+225  = 
+16
+45          
+   Suggestions for teachers 
+- Ensure that students understand the 
+concepts of probability distribution, 
+Binomial probability distribution and 
+their conditions.  
+− Sufficient practise on different types 
+of probability distribution problems 
+should be given. 
+ 
+ 
+ 
+26 
+ 
+SECTION B (20 Marks) 
+Question 15 [3×2] 
+(a) Find 𝜆𝜆 if the scalar projection of 𝑎𝑎⃗  =  𝜆𝜆𝚤𝚤̂ +  𝚥𝚥̂ +  4𝑘𝑘� on 𝑏𝑏�⃗  =  2𝚤𝚤̂  + 6𝚥𝚥̂ + 3𝑘𝑘� is   4 units.  
+(b) The Cartesian equation of a line is: 2𝑥𝑥 –  3 =  3𝑦𝑦 +  1 =  5 –  6𝑧𝑧.  Find the vector 
+equation of a line passing through (7, −5, 0) and parallel to the given line. 
+ 
+(c) Find the equation of the plane through the intersection of the planes 
+    𝑝𝑝⃗. (𝚤𝚤̂  + 3𝚥𝚥̂   – 𝑘𝑘�) = 9 and 𝑝𝑝⃗.(2𝚤𝚤̂ –𝚥𝚥̂ + 𝑘𝑘�) = 3 and passing through the origin. 
+ 
+Comments of Examiners 
+(a) Most of the candidates calculated dot product     
+instead of applying projection formula. 
+(b) Most candidates made errors while writing the 
+equation of a line in the symmetric form and 
+finding direction ratios of the line. Some 
+candidates transformed cartesian form of line into 
+vector equation incorrectly. 
+(c) A few candidates wrote incorrect equation of 
+family of plane and applied incorrect condition to 
+find the constant. 
+ 
+MARKING SCHEME 
+Question 15 
+(a) Scalar projection of a on b = 𝑎𝑎.𝑏𝑏 |𝑏𝑏|  
+                                           =
+2𝜆𝜆+6+12
+√4+36+9 =  
+2𝜆𝜆+18
+7 = 4         
+                                             𝜆𝜆 = 5    
+(b) 2x – 3 = 3y + 1 = 5− 6z 
+𝑥𝑥−3 2�
+1 2� =  
+𝑑𝑑+ 1 3�
+1 3�  = 
+𝑧𝑧− 5 6�
+−1 6�  
+⇒ Direction ratios:
+1
+2  ,
+1
+3 , −
+1
+6  ⇒ 3, 2, −1        
+Equation of line passing through (7, −5, 0) and parallel to the above line 
+𝑝𝑝⃗ = (7𝚤𝚤̂ − 5𝚥𝚥̂ + 0𝑘𝑘� ) + λ (3𝚤𝚤̂ + 2𝚥𝚥̂ − 𝑘𝑘�) 
+(c) The equation of a plane through the intersection of: 
+𝑝𝑝⃗. �𝚤𝚤̂ + 3𝚥𝚥̂ − 𝑘𝑘�� = 9 𝑎𝑎𝑛𝑛𝑑𝑑 𝑝𝑝⃗. (2𝚤𝚤̂ − 𝚥𝚥̂ + 𝑘𝑘)� = 3 𝑠𝑠𝑠𝑠   
+[𝑝𝑝⃗. (𝚤𝚤̂ + 3𝚥𝚥̂ − 𝑘𝑘)� − 9] + 𝜆𝜆 �𝑝𝑝⃗. �2𝚤𝚤̂ −  𝚥𝚥̂ + 𝑘𝑘�� − 3� = 0   
+𝑝𝑝⃗�𝚤𝚤̂ + 3𝚥𝚥̂ − 𝑘𝑘�� + 𝜆𝜆[𝑝𝑝⃗. (2𝚤𝚤̂ −  𝚥𝚥̂ + 𝑘𝑘� )]= 3λ+9 
+   Suggestions for teachers 
+− Clarify the concept of scalar projection 
+of vector   thoroughly. 
+− Explain the concept of transforming    
+cartesian form to vector form and vice- 
+versa in detail. 
+− Revise frequently the concepts on 
+equation of plane through the 
+intersection of the planes. 
+- Adequate practise of problems based on 
+three-dimensional geometry must be 
+given. 
+ 
+27 
+ 
+𝑝𝑝⃗[�𝚤𝚤̂ + 3𝚥𝚥̂ − 𝑘𝑘�� + 𝜆𝜆�2𝚤𝚤̂ −  𝚥𝚥̂ + 𝑘𝑘��] = 3λ+9 
+∵ passing through origin. 
+3λ+9 = 0 ⇒ λ = −3                                           
+Required equation  𝑝𝑝.��⃗ [−5𝚤𝚤̂ + 6𝚥𝚥̂ − 4𝑘𝑘�] = 0                   
+    Alternate:  𝑥𝑥 + 3𝑦𝑦 − 𝑧𝑧 − 9 = 0  𝑎𝑎𝑛𝑛𝑑𝑑 2 𝑥𝑥 − 𝑦𝑦 + 𝑧𝑧 − 3 = 0 
+𝑥𝑥 + 3𝑦𝑦 − 𝑧𝑧 − 9 +  𝜆𝜆 (2𝑥𝑥 − 𝑦𝑦 + 𝑧𝑧 − 3) = 0 
+                                         −9 − 3 𝜆𝜆 = 0 ⇒  𝜆𝜆 =  −3            
+−5𝑥𝑥 + 6𝑦𝑦 − 4𝑧𝑧 = 0 
+5𝑥𝑥 − 6𝑦𝑦 + 4𝑧𝑧 = 0 
+ 
+Question 16 
+ 
+ 
+[4] 
+(a) If 𝐴𝐴, 𝐵𝐵, 𝐶𝐶 are three non-collinear points with position vectors 𝑎𝑎⃗, 𝑏𝑏�⃗, 𝑐𝑐⃗,    respectively, 
+then show that the length of the perpendicular from C on AB is       
+��𝑎𝑎�⃗×𝑏𝑏��⃗�+ �𝑏𝑏��⃗×𝑐𝑐⃗�+ �𝑏𝑏��⃗×𝑎𝑎�⃗��
+�𝑏𝑏��⃗− 𝑎𝑎�⃗�  .   
+ 
+OR  
+(b) Show that the four points 𝐴𝐴, 𝐵𝐵, 𝐶𝐶 𝑎𝑎𝑛𝑛𝑑𝑑 𝐿𝐿 with position vectors  
+    4𝚤𝚤̂ + 5𝚥𝚥̂ + 𝑘𝑘�, − 𝚥𝚥̂ − 𝑘𝑘� , 3𝚤𝚤̂ + 9𝚥𝚥̂ + 4𝑘𝑘� and 4(−𝚤𝚤̂ + 𝚥𝚥̂ +  𝑘𝑘�)  respectively, are coplanar. 
+ 
+ 
+Comments of Examiners 
+(a)  Very few candidates attempted this question. 
+(b) Majority of the candidates solved the question 
+correctly. A few candidates made calculation 
+errors in the process of simplification of scalar 
+triple product. 
+ 
+ 
+MARKING SCHEME 
+Question 16 
+(a) ∆ 𝐴𝐴𝐵𝐵𝐶𝐶 = 
+            = ½ �𝐴𝐴𝐵𝐵�����⃗� . (length of⊥from 𝐶𝐶 𝑡𝑡𝑐𝑐 𝐴𝐴𝐵𝐵).   
+ 
+            = ½ �𝑏𝑏�⃗ − 𝑎𝑎⃗�( length of ⊥ from C to AB)    
+   And ∆ 𝐴𝐴𝐵𝐵𝐶𝐶 = ½ |𝑎𝑎 × 𝑏𝑏 +  𝑏𝑏 × 𝑐𝑐 + 𝑐𝑐 × 𝑎𝑎)| 
+∴
+1
+2 �𝑏𝑏�⃗ − 𝑎𝑎⃗�  (length of  ⊥from C to AB) = ½ |𝑎𝑎 × 𝑏𝑏 +  𝑏𝑏 × 𝑐𝑐 + 𝑐𝑐 × 𝑎𝑎)| 
+length of  ⊥ from C to AB ==
+|𝑎𝑎×𝑏𝑏+ 𝑏𝑏×𝑐𝑐+𝑐𝑐×𝑎𝑎)|
+�𝑏𝑏�⃗−𝑎𝑎�⃗�  
+OR 
+(b) 𝐴𝐴𝐵𝐵�����⃗ = �−𝚥𝚥̂ − 𝑘𝑘�� − �4𝚤𝚤̂ + 5𝚥𝚥̂  + 𝑘𝑘�� = −4𝚤𝚤 � − 6𝚥𝚥̂ − 2𝑘𝑘�  
+C 
+   Suggestions for teachers 
+  - Explain exhaustively about the area of 
+triangle by using position vectors and 
+applications based on the concept. 
+  -  Advise students to concentrate on solving 
+a sum stepwise to avoid calculation 
+mistakes. 
+ 
+A B D 
+28 
+ 
+ 
+𝐴𝐴𝐶𝐶�����⃗ = �3𝚤𝚤̂ + 9𝚥𝚥̂ + 4𝑘𝑘�� − �4𝚤𝚤̂ + 5𝚥𝚥̂ + 𝑘𝑘�� = −𝚤𝚤̂ + 4𝚥𝚥̂ + 3𝑘𝑘�    
+ 
+𝐴𝐴𝐿𝐿�����⃗=4�−𝚤𝚤̂ + 𝚥𝚥̂ + 𝑘𝑘�� − �4𝚤𝚤̂ + 5𝚥𝚥̂ + 𝑘𝑘�� = −8𝚤𝚤̂ − 𝚥𝚥̂ + 3𝑘𝑘� 
+�𝐴𝐴𝐵𝐵�����⃗, 𝐴𝐴𝐶𝐶�����⃗, 𝐴𝐴𝐿𝐿�����⃗� = 0 
+�
+−4 −6 −2
+−1 4 3
+−8 −1 3
+� = −4 (15) + 6 (21) − 2 (33) 
+                               = −60 + 126 − 66 = 0 
+ 
+Question 17 [4] 
+(a) Draw a rough sketch of the curve and find the area of the region bounded by curve 
+𝑦𝑦2 = 8𝑥𝑥 and the line 𝑥𝑥 = 2. 
+ 
+      OR  
+(b) Sketch the graph of 𝑦𝑦 =  |𝑥𝑥 + 4|.  Using integration, find the area of the region 
+bounded by the curve 𝑦𝑦 =  |𝑥𝑥 + 4| and 𝑥𝑥 = −6 𝑎𝑎𝑛𝑛𝑑𝑑 𝑥𝑥 = 0. 
+ 
+ 
+ 
+Comments of Examiners 
+(a) Many candidates identified the symmetry of the 
+curve about X-axis incorrectly and either did not 
+apply correct limits or considered area twice the 
+result. In most of the cases, rough sketch of the 
+curve was not drawn correctly. 
+(b) Quite a few candidates attempted this question. 
+Many candidates did not understand the concept 
+of absolute value function and could not identify 
+the limits of it by using the given conditions. 
+MARKING SCHEME 
+Question 17 
+𝑦𝑦2 = 4 · 2 · 𝑥𝑥 
+𝑦𝑦 =  √8 . √𝑥𝑥  is 1st quadrant 
+  Area = 2 ∫ 𝑦𝑦𝑑𝑑𝑥𝑥  
+2
+0     
+= 2√8 ∫ √𝑥𝑥 𝑑𝑑𝑥𝑥 = 4√2
+2
+0
+2
+3 �𝑥𝑥
+3
+2�
+0
+2
+  
+                           = 
+32
+3  square units.       
+      OR 
+𝑦𝑦 = |𝑥𝑥 + 4| 
+                             x + 4 > 0 ⇒ x > − 4 
+                             x + 4 < 0 ⇒ x <− 4 
+   Suggestions for teachers 
+-  Interpret the graphs of the standard 
+functions in detail. 
+− Give sufficient practice in solving 
+problems based on area under a given 
+curve and straight line, etc. 
+  - Explain well about the absolute value 
+functions and train students to draw the 
+rough sketch of the same by applying the 
+given conditions. 
+ 
+• S(2, 0) (0, 0) 
+29 
+ 
+y = � (𝑥𝑥 + 4)  ∀ 𝑥𝑥 >  −4 (−4 − 𝑥𝑥) ∀ 𝑥𝑥 <  −4  
+ 
+∫ −(𝑥𝑥 + 4)𝑑𝑑𝑥𝑥 + ∫ (𝑥𝑥 + 4)𝑑𝑑𝑥𝑥 0 −4 −4 −6     
+�− �
+𝑥𝑥2
+2 + 4𝑥𝑥�� −6
+−4
++ �
+𝑥𝑥2
+2 + 4𝑥𝑥� −4
+0
+   = 10 square units   
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Question 18 [6] 
+Find the image of a point having position vector: 3𝚤𝚤̂ − 2𝚥𝚥̂  +  𝑘𝑘�  in the Plane      
+ 𝑝𝑝⃗. �3𝚤𝚤̂ − 𝚥𝚥̂ + 4𝑘𝑘�� =  2. 
+ 
+ 
+Comments of Examiners 
+Most of the candidates applied the condition for 
+perpendicularity incorrectly and used incorrect 
+direction ratios. It led to calculate incorrect foot of the 
+perpendicular and incorrect image of the given point. 
+ 
+ 
+MARKING SCHEME 
+Question 18 
+( )
+( )
+P.V. of a point : 3 2
+                       : 3, 2,1
+Eq. of plane : 3 4 2
+                    3 42
+D.R. of normal to the plane:
+                                         3, 1, 4
+ Eq. of straight 
+i jk
+rij k
+xy z
+−+
+−
+−+ =
+⇒ −+ =
+−
+∴
+
+( )
+( )
+line passing through 3, 2,1 in
+3 21say3 14 xyz λ
+−
+−+−= = =−
+ 
+Some value of λ the foot of the perpendicular is 
+• (0, 4) 
+(−4, 0) (0, 0) (−6, 0) 
+   Suggestions for teachers 
+Ensure that the students do enough practise 
+of problems based on applications of 
+distance of a point etc. with reference to a 
+line or a plane. 
+ 
+(3,-2,1) 
+30 
+ 
+( )
+( ) ( ) ( )
+3 3, 2,4 1
+33 3 1 2 44 1 2
+26 15 2
+26 13
+13 1
+26 2
+λλλ
+λλλ
+λ
+λ
+λ
++−− +
++ −−− + + =
++=
+=−
+−−= =
+ 
+Let (x1, y1, z1) be the image of the point with reference to the given plane 
+( )
+111
+11 1
+3 2133 foot of the perpendicular , , , , 12 2 2 22
+              0      1      3
+                          0,1,3
+xyz
+xy z
++−+ −∴=−
+⇒= =− =−
+−−
+ 
+ 
+SECTION C (20 Marks) 
+Question 19 [3×2] 
+(a) Given the total cost function for x units of a commodity as:  
+                    𝐶𝐶(𝑥𝑥)  =  
+1
+3 𝑥𝑥3 + 3𝑥𝑥2 − 16𝑥𝑥 + 2. 
+Find: 
+ 
+ (i) Marginal cost function  
+ (ii) Average cost function  
+(b) Find the coefficient of correlation from the regression lines: 
+                          𝑥𝑥 –  2𝑦𝑦 +  3 =  0 𝑎𝑎𝑛𝑛𝑑𝑑 4𝑥𝑥 –  5𝑦𝑦 +  1 =  0. 
+ 
+(c) The average cost function associated with producing and marketing x units of an 
+item is given by 𝐴𝐴𝐶𝐶 = 2𝑥𝑥 –  11 +  
+50
+𝑥𝑥 . Find the range of values of the output x, 
+for which AC is increasing. 
+ 
+Comments of Examiners 
+(a) Most of the candidates attempted this part correctly 
+except for a few who made mistakes in 
+simplification. 
+(b) Many candidates made errors while applying 
+condition to identify correct regression 
+coefficients of the given lines - thereby, calculated 
+incorrect correlation coefficient. 
+(c) Most of the candidates attempted the first part 
+correctly but while calculating the value of x when 
+AC was increasing, some candidates included the 
+negative value of x. 
+ 
+   Suggestions for teachers 
+  - Explain the method of identifying correct 
+regression coefficients of given lines and 
+provide enough practice in solving 
+problems. 
+  - Analyse in detail about conditions of 
+increasing and decreasing functions and 
+simplification of problems based on these 
+concepts.  
+ 
+31 
+ 
+MARKING SCHEME 
+Question 19 
+(a) 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+( )
+( )
+( )
+32
+2
+2
+1 3 16 23
+. 6 16
+12. 3 163
+Cx x x x
+dMC c x x xdx
+cxAC x xxx
+= +−+
+= =+−
+= = +−+
+ 
+(b) Let 
+2 3 0     on 
+         23
+13 1                 22 2
+xy yx
+yx
+y x byx
+− +=
+⇒=+
+= +⇒ =
+ 
+4 5 1 0     on 
+451
+51 5
+44 4
+15 5 1  Assumption of regression equation is correct24 8
+5 0.798
+xy xy
+xy
+x y bxy
+byx bxy
+r
+− +=
+= +
+= +⇒ =
+⋅ = ⋅ = <∴
+=+=+
+ 
+(c) 
+( )
+( )
+( )( )
+2
+2
+2
+502 11
+502
+AC increases 0
+50           20
+                 25 0
+                5 50
+                     55
+ is positive     A.C. increases when  > 5
+AC x x
+d ACdx x
+d ACdx
+x
+x
+xx
+x orx
+xx
+= −+
+= −
+>
+⇒− >
+−>
++ −>
+<− >
+
+ 
+ 
+Question 20 
+[4] 
+(a) Find the line of regression of y on x from the following table. 
+x 1 2 3 4 5 
+y 7 6 5 4 3 
+Hence, estimate the value of y when x = 6. 
+ 
+ 
+ 
+ 
+32 
+ 
+OR  
+(b) From the given data: 
+  Variable x y 
+Mean 6 8 
+Standard Deviation 4 6 
+and correlation coefficient: 
+2
+3 .  Find: 
+ 
+ (i) Regression coefficients 𝑏𝑏𝑑𝑑𝑥𝑥 𝑎𝑎𝑛𝑛𝑑𝑑 𝑏𝑏𝑥𝑥𝑑𝑑  
+ (ii) Regression line x on y  
+ (iii) Most likely value of x when y = 14  
+ 
+ 
+ 
+Comments of Examiners 
+(a) Some candidates used incorrect formula to 
+calculate regression coefficients like byx which 
+resulted in incorrect regression equation. 
+(b) Many candidates applied incorrect formulae in the 
+process of calculating byx and bxy. Thereby made 
+errors in calculating other two values also. 
+ 
+ 
+MARKING SCHEME 
+Question 20 
+(a) 2                                              
+     1           7            7           1
+     2            6              12           4
+     3            5              15           9
+      4           
+x y xy x
+2
+ 4              16             16
+      5            3              15            25
+15 25 65 55x y xy x= = = =∑∑∑ ∑
+𝑏𝑏𝑑𝑑𝑥𝑥 =
+∑ 𝑥𝑥𝑑𝑑−∑ 𝑥𝑥.∑ 𝑑𝑑
+∑ 𝑥𝑥2−(∑ 𝑥𝑥)2 𝑛𝑛  =
+65−15.25 5
+55−225 5 =  −1 
+ 
+( )
+( )
+3, 5
+51 3
+53
+8                 when 6, 2
+xy
+y y byx x x
+yx
+yx
+xy x y
+= =
+−= −
+−=− −
+−=−
++= = =
+ 
+OR 
+(b) 𝑥𝑥 = 6, 𝑦𝑦 = 8, 𝜎𝜎𝑥𝑥 = 4 , 𝜎𝜎𝑑𝑑 = 6  𝑎𝑎𝑛𝑛𝑑𝑑 𝑝𝑝 = 2 3 
+   Suggestions for teachers 
+  - Ensure that students learn formulae for 
+calculating regression coefficients byx 
+and bxy correctly.  
+− Advise students to practice a number of 
+problems based on regression. 
+ 
+33 
+ 
+𝑏𝑏𝑑𝑑𝑥𝑥 = 𝑝𝑝.
+𝜎𝜎𝑦𝑦
+𝜎𝜎𝑥𝑥
+=
+2
+3 .
+6
+4 = 1     
+𝑏𝑏𝑥𝑥𝑑𝑑 = 𝑝𝑝. 𝜎𝜎𝑥𝑥 𝜎𝜎𝑑𝑑 = 2 3 . 4 6 = 4 9 
+ 
+       9x – 4 y = 22 
+When y = 14,   9 x – 4 x 14 = 22 
+                                      9 x  = 78 
+                                       x  = 78/9 = 8.67     
+ 
+ 
+Question 21 [4] 
+(a) A product can be manufactured at a total cost 𝐶𝐶(𝑥𝑥)  =  
+𝑥𝑥2
+100 + 100𝑥𝑥 + 40, where x 
+is the number of units produced.  The price at which each unit can be sold is given 
+by P = �200 −
+ 𝑥𝑥
+400�. Determine the production level x at which the profit is 
+maximum.  What is the price per unit and total profit at the level of production? 
+ 
+OR  
+(b) A manufacturer’s marginal cost function is 500 √2𝑥𝑥+25 .   Find the cost involved to 
+increase production from 100 units to 300 units. 
+ 
+ 
+Comments of Examiners 
+(a) Many candidates considered Price function as 
+Revenue function which led to entire solution 
+being incorrect. 
+(b) A few candidates made mistakes in integration 
+part and substituted incorrect limits. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+   Suggestions for teachers 
+  - Explain thoroughly with illustrations the 
+basic difference among Price function, 
+Cost function and Revenue function, etc. 
+  - Interpret all Marginal functions and 
+concepts of application of calculus in 
+Commerce and Economics with 
+examples. 
+ 
+34 
+ 
+MARKING SCHEME 
+Question 21 
+(a) 
+( )
+( ) ( ) ( )
+( )
+( )
+( )
+2
+22
+2
+2
+2
+2
+2
+200 200400 400
+1
+        200 100 40400 100
+        100 4080
+2100 10080 40
+0
+                  4000
+1 040
+xxRx Px x x
+P Rx Cx
+xxxx
+xx
+d xxPxdx
+d Pxdx
+x
+d Pxdx
+=⋅= − ⋅= −
+= −
+  = −−++    
+= −−
+=−=−
+=
+⇒=
+−= <
+ 
+∴ P(x) is maximum at x = 4000 
+40004000     200 200 .190400 400 xx P Rs  = =−=− =      
+Maximum profit = 
+2
+100 4080 xx −− 
+                           = ( )
+2
+4000100.4000 40 .1,99,96080 Rs− −=  
+OR 
+(b) Given: 500
+2 25
+MC
+x
+=
++
+ 
+Total increased cost when x increases from 100 to 300 units 
+( ) ( ) ( )
+( )
+300 300
+100 100
+300
+100
+500200 100
+2 25
+500 2 25 500 625 225 500 25 15
+                                                               5000
+c c MC x dx dx
+x
+x
+−= =
++
+ += −= − 
+=
+∫∫
+ 
+Required cost increase = Rs.5000 
+Question 22 
+ 
+[6] 
+A manufacturing company makes two types of teaching aids A and B of Mathematics for 
+Class X.  Each type of A requires 9 labour hours for fabricating and 1 labour hour for finishing. 
+Each type of B requires 12 labour hours for fabricating and 3 labour hours for finishing.  For 
+fabricating and finishing, the maximum labour hours available per week are 180 and 30 
+respectively.  The company makes a profit of ₹ 80 on each piece of type A and ₹  120 on each 
+piece of type B.   How many pieces of type A and type B should be manufactured per week 
+ 
+35 
+ 
+to get a maximum profit?  Formulate this as Linear Programming Problem and solve it.  
+Identify the feasible region from the rough sketch. 
+Comments of Examiners 
+A number of candidates could not form the correct 
+inequalities subject to given constraints. Some noted 
+incorrect corner points to find optimum value. A few 
+candidates did not draw rough sketch of the feasible 
+region. 
+ 
+ 
+ 
+MARKING SCHEME 
+Question 22 
+Let x and y be the number of teaching aids of type A and type B respectively 
+80 120
+9 12 180
+3 30
+0 and 0
+zx y
+xy
+xy
+xy
+= +
++≤
++≤
+≥≥
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Solving Constants: 9 12 180 3 30 xy xy +≤ +≤  
+( ) ( ) ( ) ( )
+( )
+( )
+( )
+( )
+0,0 , 20,0 , 0,10  and 12,6
+At 0,0       80.0 120.0 0
+    20,0      80.20 120.0 1600
+    0,10      80.0 120.10 1200
+    12,6      80.12 120.6 1680
+z
+z
+z
+z
+=+=
+=+=
+=+=
+=+=
+ 
+Hence z is maximum at (12,6) 
+∴x = 12 and y = 6 
+Maximum z = Rs.1680. 
+Note: For questions having more than one correct answer/solution, alternate correct 
+answers/solutions, apart from those given in the marking scheme, have also been accepted. 
+   Suggestions for teachers 
+− Explain how to frame inequalities 
+using given constraints and finding 
+corner points by solving inequalities.  
+− Adequate practice in different types of 
+problems based on inequality must be 
+provided on a regular basis. 
+(0,10) 
+(12, 6) 
+ 
+
+36 
+ 
+ 
+GENERAL COMMENTS 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+• Application of derivatives including Maxima and Minima.  
+• Integrals, and curve sketching. 
+• Vectors, interchange of vector equation to Cartesian equation and 
+vice-versa. 
+• Probability and Probability distribution. 
+• Inverse circular functions. 
+ 
+Topics 
+found 
+difficult by 
+candidates 
+ 
+• Open and closed interval of mean value theorems. 
+• Product and sum rule of probability and dependent and independent 
+events. 
+• Dot and Cross product of vectors, Projection of a vector. 
+• Properties of definite integrals. 
+ 
+Concepts in 
+which 
+candidates 
+got confused 
+• Avoid selective study. Study the entire syllabus thoroughly and 
+revise from time to time.  
+• Revise the concepts of Class XI and integrate them with the Class 
+XII syllabus.  
+• Clarify the concepts of each chapter/topic with the help of your 
+teacher.  
+• Learn the Formulae related to every topic after acquiring thorough 
+understanding of each symbol used. 
+• Revise all topics and formulae involved and make a chapter wise or 
+topic-wise list of these.  
+• Time management is important while attempting the paper. Practise 
+solving papers within a stipulated time.  
+• Practise mock papers by following the time management with the 
+guidance of the teacher. 
+ 
+Suggestions 
+for 
+candidates 

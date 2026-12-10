@@ -1,49 +1,1546 @@
-COUNCIL FOR THE INDIAN SCHOOL CERTIFICATE EXAMINATIONS
-ISC CLASS XII RESOURCE LIBRARY: Mathematics (860)
-Document Title: Official Specimen Paper 2025
-Document Type: specimen_paper
-Target Year: 2025
-Maximum Marks: 80
-Time Allowed: Three hours
+ 
+---------------------------------------------------------------------------------------------------------------------- 
+ISC SPECIMEN QUESTION PAPER 2025 
+1 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+MATHEMATICS 
+ 
+Maximum Marks: 80 
+Time Allotted: Three Hours 
+Reading Time: Additional Fifteen minutes 
+ 
+Instructions to Candidates 
+➢ You are allowed an additional 15 minutes for only reading the paper. 
+➢ You must NOT start writing during reading time. 
+➢ The question paper has 12 printed pages. 
+➢ The Question Paper is divided into three sections and has 22 questions in all. 
+➢ Section A is compulsory and has fourteen questions. 
+➢ You are required to attempt all questions either from Section B or Section C. 
+➢ Section B and Section C have four questions each. 
+➢ Internal choices have been provided in two questions of 2 marks, two 
+questions of 4 marks and two questions of 6 marks in Section A.  
+➢ Internal choices have been provided in one question of 2 marks and one 
+question of 4 marks each in Section B and Section C. 
+➢ While attempting Multiple Choice Questions in Section A, B and C, you 
+are required to write only ONE option as the answer. 
+➢ The intended marks for questions or parts of questions are given in the brackets []. 
+➢ All workings, including rough work, should be done on the same page as, and 
+adjacent to, the rest of the answer. 
+➢ Mathematical tables and graph papers are provided. 
+Instruction to Supervising Examiner  
+➢ Kindly read aloud the instructions given above to all the candidates present in 
+the examination hall. 
+ 
 
-SECTION A (14 Marks)
-Question 1
-Identify the fundamental governing property in Mathematics under standard conditions. [1]
-(a) First fundamental principle
-(b) Second conservation condition
-(c) Equivalent boundary parameter
-(d) Invariant scalar quantity
+ 
+---------------------------------------------------------------------------------------------------------------------- 
+ISC SPECIMEN QUESTION PAPER 2025 
+2 
+SECTION A - 65 MARKS 
+Question 1  
+In subparts (i) to (xi) choose the correct options and in subparts (xii) to (xv), answer the 
+questions as instructed. 
+ 
+(i) A matrix which is both symmetric and skew symmetric matrix is a / an:  
+[Understanding] 
+ 
+ (a) triangular matrix  
+ (b) identity matrix  
+ (c) diagonal matrix  
+ (d) null matrix  
+(ii) The value of ∫ 𝑎𝑥. 𝑒𝑥𝑑𝑥 equals                                                                      [Recall] [1] 
+ (a) ( 𝑎𝑥. log𝑒 𝑎)𝑒𝑥 + c      
+ (b) 𝑎𝑥 . 𝑒𝑥
+log𝑒 (𝑎𝑒)+ c       
+ (c) 𝑎𝑥. 𝑒𝑥
+log𝑎𝑒 𝑒+ c      
+ (d) log𝑒 (𝑎𝑒) (𝑎𝑒)𝑥 + 𝑐   
+(iii) The trigonometric equation tan−1 𝑥 =3 tan−1 𝑎  has solution for 
+[Application] 
+[1] 
+ (a) |𝑎| ≤  1 √3   
+ (b) |𝑎| > 1 √3   
+ (c) |𝑎| < 1 √3   
+ (d) all real value of a.  
+(iv) Assertion: Degree of the differential equation:  𝑎 ( 𝑑𝑦 𝑑𝑥) 2 + 𝑏 𝑑𝑥 𝑑𝑦 = 𝑐 , is 3 
+Reason:  If each term involving derivatives of a differential equation is a 
+polynomial (or can be expressed as polynomial) then highest exponent 
+of the highest order derivative is called the degree of the differential 
+equation.                                                                                  [Analysis] 
+[1] 
+ Which of the following is correct?  
+ (a) Both Assertion and Reason are true and Reason is the correct explanation for 
+Assertion. 
+ 
+ (b) Both Assertion and Reason are true but Reason is not the correct explanation 
+for Assertion. 
+ 
+ (c) Assertion is true and Reason is false.  
+ (d) Assertion is false and Reason is true.   
+ 
+---------------------------------------------------------------------------------------------------------------------- 
+ISC SPECIMEN QUESTION PAPER 2025 
+3 
+(v) Five numbers x1, x2, x3, x4, x5 are randomly selected from the numbers 1, 2, 3, ……., 
+18 and are arranged in the increasing order such that x1 < x2 < x3 < x4 < x5. What is 
+the probability that    x2 = 7 and x4 = 11?                                      [Application] 
+[1] 
+ (a) 26
+51   
+ (b) 3
+104    
+ (c) 1
+68   
+ (d) 1
+34   
+(vi) 
+If |
+𝑎 𝑏 𝑐
+𝑚 𝑛 𝑝
+𝑥 𝑦 𝑧
+| = 𝑘, then what is the value of  |
+6𝑎 2𝑏 2𝑐
+3𝑚 𝑛 𝑝
+3𝑥 𝑦 𝑧
+|?       
+[Understanding] 
+[1] 
+ (a) 𝑘
+6   
+ (b) 2k  
+ (c) 3k  
+ (d) 6k  
+(vii) Consider the graph 𝑦 = 𝑥
+1
+3 [1] 
+ Statement 1: The above graph is continuous at x = 0  
+ Statement 2: The above graph is differentiable at x = 0    
+[Application] 
+ 
+ Which of the following is correct?  
+ (a) Statement 1 is true, and Statement 2 is false.  
+ (b) Statement 2 is true, and Statement 1 is false.  
+ (c) Both the statements are true.  
+ (d) Both the statements are false.  
 
-Question 2
-Assertion (A): Core equilibrium is maintained across all boundary changes in Mathematics.
-Reason (R): The primary conservation laws are satisfied identically in an isolated frame. [1]
-(a) Both A and R are true and R is the correct explanation of A.
-(b) Both A and R are true but R is not the correct explanation of A.
-(c) A is true but R is false.
-(d) A is false but R is true.
+ 
+---------------------------------------------------------------------------------------------------------------------- 
+ISC SPECIMEN QUESTION PAPER 2025 
+4 
+(viii) The value of  𝑑𝑦 𝑑𝑥 if 𝑦 =  |𝑥 − 1| + |𝑥 − 4| at 𝑥 = 3 is [1] 
+ (a) −2   
+ (b) 0  
+ (c) 2  
+ (d) 4  
+(ix) Statement 1:  The intersection of two equivalence relations is always an 
+equivalence relation.  
+Statement 2: The Union of two equivalence relations is always an equivalence   
+relation.                                          
+[1] 
+ Which one of the following is correct?                                          [Understanding]  
+ (a) Statement 1 implies Statement 2.  
+ (b) Statement 2 implies Statement 1.  
+ (c) Statement 1 is true only if Statement 2 is true.  
+ (d) Statement 1 and 2 are independent of each other.  
+(x) In a third order matrix 𝑎𝑖𝑗 denotes the element of the ith row and the jth column.   
+A = 𝑎𝑖𝑗 = {
+0, 𝑓𝑜𝑟 𝑖 = 𝑗
+1, 𝑓𝑜𝑟 𝑖 > 𝑗
+−1, 𝑓𝑜𝑟 𝑖 < 𝑗
+ 
+[1] 
+ Assertion: Matrix ‘A’ is not invertible.  
+ Reason: Determinant A = 0  
+ Which of the following is correct?                                                      [Application]  
+ (a) Both Assertion and Reason are true and Reason is the correct explanation for 
+Assertion. 
+ 
+ (b) Both Assertion and Reason are true but Reason is not the correct explanation 
+for Assertion. 
+ 
+ (c) Assertion is true and Reason is false.  
+ (d) Assertion is false and Reason is true.   
+(xi) Given two events A and B such that (𝐴/𝐵) = 0.25 and 𝑃(𝐴 ∩ 𝐵) = 0.12.   
+      The value 𝑃(𝐴 ∩ 𝐵′) is:                                                                   [Understanding] 
+[1] 
+ (a) 0·36  
+ (b) 0·48  
+ (c) 0·88  
+ (d) 0·036  
+ 
+---------------------------------------------------------------------------------------------------------------------- 
+ISC SPECIMEN QUESTION PAPER 2025 
+5 
+(xii) The value of the determinant of a matrix A of order 3 is 3. If C is the matrix of 
+cofactors of the matrix A, then what is the value of determinant of C2?     
+ [Analysis] 
+[1] 
+(xiii) If a relation R on the set {𝑎, 𝑏, 𝑐} defined by R = {(b,b)} , then classify the relation. 
+[Understanding] 
+[1] 
+(xiv)  
+ 
+ 
+ 
+ 
+ 
+The given function 𝑓: 𝑅 → 𝑅 is not ‘onto’   function. Give reason. 
+[Understanding] 
+[1] 
+(xv) There are three machines and 2 of them are faulty. They are tested one by one in a 
+random order till both the faulty machines are identified. What is the probability 
+that only two tests are needed to identify the faulty machines?            [Application] 
+[1] 
+ 
+ 
+Question 2 [2] 
+ (i) If 𝑥 𝑦 = 𝑦𝑥, then find 𝑑𝑦 𝑑𝑥                                                                   [Understanding]  
+OR  
+(ii) Find the interval in which the function 𝑓(𝑥) = 𝑥 2𝑒−𝑥 is strictly increasing or 
+decreasing.                                                                                        [Understanding] 
+ 
+ 
+ 
+Question 3 [2] 
+Evaluate: ∫ [𝑥 2]√2 0 𝑑𝑥                                                                                            [Evaluate]  
+ 
+ 
+Question 4 [2] 
+Find the equation to the tangent at (0,0) on the curve 𝑦 = 4𝑥2 − 2𝑥3                                         [Analysis]  
+ 
+ 
+Question 5 [2] 
+(i) Evaluate: ∫ 2𝑥3  − 1 𝑥4 + 𝑥 𝑑𝑥                                                                                   [Evaluate]  
+OR  
+(ii) Evaluate: ∫ 𝑒𝑥 cosec 𝑥 (1 − cot 𝑥)𝑑𝑥                                                          [Evaluate]  
 
-SECTION B (14 Marks)
-Question 3
-Formulate the governing definition and state the associated SI dimensions in Mathematics. [2]
+ 
+---------------------------------------------------------------------------------------------------------------------- 
+ISC SPECIMEN QUESTION PAPER 2025 
+6 
+Question 6 [2] 
+Find the value of:    tan−1 ( 𝑥 𝑦) +  tan−1 ( 𝑦−𝑥 𝑦+𝑥)                                                [Application]  
+ 
+ 
+Question 7 [4] 
+Solve: sin−1(𝑥) + sin−1(1 − 𝑥) = cos−1 𝑥.                                                       [Application]  
+ 
+ 
+Question 8 [4] 
+Evaluate: ∫ √𝑠𝑒𝑐
+𝑥
+2 − 1 𝑑𝑥                                                                                  [Application]  
+ 
+ 
+Question 9 [4] 
+(i) A kite is being pulled down by a string that goes through a ring on the ground                           
+8 meters away from the person pulling it. If the string is pulled in at 1 meter per 
+second, how fast is the kite coming down when it is 15 meters high? 
+[Application] 
+ 
+ OR  
+(ii) If 𝑦 = (𝑥 + √𝑎2 + 𝑥 2) 𝑚 , prove that (𝑎2 + 𝑥 2) 𝑑2 𝑦 𝑑𝑥2 + 𝑥 𝑑𝑦 𝑑𝑥 − 𝑚2𝑦 = 0 
+[Analysis] 
+ 
+ 
+ 
+Question 10 [4] 
+(i) Three friends go to a restaurant to have pizza. They decide who will pay for the pizza 
+by tossing a coin. It is decided that each one of them will toss a coin and if one person 
+gets a different result (heads or tails) than the other two, that person would pay. If all 
+three get the same result (all heads or all tails), they will toss again until they get a 
+different result.                                                                                                [Analysis] 
+ 
+ (a) What is the probability that all three friends will get the same result (all heads 
+or all tails) in one round of tossing? 
+ 
+ (b) What is the probability that they will get a different result in one round of 
+tossing? 
+ 
+ (c) What is the probability that they will need exactly four rounds of tossing to 
+determine who would pay?      
+ 
+OR 
+ 
+ 
+ 
+ 
+ 
+---------------------------------------------------------------------------------------------------------------------- 
+ISC SPECIMEN QUESTION PAPER 2025 
+7 
+(ii) Students of under graduation submitted a case study on 
+“Understanding the Probability of Left-Handedness in Children Based on Parental 
+Handedness”. Following 
+Recent studies suggest that roughly 12% of the world population is left-handed. 
+Depending on the parents' handedness, the chances of having a left-handed child vary 
+as follows: 
+ 
+ Scenario A: 
+         Both parents are left-handed, with a 24% chance of the child being left-handed. 
+ 
+ Scenario B: 
+          The father is right-handed, and the mother is left-handed, with a 22% chance of 
+child being left-handed. 
+ 
+ Scenario C: 
+          The father is left-handed, and the mother is right-handed, with a 17% chance of 
+child being left-handed. 
+ 
+ Scenario D: 
+           Both parents are right-handed, with a 9% chance of having a left-handed child. 
+ 
+ Assuming that scenarios A, B, C and D are equally likely, and L denotes the event that 
+the child is left-handed, answer the following questions. 
+ 
+ (a) What is the overall probability that a randomly selected child is left-handed?  
+ (b) Given that exactly one parent is left-handed, what is the probability that a randomly 
+selected child is left-handed? 
+ 
+ (c) If a child is left-handed, what is the probability that both parents are left- handed?  
+ 
+ 
+Question 11 [6] 
+To raise money for an orphanage, students of three schools A, B and C organised an 
+exhibition in their residential colony, where they sold paper bags, scrap books and pastel 
+sheets made by using recycled paper. Student of  school A sold 30 paper bags, 20 scrap books 
+and 10 pastel sheets and raised ₹ 410. Student of  school B sold 20 paper bags, 10 scrap 
+books and 20 pastel sheets and raised ₹ 290. Student of  school C sold 20 paper bags, 20 
+scrap books and 20 pastel sheets and raised ₹ 440.                                                              
+ 
+Answer the following question:  
+(i) Translate the problem into a system of equations.                               
+(ii) Solve the system of equation by using matrix method.   
+(iii) Hence, find the cost of one paper bag, one scrap book and one pastel sheet. 
+[Application] 
+ 
+ 
+ 
+ 
+ 
+ 
+---------------------------------------------------------------------------------------------------------------------- 
+ISC SPECIMEN QUESTION PAPER 2025 
+8 
+Question 12 [6] 
+(i) Solve the differential equation: 
+(𝑥𝑑𝑦 − 𝑦𝑑𝑥) 𝑦 sin ( 𝑦 𝑥) = (𝑦𝑑𝑥 + 𝑥𝑑𝑦) 𝑥 cos ( 𝑦 𝑥). 
+Find the particular solution satisfying the condition that 𝑦 = 𝜋 when 𝑥 = 1.    
+[Application]                                          
+ 
+ OR  
+(ii) Evaluate: ∫ (𝑠𝑖𝑛4𝑥 + 𝑐𝑜𝑠4𝑥) 𝑑𝑥 𝜋 0  
+Hence evaluate: ∫
+𝑠𝑖𝑛4 𝑥 + 𝑐𝑜𝑠4 𝑥
+1+ 𝑒𝑥 𝑑𝑥
+2𝜋
+−2𝜋                                                              [Evaluate] 
+ 
+  
+ 
+Question 13 [6] 
+(i) A cone of maximum volume is inscribed in a given sphere. Then prove that ratio of 
+the height of the cone to the diameter of the sphere is equal to 
+2
+3.           [Application] 
+ 
+ 
+ 
+OR  
+(ii) A given quantity of metal is to be cast into a solid half circular cylinder with a 
+rectangular base and semi-circular ends. If the total surface is minimum then prove 
+that the ratio of the length of cylinder to the diameter of semi-circular ends is 𝜋: 𝜋 + 2 
+[Application] 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
 
-Question 4
-Explain the behavior of the system when external disturbance is applied slowly at steady state. [2]
+ 
+---------------------------------------------------------------------------------------------------------------------- 
+ISC SPECIMEN QUESTION PAPER 2025 
+9 
+Question 14 [6] 
+Kiran plays a game of throwing a fair die 3 times but to quit as and when she gets a six. Kiran 
+gets +1 point for a six and −1 for any other number.                                             [Analysis] 
+ 
+ 
+ 
+                                Rolling 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+(i) If X denotes the random variable “points earned” then what are the possible values X 
+can take? 
+ 
+(ii) Find the probability distribution of this random variable X.  
+(iii) Find the expected value of the points she gets.   
+SECTION B - 15 MARKS 
+Question 15 [5] 
+In subparts (i) and (ii) choose the correct options and in subparts (iii) to (v), answer the 
+questions as instructed. 
+ 
+(i) Consider the following statements and choose the correct option:  
+Statement 1: If 𝑎⃗ and 𝑏⃗⃗ represents two adjacent sides of a parallelogram then the 
+diagonals are represented by 𝑎⃗ + 𝑏⃗⃗  and 𝑎⃗ − 𝑏⃗⃗ . 
+Statement 2: If 𝑎⃗ and 𝑏⃗⃗ represents two diagonals of a parallelogram then the adjacent 
+sides are represented by  2(𝑎⃗ + 𝑏⃗⃗ ) and  2(𝑎⃗ − 𝑏⃗⃗). 
+ 
+ Which of the following is correct?                                                                    [Recall]  
+ (a) Only Statement 1  
+ (b) Only Statement 2   
+ (c) Both Statements 1 and 2  
+ (d) Neither Statement 1 nor Statement 2  
+ 
+ 
+ 
+ 
+ 
+ 
+II throw 
+ 
+---------------------------------------------------------------------------------------------------------------------- 
+ISC SPECIMEN QUESTION PAPER 2025 
+10 
+(ii) The distance of the plane through (1, 1, 1)and perpendicular to the line                                       
+𝑥−1
+3 =
+𝑦−1
+0 =
+𝑧−1
+4  from the origin is                                                         [Application] 
+ 
+ (a) 3
+4   
+ (b) 4
+3   
+ (c) 7
+5   
+ (d) 1   
+(iii) If the direction cosines of a line are < 1 𝑐 , 1 𝑐 , 1 𝑐 > then                        [Understanding]  
+ (a) c > 0  
+ (b) 0 < c < 1  
+ (c) c = ±3  
+ (d) 𝑐 > 2  
+(iv) If 𝑎⃗ is a unit vector perpendicular to 𝑏⃗⃗ and (𝑎⃗ +  2 𝑏⃗⃗) . (3 𝑎⃗ −  𝑏⃗⃗) =  −5 , find |𝑏⃗⃗|. 
+[Understanding] 
+ 
+(v) 
+ 
+ 
+Shown below is a cuboid. Find 𝐵𝐴⃗⃗⃗⃗⃗⃗ . 𝐵𝐶⃗⃗⃗⃗⃗⃗ 
+ 
+ 
+ 
+ 
+ 
+[Analysis] 
+ 
+ 
+ 
+Question 16 [2] 
+(i) Find a vector of magnitude 9 units and perpendicular to the vectors. 
+𝑎⃑ =  4 𝑖̂  −  𝑗̂  +  𝑘̂  and 𝑏⃗⃑ = − 2 𝑖̂ +  𝑗̂ −  2 𝑘̂                                        [Application] 
+ 
+OR  
+(ii) What are the values of 𝑥 for which the angle between the vectors? 
+2𝑥 2𝑖̂ + 3𝑥𝑗̂ + 𝑘̂ and 𝑖̂ − 2𝑗̂ + 𝑥 2𝑘̂ is obtuse?                                            [Application] 
+ 
+ 
+ 
+ 
 
-Question 5
-Compute the resultant magnitude when the primary variable is 150 units and coefficient factor is 0.75. [2]
+ 
+---------------------------------------------------------------------------------------------------------------------- 
+ISC SPECIMEN QUESTION PAPER 2025 
+11 
+Question 17 [4] 
+(i) Show that the line whose vector equation is 𝑟⃗ = (2𝑖̂ − 2𝑗̂ + 3𝑘̂) + 𝜆(𝑖̂ − 𝑗̂ + 4𝑘̂) is 
+parallel to the plane whose vector equation is 𝑟⃗. (𝑖̂ + 5𝑗̂ + 𝑘̂) = 5. Also find the 
+distance between them.                                                                            [Application] 
+ 
+OR  
+(ii) Find the equation of the plane containing the line 𝑥 −2 = 𝑦−1 3 = 1−𝑧 1  and the 
+point(−1, 0, 2).                                                                                        [Application] 
+ 
+ 
+ 
+Question 18 [4] 
+(i) Sketch the region enclosed bounded by the curve, 𝑦 = 𝑥 |𝑥| and the ordinates              
+𝑥 = −1 and 𝑥 = 1 
+ 
+(ii) Evaluate: ∫ 𝑥 2 𝑑𝑥. 1 0   
+(iii) Hence find the area bounded by the curve, 𝑦 = 𝑥 |𝑥| and the ordinates 𝑥 = −1 and 
+𝑥 = 1. 
+ 
+SECTION C - 15 MARKS 
+Question 19 [5] 
+In subparts (i) and (ii) choose the correct options and in subparts (iii) to (v), answer the 
+questions as instructed. 
+ 
+(i) Which condition is true if Average Cost (AC) is constant at all levels of out put 
+[Recall] 
+ 
+ (a) MC  > AC   
+ (b) MC = AC  
+ (c) MC < AC      
+ (d) MC = 1 2 AC  
+(ii) Read the following statements and choose the correct option:  
+ (I) If r = 0, then regression lines are not defined.  
+ (II) If r = 0, then regression lines are parallel.  
+ (III) If r = 0, then regression lines are perpendicular.  
+ (IV) If r = ±1 , then regression lines coincide.                                                  [Recall]  
+  Which of the following is correct?  
+  (a) Only IV is correct  
+  (b) Only I and II are correct  
+  (c) Only I and IV are correct  
+  (d) Only III and IV are correct  
+ 
+---------------------------------------------------------------------------------------------------------------------- 
+ISC SPECIMEN QUESTION PAPER 2025 
+12 
+(iii) Mean of 𝑥 = 53, mean of 𝑦 = 28 regression co-efficient 𝑦 𝑜𝑛 𝑥  = −1 · 2, regression 
+co-efficient 𝑥 𝑜𝑛 𝑦 = −0 · 3. Find coefficient of correlation (r).        [Understanding] 
+ 
+(iv) The total revenue received from the sale of x unit of a product is given by                          
+𝑅(𝑥) =  3𝑥 2 + 36𝑥 + +5.  Find the marginal revenue when 𝑥 = 5.  
+[Understanding] 
+ 
+(v) A manufacturing company finds that the daily cost of producing 𝑥 item of product is 
+given by 𝐶(𝑥) =  210𝑥 + 7000. Find the minimum number that must be produced 
+and sold daily, if each item is sold for ₹280.                                          [Understanding] 
+ 
+ 
+ 
+Question 20 [2] 
+(i) The cost function of a commodity is 𝐶(𝑥) = 200 + 20𝑥 − 1 2 𝑥 2 (in rupees). Find the 
+range where AC falls.                                                                              [Application] 
+ 
+OR  
+(ii) The demand function of a monopoly is given by 𝑥 = 100 − 4𝑝. Find the quantity at 
+which the MR will be zero.                                                                      [Application] 
+ 
+ 
+ 
+Question 21 [4] 
+(i) A survey of 50 families to study the relationships between expenditure on 
+accommodation in (₹ x) and expenditure on food and entertainment (₹ y) gave the 
+following results: 
+∑ 𝑥 = 8500, ∑ 𝑦 = 9600, 𝜎𝑥 = 60, 𝜎𝑦 = 20, 𝑟 = 0.6  
+Estimate the expenditure on food and entertainment when expenditure on 
+accommodation is ₹200.                                                                          [Application] 
+ 
+ OR  
+(ii) The random variables have regression lines 3𝑥 + 2𝑦 − 26 = 0 and                                     
+ 6𝑥 + 𝑦 − 31 = 0 
+ 
+ Calculate   
+ (a) Mean value of 𝑥 𝑎𝑛𝑑 𝑦.  
+ (b) Co-efficient of correlations.                                                          [Application]  
+ 
+ 
+Question 22 [4] 
+A linear programming problem is given by 𝑍 = 𝑝𝑥 + 𝑞𝑦 where 𝑝, 𝑞 > 0 subject to the 
+constraints:  
+ 𝑥 + 𝑦 ≤ 60, 5𝑥 + 𝑦 ≤ 100, 𝑥 ≥ 0 𝑎𝑛𝑑 𝑦 ≥ 0                                                 [Analysis]  
+ 
+(i) Solve graphically to find the corner points of the feasible region.  
+(ii) If Z = 𝑝𝑥 + 𝑞𝑦  is maximum at (0,60) and (10, 50) , find the relation of 𝑝 𝑎𝑛𝑑 𝑞. 
+Also mention the number of optimal solution(s) in this case.  
+ 
+ 
+ 
+---------------------------------------------------------------------------------------------------------------------- 
+ISC SPECIMEN ANSWER KEY 2025 
+1 
+MATHEMATICS 
+ANSWER KEY 
+SECTION A - 65 MARKS 
+Question 1 
+In answering Multiple Choice Questions, candidates have to write either the correct 
+option number or the explanation against it. Please note that only ONE correct 
+answer should be written. 
+ 
+(i) (d) a null matrix [1] 
+(ii) (b)  𝑎𝑥. 𝑒𝑥
+log𝑒(𝑎𝑒)+ c     [1] 
+(iii) (c)  |𝑎| < 1 √3 [1] 
+(iv) (d) Assertion is false and Reason is true. [1] 
+(v) (c)  1 68 [1] 
+(vi) (d)  6k [1] 
+(vii) (a) Statement 1 is true, and Statement 2 is false. [1] 
+(viii) (b)  0 [1] 
+(ix) (c) Statement 1 is true only if Statement 2 is true. [1] 
+(x) (a) Both Assertion and Reason are true and Reason is the correct explanation for 
+Assertion. 
+[1] 
+(xi) (a) 0·36 [1] 
+(xii)               n = 3 
+    |𝐴| = 3. 
+𝐴𝑠 per question, C=(𝑎𝑑𝑗 𝐴)𝑇 
+∴|𝐶| = |(𝑎𝑑𝑗 𝐴)𝑇| = |𝑎𝑑𝑗 𝐴| 
+ ∴ |𝐶| = |𝐴|𝑛−1 = 33−1 = 32 = 9 
+    |𝐶2| = |𝐶| ⋅ |𝐶| = 9 × 9 = 81 
+ANS : 81 
+[1] 
+(xiii) The relation is symmetric, transitive but not reflexive. [1] 
+(xiv) Since each line in co-domain of the function parallel to x –axis, doesn’t cuts the 
+graph of function at least one point, therefore  the 𝑓(𝑥) is not an onto function. 
+[1] 
 
-SECTION C (27 Marks)
-Question 6
-Derive the analytical relationship using first principles and state two experimental limitations. [3]
+ 
+---------------------------------------------------------------------------------------------------------------------- 
+ISC SPECIMEN ANSWER KEY 2025 
+2 
+(xv) Two tests will be required if first machine is faulty and second is good OR both 
+machines are faulty. 
+Probability that only two tests are needed = 
+2
+3 ×
+1
+2 +
+2
+3 ×
+1
+2 =
+2
+3 
+ANS: 
+2
+3 
+[1] 
+ 
+ 
+Question 2 [2] 
+ (i) 𝑥 𝑦 = 𝑦 𝑥 
+𝑦 𝑙𝑜𝑔 𝑥 = 𝑥 𝑙𝑜𝑔 𝑦 
+By differentiating on both sides, 
+𝑦 ⋅ 1 𝑥 + log 𝑥 𝑑𝑦 𝑑𝑥 = 𝑥 ⋅ 1 𝑦 𝑑𝑦 𝑑𝑥 + log 𝑦 
+𝑑𝑦
+𝑑𝑥 (log 𝑥 − 𝑥 𝑦) = log 𝑦 − 𝑦 𝑥 
+𝑑𝑦
+𝑑𝑥 =
+log 𝑦 −
+𝑦
+𝑥
+log 𝑥 −
+𝑥
+𝑦
+ 
+ 
+OR  
+(ii) 𝑓(𝑥) = 𝑥2ⅇ−𝑥 
+𝑑𝑦
+𝑑𝑥 = −𝑥2ⅇ−𝑥 + ⅇ−𝑥 ⋅ 2𝑥 
+= 1 ⅇ𝑥 (2𝑥 − 𝑥2) = 1 ⅇ𝑥 (2 − 𝑥)𝑥 = −ⅇ−𝑥[𝑥(𝑥 − 2)] 
+∵ ⅇ 𝑥 𝑖𝑠 𝑎𝑙𝑤𝑎𝑦𝑠 𝑝𝑜𝑠𝑖𝑡𝑖𝑣ⅇ              
+∴ Setting 𝑥(𝑥 − 2) = 0 ⇒ 𝑥 = 0 𝑜𝑟 𝑥 = 2 
+ 
+For strictly decreasing function    
+ⅆ𝑦
+ⅆ𝑥 < 0 ⇒ 𝑥 < 0 𝑜𝑟 𝑥 > 2 
+                                ⇒ 𝑥 ∈ (−∞, 0) ∪ (2, ∞) 
+For strictly increasing function   
+ⅆ𝑦
+ⅆ𝑥 > 0 ⇒ 0 < 𝑥 < 2 ⇒ 𝑥 ∈ (0,2) 
+∴ 𝑓(𝑥) is increasing in (0,2) and decreasing in (−∞, 0) ∪ (2, ∞) 
+ 
+ 
+ 
+Question 3 [2] 
+∫ [𝑥2]√2 0 𝑑𝑥  
+We know greatest integer function is discontinuous when 𝑥 is an integer. 
+∴ ∫ [𝑥2]√2 0 𝑑𝑥 = ∫ 0 1 0 𝑑𝑥 + ∫ 1 𝑑𝑥 √2 1  = 𝑥|1 √2 = √2 -1. 
+ 
+ 
+ 
+ 
+---------------------------------------------------------------------------------------------------------------------- 
+ISC SPECIMEN ANSWER KEY 2025 
+3 
+Question 4 [2] 
+y = 4x2 − 2x3 
+𝑑𝑦
+𝑑𝑥 = 8𝑥 − 6𝑥2 
+Let 𝑃(𝑥1, 𝑦1) be the point of contact. 
+∴ Slope of the tangents = 8𝑥1 − 6𝑥1 2 
+Tangent equation: 𝑦 − 𝑦1 = (8𝑥1 − 6𝑥1 2)(𝑥 − 𝑥1) 
+∵ the tangent passes through the origin 
+𝑦1 = (8𝑥1 − 6𝑥1 2)𝑥1 
+Now, 𝑦1 = 4𝑥1 2 − 2𝑥1 3 = 8𝑥1 2 − 6𝑥1 3 
+  ⇒ 4 − 2𝑥1 = 8 − 6𝑥1 
+⇒ 4𝑥1 = 4 
+ 𝑥1 = 1 ⇒ 𝑦1 = 2 
+The point on the curve is (1,2) 
+ 
+ 
+ 
+Question 5 [2] 
+(i) ∫ 2𝑥3 −  1 𝑥4 +  𝑥 𝑑𝑥 
+Dividing both nominator and denominator by ′𝑥′ we get 
+= ∫
+𝟐𝒙 − 𝟏 𝒙𝟐
+𝒙𝟐+ 𝟏 𝒙  𝑑𝑥                             Let 𝒙𝟐 +  𝟏 𝒙 = 𝒕 ⇒(𝟐𝒙 −  𝟏 𝒙𝟐) 𝑑𝑥 = 𝑑𝑡 
+= ∫
+ⅆ𝑡
+𝑡                                        
+= log𝑒| 𝑡| + 𝑐 
+= log𝑒 |𝒙𝟐 +  𝟏 𝒙| +c 
+ 
+OR  
+(ii) ∫ ⅇ 𝑥 cosec 𝑥 (1 − cot 𝑥)𝑑𝑥 
+= ∫ ⅇ 𝑥(cosec 𝑥 − cosec 𝑥 . cot 𝑥)𝑑𝑥             
+= ∫ ⅇ 𝑥(cosec 𝑥 + (− cosec 𝑥 . cot 𝑥))𝑑𝑥 
+                                                           [∵ ∫ ⅇ 𝑥(𝑓(𝑥) + 𝑓′(𝑥))𝑑𝑥 = ⅇ 𝑥𝑓(𝑥) + 𝑐] 
+= ⅇ 𝑥 cosec 𝑥 + c 
+ 
+ 
+---------------------------------------------------------------------------------------------------------------------- 
+ISC SPECIMEN ANSWER KEY 2025 
+4 
+Question 6 [2] 
+tan−1 ( 𝑥 𝑦) +  tan−1 ( 𝑦−𝑥 𝑦+𝑥) = tan−1 ( 𝑥 𝑦) +  tan−1 ( 1−𝑥 𝑦 1+𝑥 𝑦 )  
+=tan−1 ( 𝑥 𝑦) +  tan−1(1) −  tan−1 ( 𝑥 𝑦)  
+= tan−1(1) =  𝜋 4 
+ 
+ 
+ 
+Question 7 [4] 
+sin−1(𝑥) + sin−1(1 − 𝑥) = cos−1 𝑥 
+⇒ sin−1(𝑥) + sin−1(1 − 𝑥) = π 2 −  sin −1 𝑥 
+⇒  sin−1(1 − 𝑥) = π 2 −  2 sin −1 𝑥 
+⇒ (1 − 𝑥) = sin (π 2 −  2 sin −1 𝑥) 
+⇒ (1 − 𝑥) = cos( 2 sin−1 𝑥) 
+⇒ (1 − 𝑥) = cos(cos−1(1 − 2𝑥2)) 
+⇒ (1 − 𝑥) = 1 − 2𝑥2 
+⇒ 2𝑥2 − 𝑥 = 0 
+∴ 𝑥 = 0, 1 2 
+ 
+ 
+ 
+Question 8 [4] 
+I= ∫ √𝑠ⅇ𝑐
+𝑥
+2 − 1 𝑑𝑥  =∫ √
+1− cos𝑥 2
+cos𝑥 2 𝑑𝑥 =  ∫ √
+(1− cos𝑥 2)(1+ cos𝑥 2)
+cos𝑥 2 (1+ cos𝑥 2)  𝑑𝑥 = ∫
+sin𝑥 2
+√𝑐𝑜𝑠2 𝑥 2 + cos 𝑥 2 𝑑𝑥 
+Let cos
+𝑥
+2 = 𝑡 ⇒ -sin
+𝑥
+2 .
+1
+2  𝑑𝑥 = 𝑑𝑡 ⇒ sin
+𝑥
+2 . 𝑑𝑥 = −2𝑑𝑡 
+∴ I = −2 ∫
+ⅆ𝑡
+√𝑡2 + 𝑡 = −2 ∫
+ⅆ𝑡
+√(𝑡 + 1 2) 2 −(1 2) 2 = −2 log𝑒 |(𝑡 +
+1
+2) + √𝑡2 + 𝑡|+c  
+      = −2 log𝑒 |( cos
+𝑥
+2 +
+1
+2) + √𝑐𝑜𝑠2 𝑥 2 +  cos 𝑥 2|+c 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+---------------------------------------------------------------------------------------------------------------------- 
+ISC SPECIMEN ANSWER KEY 2025 
+5 
+Question 9 [4] 
+(i)  𝑥2 + ℎ2 = 𝑦2 ⇒ 𝑥2 + 225 = 𝑦2 
+𝐺𝑖𝑣ⅇ𝑛, 𝑑𝑦 𝑑𝑡 =  1 𝑚/𝑠ⅇ𝑐 
+                            Differentiating w.r.t ‘t’  
+                             2𝑥
+ⅆ𝑥
+ⅆ𝑡 = 2𝑦
+ⅆ𝑦
+ⅆ𝑡 
+8 ×
+ⅆ𝑥
+ⅆ𝑡 = 17 × 1,     
+OR 
+(ii)      Method I   𝑦 = [𝑥 + √𝑎2 + 𝑥2] 𝑚  
+𝑑𝑦
+𝑑𝑥 =
+𝑚 [𝑥 + √𝑎2 + 𝑥 2 ] 𝑚
+𝑥 + √𝑎2 + 𝑥2 ⋅ [1 + 1 ⋅ 2𝑥 2√𝑎2 + 𝑥2] =  𝑚𝑦 1 √𝑎2 + 𝑥2 
+√𝑎2 + 𝑥2 𝑑𝑦 𝑑𝑥 = 𝑚𝑦 
+√𝑎2 + 𝑥2 𝑑2𝑦 𝑑𝑥2 + 𝑑𝑦 𝑑𝑥 ⋅ 1 2 ⋅ 2𝑥 √𝑎2 + 𝑥2 = 𝑚 𝑑𝑦 𝑑𝑥 
+(𝑎2 + 𝑥2) 𝑑2𝑦 𝑑𝑥2 + 𝑥 𝑑𝑦 𝑑𝑥 − 𝑚√𝑎2 + 𝑥2 𝑑𝑦 𝑑𝑥 = 0 
+(𝑎2 + 𝑥2) 𝑑2𝑦 𝑑𝑥2 + 𝑥 𝑑𝑦 𝑑𝑥 − 𝑚2𝑦 = 0 
+Method II    𝑦 = [𝑥 + √𝑎2 + 𝑥2] 𝑚  
+𝑑𝑦
+𝑑𝑥 =
+𝑚 [𝑥 + √𝑎2 + 𝑥 2 ] 𝑚
+𝑥 + √𝑎2 + 𝑥2 ⋅ [1 + 1 ⋅ 2𝑥 2√𝑎2 + 𝑥2] =  𝑚𝑦 1 √𝑎2 + 𝑥2 
+√𝑎2 + 𝑥2 𝑑𝑦 𝑑𝑥 = 𝑚𝑦 
+Squaring both sides we get, 
+(𝑎2 + 𝑥2) (𝑑𝑦 𝑑𝑥) 2 = 𝑚2𝑦2 
+Differentiating w.r.t ‘𝑥’ , 
+2𝑥 (𝑑𝑦 𝑑𝑥) 2 + (𝑎2 + 𝑥2)2 𝑑𝑦 𝑑𝑥 . 𝑑2𝑦 𝑑𝑥2 = 2𝑚2𝑦 𝑑𝑦 𝑑𝑥 
+⇒ (𝑎2 + 𝑥2) 𝑑2𝑦 𝑑𝑥2 + 𝑥 𝑑𝑦 𝑑𝑥 − 𝑚2𝑦 = 0 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+x=8cm 
+h=15cm 
+ 
+---------------------------------------------------------------------------------------------------------------------- 
+ISC SPECIMEN ANSWER KEY 2025 
+6 
+Question 10 [4] 
+(i)   
+ (a) P (no odd person) = P(HHH) + P(TTT) = 1 2 × 1 2 × 1 2 + 1 2 × 1 2 × 1 2 = 1 4                       
+ (b) P (odd person) = 1 − 1 4 = 3 4        
+ (c) P (odd person in 4th round) = 1 4 × 1 4 × 1 4 × 3 4 = 3 256        
+OR  
+(ii)   
+ (a) Since events A, B, C, D are equally likely 
+⇒𝑃(𝐴) = 𝑃(𝐵) = 𝑃(𝐶) = 𝑃(𝐷) = 
+1
+4  
+ 
+As per question,  𝑃(𝐿/𝐴) = 
+24
+100, 𝑃(𝐿/𝐵) = 
+22
+100, 𝑃(𝐿/𝐶) = 
+17
+100 , 𝑃(𝐿/𝐷) = 
+9
+100  
+The probability that a randomly selected child is left-handed= 
+P(A) ×  P(L/A) +  P(B) ×  P(L/B) +  P(C) ×  P(L/C) +  P(D) ×  P(L/D) P(A/L) 
+1
+4 × 24 100  + 1 4 × 22 100  + 1 4  × 17 100  +  1 4 × 9 100 
+ 
+ (b) The probability that a randomly selected child is left-handed given that   
+           exactly one of the parents is left-handed  
+           = 𝑃(𝐿/𝐵) + 𝑃(𝐿/𝐶)  
+          = 
+22
+100 +
+17
+100 =  
+39
+100   
+ 
+ (c)  𝑃(𝐴/𝐿)  
+= 
+P(A) × P(L/A)
+P(A) × P(L/A) + P(B) × P(L/B) + P(C) × P(L/C) + P(D) × P(L/D) P(A/L)               
+= 
+1
+4 × 24 100
+1
+4 × 24 100 + 1 4 × 22 100 + 1 4 × 17 100 +  1 4 × 9 100  = 
+1
+3    
+ 
+ 
+ 
+ 
+ 
+ 
+Question 11 [6] 
+(i) Let the cost of one paper bag, one scrap book and one pastel sheet be x, y and z 
+respectively. 
+30𝑥 + 20𝑦 + 10𝑧 = 410 ⇒ 3𝑥 + 2𝑦 + 𝑧 = 41 
+20𝑥 + 10𝑦 + 20𝑧 = 290 ⇒ 2𝑥 + 𝑦 + 2𝑧 = 29 
+20𝑥 + 20𝑦 + 20𝑧 = 440 ⇒ 𝑥 + 𝑦 + 𝑧 = 22 
+ 
+(ii) Given system of equations is equivalent to AX = B  
+ 
+---------------------------------------------------------------------------------------------------------------------- 
+ISC SPECIMEN ANSWER KEY 2025 
+7 
+Where 𝐴 = [
+3 2 1
+2 1 2
+1 1 1
+] , X = [
+𝑥
+𝑦
+𝑧
+] , 𝐵 = [
+41
+29
+22
+] 
+|𝐴| = −2 ≠ 0 ⇒𝐴−1 exists. 
+adj A = [
+−1 −1 3
+0 2 −4
+1 −1 −1
+] 
+Thus 𝐴−1 = 1 |𝐴| 𝑎𝑑𝑗 𝐴 = − 1 2 [ −1 −1 3 0 2 −4 1 −1 −1 ] 
+ 𝐴𝑋 = 𝐵 ⇒ 𝑋 = 𝐴−1𝐵 = − 1 2 [ −1 −1 3 0 2 −4 1 −1 −1 ] [ 41 29 22 ] = [ 2 15 5 ] 
+∴ x = 2, y = 15, z = 5 
+(iii) The cost of one paper bag, one scrap book and one pastel sheet be Rs 2, Rs 15 and 
+Rs 5 respectively. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Question 12 [6] 
+(i) Method-I 
+(𝑥𝑑𝑦 − 𝑦𝑑𝑥) 𝑦 sin ( 𝑦 𝑥) = (𝑦𝑑𝑥 + 𝑥𝑑𝑦) 𝑥 cos ( 𝑦 𝑥).     
+⇒(𝑥𝑑𝑦 − 𝑦𝑑𝑥) 
+sin(𝑦 𝑥)
+cos(𝑦 𝑥)  = 
+(𝑦ⅆ𝑥+𝑥ⅆ𝑦) 𝑥
+𝑦  
+⇒ 
+(𝑥ⅆ𝑦 − 𝑦ⅆ𝑥)
+𝑥2  tan (
+𝑦
+𝑥) = 
+(𝑦ⅆ𝑥 + 𝑥ⅆ𝑦) 𝑥
+𝑥2𝑦  
+⇒ 
+(𝑥ⅆ𝑦 − 𝑦ⅆ𝑥)
+𝑥2  tan (
+𝑦
+𝑥) = 
+(𝑦ⅆ𝑥 + 𝑥ⅆ𝑦) 
+𝑥𝑦  
+⇒ tan (
+𝑦
+𝑥) . 𝑑 (
+𝑦
+𝑥) =  
+ⅆ(𝑥𝑦)
+𝑥𝑦  ,  
+which is variable separable form where variables are 
+𝑦
+𝑥 and 𝑥𝑦 
+Integrating both sides,  
+⇒∫ tan
+𝑦
+𝑥  . 𝑑 (
+𝑦
+𝑥) =  ∫
+ⅆ(𝑥𝑦)
+𝑥𝑦   
+⇒log |sec ( 𝑦 𝑥)| = log(𝑥𝑦) + log 𝑐 
+⇒sec (
+𝑦
+𝑥) = 𝑐 (𝑥𝑦). 
+Given, when 𝑥  =  1 , 𝑦 = 𝜋 ⇒  𝑐 = −
+1
+𝜋. 
+Hence required particular solution is: sec (
+𝑦
+𝑥) =  −
+1
+𝜋 (𝑥𝑦). 
+Method II  
+(𝑥𝑑𝑦 − 𝑦𝑑𝑥) 𝑦 sin ( 𝑦 𝑥) = (𝑦𝑑𝑥 + 𝑥𝑑𝑦) 𝑥 cos ( 𝑦 𝑥).   
+⇒ 
+ⅆ𝑦
+ⅆ𝑥 =  
+(𝑥𝑦) cos(𝑦 𝑥) +  𝑦2 sin(𝑦 𝑥)
+(𝑥𝑦) sin(𝑦 𝑥)−  𝑥2 cos(𝑦 𝑥)  
+ 
+ 
+---------------------------------------------------------------------------------------------------------------------- 
+ISC SPECIMEN ANSWER KEY 2025 
+8 
+⇒ 
+ⅆ𝑦
+ⅆ𝑥 =  
+1 + (𝑦 𝑥) tan(𝑦 𝑥)
+tan(𝑦 𝑥) − 1 (𝑦 𝑥)  ,  
+which is homogenous differential equation of type 
+ⅆ𝑦
+ⅆ𝑥 = 𝑓 (
+𝑦
+𝑥). 
+Let 𝑦 =  𝑣𝑥 ⇒ 
+ⅆ𝑦
+ⅆ𝑥 = 𝑣 + 𝑥
+ⅆ𝑣
+ⅆ𝑥  
+⇒ 𝑣 + 𝑥
+ⅆ𝑣
+ⅆ𝑥 =
+1+ 𝑣 tan 𝑣
+tan 𝑣− 1 𝑣                   
+⇒ (tan 𝑣 −
+1
+𝑣) 𝑑𝑣 = 2
+ⅆ𝑥
+𝑥  ,  
+which is variable separable form where variables are 𝑣 and 𝑥 
+Integrating both sides,  
+⇒∫ (tan 𝑣 −
+1
+𝑣) 𝑑𝑣 = 2 ∫
+ⅆ𝑥
+𝑥  
+⇒ log|sec 𝑣| − log|𝑣| = 2 log|𝑥| + log 𝑐 
+⇒ log|sec 𝑣| = log|𝑣. 𝑥2. 𝑐| 
+⇒sec 𝑣 = 𝑐 (𝑥𝑦) 
+⇒sec (
+𝑦
+𝑥) = 𝑐 (𝑥𝑦). 
+Given, when 𝑥  =  1 , 𝑦 = 𝜋 ⇒  𝑐 = −
+1
+𝜋. 
+Hence required particular solution is: sec (
+𝑦
+𝑥) =  −
+1
+𝜋 (𝑥𝑦). 
+ OR  
+(ii) ∫ (𝑠𝑖𝑛4𝑥 + 𝑐𝑜𝑠4𝑥) 𝑑𝑥 𝜋 0  [∵𝑠𝑖𝑛4𝑥 + 𝑐𝑜𝑠4𝑥 = 1 − 1 2 𝑠𝑖𝑛22𝑥 =  1 4 (3 + cos 4𝑥) ]                          
+= 
+1
+4 ∫ (3 + cos 4𝑥) 𝑑𝑥
+𝜋
+0  
+= 
+1
+4 [3𝑥 +  
+sin 4𝑥
+4 ] 0
+𝜋
+= 
+3𝜋
+4  
+I = ∫
+𝑠𝑖𝑛4𝑥 + 𝑐𝑜𝑠4𝑥
+1+ 𝑒𝑥 𝑑𝑥
+2𝜋
+−2𝜋                             
+= ∫
+𝑠𝑖𝑛4(−𝑥) + 𝑐𝑜𝑠4(−𝑥)
+1+ 𝑒−𝑥 𝑑𝑥
+2𝜋
+−2𝜋          [ ∵∫ 𝑓(𝑥)𝑏 𝑎 𝑑𝑥 = ∫ 𝑓(𝑎 + 𝑏 − 𝑥)𝑏 𝑎 𝑑𝑥  ]                                                    
+=∫
+𝑠𝑖𝑛4𝑥 + 𝑐𝑜𝑠4𝑥
+1+ 𝑒−𝑥 𝑑𝑥
+2𝜋
+−2𝜋                                                                  
+= ∫
+𝑒𝑥(𝑠𝑖𝑛4𝑥 + 𝑐𝑜𝑠4𝑥)
+1+ 𝑒𝑥 𝑑𝑥
+2𝜋
+−2𝜋  
+ I +I= ∫
+𝑠𝑖𝑛4𝑥 + 𝑐𝑜𝑠4𝑥
+1+ 𝑒𝑥 𝑑𝑥
+2𝜋
+−2𝜋 + ∫
+𝑒𝑥(𝑠𝑖𝑛4𝑥 + 𝑐𝑜𝑠4𝑥)
+1+ 𝑒𝑥 𝑑𝑥
+2𝜋
+−2𝜋  
+∴2I=∫ (𝑠𝑖𝑛4𝑥 + 𝑐𝑜𝑠4𝑥)𝑑𝑥 2𝜋 −2𝜋  
+     =2 ∫ (𝑠𝑖𝑛4𝑥 + 𝑐𝑜𝑠4𝑥)𝑑𝑥 2𝜋 0    
+                              [ ∵∫ 𝑓(𝑥)𝑎 −𝑎 𝑑𝑥 = 2 ∫ 𝑓(𝑥)𝑎 0 𝑑𝑥  if 𝑓(−𝑥) = 𝑓(𝑥)] 
+∴I=∫ (𝑠𝑖𝑛4𝑥 + 𝑐𝑜𝑠4𝑥)𝑑𝑥 2𝜋 0  
+    = 2∫ (𝑠𝑖𝑛4𝑥 + 𝑐𝑜𝑠4𝑥)𝑑𝑥 𝜋 0      
+                          [∵∫ 𝑓(𝑥)2𝑎 0 𝑑𝑥 = 2 ∫ 𝑓(𝑥)𝑎 0 𝑑𝑥  if 𝑓(2𝑎 − 𝑥) = 𝑓(𝑥)] 
+    = 2. 
+3𝜋
+4  = 
+3𝜋
+2  
+ 
+ 
+ 
+ 
+---------------------------------------------------------------------------------------------------------------------- 
+ISC SPECIMEN ANSWER KEY 2025 
+9 
+Question 13 [6] 
+(i) Let the given radius of sphere be R. 
+Consider radius of cone be r and height be = h = R + x 
+ 
+Method -I 
+From the diagram 𝑟2 + 𝑥2 = 𝑅2 
+𝑉 = 1 3 𝜋𝑟2ℎ = 1 3 𝜋𝑟2(𝑅 + 𝑥) = 1 3 𝜋(𝑅 + 𝑥)(𝑅2 − 𝑥2) 
+𝑑𝑉
+𝑑𝑥 = 1 3 𝜋[(𝑅2 − 𝑥2)(1) + (𝑅 + 𝑥)(−2𝑥)] 
+           Setting, 
+ⅆ𝑉
+ⅆ𝑥 = 0 
+⇒
+1
+3 𝜋[(𝑅2 − 𝑥2)(1) + (𝑅 + 𝑥)(−2𝑥)] = 0 
+⇒(𝑅 + 𝑥)(𝑅 − 3𝑥) = 0 
+⇒ 𝑅 = 3𝑥 𝑜𝑟 𝑥 = 𝑅 3 
+𝑑2𝑉
+𝑑𝑥2 = 1 3 𝜋[−2𝑅 − 6𝑥] < 0 𝑎𝑡 𝑥 = 𝑅 3 
+Volume is maximum at 𝑥 =
+𝑅
+3 
+Height of cone = 𝑅 + 𝑥 = 𝑅 +
+𝑅
+3 =
+4𝑅
+3  
+Ratio of height of cone to diameter of sphere = 
+ℎ
+2𝑅 =
+4𝑅
+3
+2𝑅 =
+2
+3 
+Method –II 
+From the diagram 𝑅2 =  𝑟2 + 𝑥2 = 𝑟2 + (ℎ − 𝑅)2  
+                         ∴ 𝑅2 =  𝑟2 +  ℎ2 + 𝑅2 − 2𝑅ℎ 
+                         ∴ 𝑟2 = 2𝑅ℎ − ℎ2 
+𝑉 =
+1
+3 𝜋𝑟2ℎ = 1 3 𝜋(2𝑅ℎ − ℎ2)ℎ = 1 3 𝜋(2𝑅ℎ2 − ℎ3) 
+∴ 𝑑𝑉 𝑑ℎ = 1 3 𝜋(4𝑅ℎ − 3ℎ2) 
+Setting 
+ⅆ𝑉
+ⅆℎ = 0 , we get ℎ = 
+4𝑅
+3  
+𝑑2𝑉
+𝑑ℎ2 = 1 3 𝜋(4𝑅 − 6ℎ) = 1 3 𝜋(4𝑅 − 8𝑅) < 0 
+∴Volume is maximum at ℎ =
+4𝑅
+3  
+ 
+ 
+---------------------------------------------------------------------------------------------------------------------- 
+ISC SPECIMEN ANSWER KEY 2025 
+10 
+Ratio of height of cone to diameter of sphere = 
+ℎ
+2𝑅 =
+4𝑅
+3
+2𝑅 =
+2
+3 
+Setting 
+ⅆ𝑉
+ⅆℎ = 0 , we get ℎ = 
+4𝑅
+3  
+𝑑2𝑉
+𝑑ℎ2 = 1 3 𝜋(4𝑅 − 6ℎ) = 1 3 𝜋(4𝑅 − 8𝑅) < 0 
+∴Volume is maximum at ℎ =
+4𝑅
+3  
+Ratio of height of cone to diameter of sphere = 
+ℎ
+2𝑅 =
+4𝑅
+3
+2𝑅 =
+2
+3 
+OR  
+(ii) 
+              
+Volume of half cylinder = 
+1
+2 𝜋𝑟2ℎ = 𝑉 ⇒ ℎ = 2𝑉 𝜋𝑟2 
+𝑆 = 𝜋𝑟2 + 𝜋𝑟ℎ + 2𝑟ℎ = 𝜋𝑟2 + 𝜋𝑟 ⋅ 2𝑉 𝜋𝑟2 + 2𝑟 ⋅ 2𝑉 𝜋𝑟2 =  𝜋𝑟2 + 1 𝑟 (2𝑉 + 4𝑉 𝜋 ) 
+𝑑𝑆
+𝑑𝑟 = 2𝜋𝑟 − 1 𝑟2 (2𝑉 + 4𝑉 𝜋 ) 
+Setting 
+ⅆ𝑆
+ⅆ𝑟 = 0          ⇒2𝜋𝑟 −
+1
+𝑟2 (2𝑉 +
+4𝑉
+𝜋 )=0 
+⇒ 2𝜋𝑟 = 1 𝑟2 (2𝑉 + 4𝑉 𝜋 ) ⇒ 𝜋𝑟3 = 𝑉 + 2𝑉 𝜋 ⇒ 𝜋𝑟3 = 𝑉 (𝜋 + 2 𝜋 ) 
+𝜋𝑟3 = 1 2 𝜋𝑟2ℎ ⋅ 𝜋 + 2 𝜋 ⇒ 2𝑟 ℎ = 𝜋 + 2 𝜋  
+∴Ratio of the length of cylinder to the diameter of semi-circular ends =
+𝜋
+𝜋 +2 
+𝑑2𝑆
+𝑑𝑟2 = 2𝜋 + 2 𝑟3 (2𝑉 + 4𝑉 𝜋 ) > 0 
+ 
+∴ Surface area is minimum. 
+ 
+ 
+ 
+Question 14 [6] 
+(i) X = −3, −1, 0, 1  
 
-Question 7
-A characteristic parameter in Mathematics exhibits resonant oscillations. Evaluate:
-(i) the resonance frequency,
-(ii) the total impedance factor,
-(iii) the power dissipation loss. [3]
+ 
+---------------------------------------------------------------------------------------------------------------------- 
+ISC SPECIMEN ANSWER KEY 2025 
+11 
+(ii) 
+P (X = −3) = 
+5
+6 ×
+5
+6 ×
+5
+6 =
+125
+216 
+P (X = −1) = 
+5
+6 ×
+5
+6 ×
+1
+6 =
+25
+216  
+P (X = 0) = 
+5
+6 ×
+1
+6 =
+5
+36 
+P (X = 1) = 
+1
+6 
+Required probability distribution : 
+X −3 −1 0 1 
+P(X) 125
+216 25 216 5 36 1 6 
+ 
+ 
+(iii) Expected value = ∑ 𝑝𝑥 = (−3) ( 125 216) + (−1) ( 25 216) + 0 + ( 1 6) 
+= −
+91
+54 = −1
+37
+54 ≈ −1.69 
+ 
+SECTION B - 15 MARKS 
+Question 15 [5] 
+(i) (a) 1 only  
+(ii) (c) 7 5  
+(iii) As per question |𝑎⃗ | = 1, 𝑎⃗. 𝑏⃗⃗ =0 
+∴(𝑎⃗ +  2 𝑏⃗⃗) . (3 𝑎⃗ −  𝑏⃗⃗) =  −5 
+⇒ 3 |𝑎⃗ |2 + 5(𝑎⃗. 𝑏⃗⃗) − 2|𝑏⃗⃗ | 2 = −5 
+⇒2|𝑏⃗⃗ |
+2
+= 8 ⇒| 𝑏⃗⃗ |=2 
+ 
+(iv) 
+ 
+ 
+Placing the coordinate axes as illustrated , coordinates of A is (2,0,0) ,  B (0,4,3 ) 
+and C (1,4,0 ). 
+                                     
+∴𝐵𝐴⃗⃗⃗⃗⃗⃗ =2 𝑖̂ -4 𝑗̂ -3 𝑘̂ and 𝐵𝐶⃗⃗⃗⃗⃗⃗ =  𝑖̂ -3 𝑘̂ 
+∴𝐵𝐴⃗⃗⃗⃗⃗⃗ . 𝐵𝐶⃗⃗⃗⃗⃗⃗ = 2 + 9 = 11 
+ 
 
-SECTION D (15 Marks)
-Question 8
-(a) With the aid of a neat labeled diagram, derive the comprehensive working equation and explain the efficiency limits. [5]
-OR
-(b) Establish the mathematical proof for the boundary transformation theorem and state the boundary conditions. [5]
+ 
+---------------------------------------------------------------------------------------------------------------------- 
+ISC SPECIMEN ANSWER KEY 2025 
+12 
+(v) Using, 𝑙2 + 𝑚2 + 𝑛2 = 1  
+⇒ 1 𝑐2 + 1 𝑐2 + 1 𝑐2 = 1 ⇒ 3 𝑐2 = 1 
+⇒𝑐2 = 3 
+⇒ 𝑐 = ±√3 
+ 
+ 
+ 
+Question 16 [2] 
+(i) A vector of magnitude 9 units and perpendicular to the vectors 𝑎⃗ and 𝑏⃗⃗  
+is 9(
+𝑎⃗⃗ × 𝑏⃗⃗
+|𝑎⃗⃗ × 𝑏⃗⃗|) 
+Given, 𝑎⃑ =  4 𝑖̂ − 𝑗̂ + 𝑘̂  and 𝑏⃗⃑ = − 2 𝑖̂ + 𝑗̂ − 2 𝑘̂ 
+𝑎⃗  ×  𝑏⃗⃗ = |
+𝑖̂ 𝑗̂  𝑘̂
+4 −1 1
+−2 1 −2
+|=𝑖̂ + 6 𝑗̂ + 2 𝑘̂ and |𝑎⃗  ×  𝑏⃗⃗| = √41 
+Hence required vector is 
+9
+√41 (𝑖̂ + 6 𝑗̂  +  2 𝑘̂ ) 
+ 
+OR  
+(ii) Let 𝑎⃗ = 2𝑥2𝑖̂ + 3𝑥𝑗̂ + 𝑘̂ and 𝑏⃗⃗ = 𝑖̂ − 2𝑗̂ + 𝑥2𝑘̂ 
+∵ angle between the vectors is obtuse 
+⇒ cos 𝜃 < 0 
+⇒ 
+𝑎⃗⃗ .𝑏⃗⃗
+|𝑎⃗⃗ | | 𝑏⃗⃗| < 0 
+⇒ 𝑎⃗ . 𝑏⃗⃗ < 0 
+⇒ 2𝑥2 − 6𝑥 + 𝑥2 < 0 
+⇒ 3𝑥(𝑥 − 2) < 0 
+⇒ 0 < 𝑥 < 2. i.e. 𝑥 ∈ (0,2) 
+ 
+ 
+ 
+Question 17 [4] 
+(i) P.V. of the point on the line 2𝑖̂ − 2𝑗̂ + 3𝑘̂ 
+Direction vector 𝑖̂ − 𝑗̂ + 4𝑘̂ 
+Given plane 𝑟⃗ ⋅ (𝑖̂ + 5𝑗̂ + 𝑘̂) − 5 = 0 
+∴ normal vector of the plane 𝑖̂ + 5𝑗̂ + 𝑘̂ 
+If straight line and plane are parallel to each other  
+⇒Direction vector of line and normal vector of the plane are perpendicular to each 
+other 
+Now we get  (𝑖̂ − 𝑗̂ + 4𝑘̂)(𝑖̂ + 5𝑗̂ + 𝑘̂) = 0 
+∵ Since the dot product is zero, they are perpendicular to each other. 
+⇒ straight line and plane are parallel to each other. 
+ 
+ 
+---------------------------------------------------------------------------------------------------------------------- 
+ISC SPECIMEN ANSWER KEY 2025 
+13 
+Required distance = 
+(2𝑙̂−2𝑗̂+3𝑘̂ )⋅(𝑖+5𝑗̂+𝑘)−5
+√1+25+1 =
+10
+√27 = 
+10
+3√3  𝑢𝑛𝑖𝑡𝑠. 
+OR  
+(ii) Method-I 
+Let the equation of the plane be 𝑎(𝑥 − 𝑥1) + 𝑏(𝑦 − 𝑦1) + 𝑐(𝑧 − 𝑧1) = 0 is passing 
+through (−1, 0, 2) 
+⇒𝑎(x + 1) + b(y – 0) + c(z – 2) = 0………………………..(1) 
+Given line 
+𝑥−0
+−2 =
+𝑦−1
+3 =
+𝑧−1
+−1  passing through (0, 1, 1) and having d.r. ⟨−2, 3, −1⟩ 
+ Since the plane contains the line and the point 
+⇒ a(1) + b(1) + c(1 – 2) =0 ⇒ a + b – c = 0……(2) 
+Also the line and normal to the plane are perpendicular  
+⇒– 2𝑎 + 3b – c = 0…………….(3) 
+ 
+Solving (2) and (3)  
+𝑎
+2 =
+𝑏
+3 =
+𝑐
+5 = 𝑘 
+Hence required equation of the plane is 
+⇒2(𝑥 + 1) + 3(𝑦 − 0) + 5(𝑧 − 2) = 0 
+⇒ 2𝑥 + 3𝑦 + 5𝑧 − 8 = 0 
+Method –II 
+Let the equation of the plane be 𝑎(𝑥 − 𝑥1) + 𝑏(𝑦 − 𝑦1) + 𝑐(𝑧 − 𝑧1) = 0 is passing 
+through (−1, 0, 2) 
+⇒𝑎(x + 1) + b(y – 0) + c(z – 2) = 0………………………..(1) 
+Given line 
+𝑥−0
+−2 =
+𝑦−1
+3 =
+𝑧−1
+−1  passing through (0, 1, 1) and having d.r. ⟨−2, 3, −1⟩ 
+ Since the plane contains the line and the point 
+⇒ a(1) + b(1) + c(1 – 2) =0 ⇒ a + b – c = 0……(2) 
+Also the line and normal to the plane are perpendicular  
+⇒ – 2𝑎 + 3b – c = 0…………….(3) 
+Hence required equation of the plane is 
+|
+𝑥 + 1 𝑦 𝑧 − 2
+1 1 −1
+−2 3 −1
+| = 0 
+⇒2(𝑥 + 1) + 3(𝑦 − 0) + 5(𝑧 − 2) = 0 
+⇒ 2𝑥 + 3𝑦 + 5𝑧 − 8 = 0 
+ 
+ 
+ 
+Question 18 [4] 
+(i) Given, the equation of the curve: 𝑦 = 𝑥 |𝑥| 
+∴ 𝑦 =  {−𝑥2 , 𝑥 < 0 𝑥2 , 𝑥 ≥ 0  
+Hence sketch of the region enclosed bounded by the curve, 𝑦 = 𝑥 |𝑥| and the 
+ordinates 𝑥 = −1 and 𝑥 = 1 is as follows.                                                                 
+ 
+ 
+---------------------------------------------------------------------------------------------------------------------- 
+ISC SPECIMEN ANSWER KEY 2025 
+14 
+(ii) 
+ 
+ 
+(iii) ∫ 𝑥2 𝑑𝑥 =  [ 𝑥3 3 ] 0 11 0  = 1 3 
+∴Area of the shaded region = 2∫ 𝑥2 𝑑𝑥 = 2 3 1 0 sq. units. 
+ 
+SECTION C - 15 MARKS 
+Question 19 [5] 
+(i) (b) MC = AC  
+(ii) (d) III and IV are correct  
+(iii) Given:𝑥̅ = 53, 𝑦 ̅ = 28,   𝑏𝑦𝑥 =  −1.2, 𝑏𝑥𝑦 =  −0.3 
+Using, 𝑟2 =   𝑏𝑦𝑥 × 𝑏𝑥𝑦 
+                 =  −1.2 × −0.3 = 0.36 
+⇒ 𝑟 =  −0.6 
+ANS : − 𝟎. 𝟔 
+ 
+(iv) Given , 𝑅(𝑥) =  36𝑥 + 3𝑥2 + 5 
+          ⇒ 𝑀𝑅 =  𝑑 𝑑𝑥 (36𝑥 + 3𝑥2 + 5) 
+        =  36 + 6x 
+∴𝑀𝑅(𝑥 = 5) =  66  
+ANS : 𝟔𝟔 
+ 
+
+ 
+---------------------------------------------------------------------------------------------------------------------- 
+ISC SPECIMEN ANSWER KEY 2025 
+15 
+(v) Given 𝐶(𝑥) =  210𝑥 + 7000 , 𝑅(𝑥) =  280𝑥 
+Minimum number must be sold daily when 𝑅(𝑥) =  𝐶(𝑥) 
+⇒210𝑥 + 7000 =  280𝑥 
+⇒70𝑥 = 7000 
+⇒𝑥 = 100.  
+∴Minimum number that must be sold is 100. 
+ANS: 100 
+ 
+   
+Question 20 [2] 
+(i) 𝐶(𝑥) = 200 + 20𝑥 − 1 2 𝑥2 
+⇒𝐴𝐶 =  
+200
+𝑥 +  20 −
+1
+2 𝑥 
+To find AC falls: 
+𝑑
+𝑑𝑥 (𝐴𝐶) =  𝑑 𝑑𝑥 ( 200 𝑥 + 20 − 1 2 𝑥)  
+             = −
+200
+𝑥2 −
+1
+2 = − (
+200
+𝑥2 +
+1
+2) < 0 , ∀ 𝑥 > 0. 
+Hence AC falls continuously. 
+ 
+OR  
+(ii) Given, 𝑥 = 100 − 4𝑝 
+⇒𝑝 =
+100 − 𝑥
+4  
+∴𝑅(𝑥)  =  𝑝𝑥 =  
+100𝑥 − 𝑥2
+4  
+⇒𝑀𝑅 =
+ⅆ
+ⅆ𝑥 (
+100𝑥−𝑥2
+4 ) =
+100−2𝑥
+4      
+∵MR = 0   
+∴𝑥 = 50 
+ 
+ 
+ 
+ 
+Question 21 [4] 
+(i) 
+𝑥̅ =
+∑ 𝑥
+𝑛 = 170, 𝑦 ̅ =
+∑ 𝑦
+𝑛 = 192,  
+  𝑏𝑦𝑥 =  𝑟 𝜎𝑦 𝜎𝑥 = 0.6 × 20 60 = 0.2 
+Regression equation y on x is  
+𝑦 − 192 = 0.2(𝑥 − 170) 
+ 
+ 
+---------------------------------------------------------------------------------------------------------------------- 
+ISC SPECIMEN ANSWER KEY 2025 
+16 
+⇒𝑦 − 192 = 0.2𝑥 − 34 
+⇒ 𝑦 = 0.2𝑥 + 158 
+Put 𝑥 = 200 
+⇒𝑦 =  0.2(200) + 158 = 198 
+∴Expenditure on food and entertainment = ₹ 198. 
+ OR  
+(ii)   
+ (a) Regression lines are  3𝑥 + 2𝑦 − 26 = 0  ……………….(i)  
+          6𝑥 + 𝑦 − 31 = 0   ……………  (ii) 
+(𝑥̅, 𝑦̅) 𝑠atisfies  the equation (i) and (ii) ,  
+∴Solving (i) and (ii) we get , 𝑥̅ = 4  𝑎𝑛𝑑 𝑦̅ = 7. 
+ 
+ (b) On finding we get,   𝑏𝑦𝑥 =  − 1 6 , 𝑏𝑥𝑦 =  − 3 2 
+∴ 𝑟2 =  𝑏𝑦𝑥 × 𝑏𝑥𝑦 =  − 1 6 × − 3 2 = 1 4 
+∴ 𝑟 =  −
+1
+2.                                     [∵ 𝑏𝑦𝑥, 𝑏𝑥𝑦𝑎𝑛𝑑 𝑟 must have same sign] 
+ 
+ 
+ 
+Question 22 [4] 
+(i) From graph, corner points are: A (0, 60) , B ( 10, 50), C ( 20, 0) , D ( 0, 0)  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+(ii) 𝑍 = 𝑝𝑥 + 𝑞𝑦 
+Given , Z is maximum at (0, 60) and (10, 50) 
+∴0. p + 60. q = 10. p + 50.q 
+⇒10p = 10q  
+⇒p = q  
+So there can be infinite number of optimal solutions. 
+ 
+ 
+

@@ -1,47 +1,1203 @@
-COUNCIL FOR THE INDIAN SCHOOL CERTIFICATE EXAMINATIONS
-ISC CLASS XII SPECIMEN QUESTION PAPER 2026
-PHYSICS (PAPER 1 - THEORY)
-Maximum Marks: 70
-Time Allowed: Three hours
+ 
+---------------------------------------------------------------------------------------------------------------- 
+ISC (CLASS XII) SPECIMEN QUESTION PAPER 2026 
+1 
+ 
+PHYSICS  
+PAPER 1 
+(THEORY) 
+ 
+Maximum Marks: 70 
+Time Allotted: Three Hours 
+Reading Time: Additional Fifteen Minutes 
+ 
+Instructions to Candidates 
+1. You are allowed an additional fifteen minutes for only reading the 
+question paper. 
+2. You must NOT start writing during reading time. 
+3. This question paper has 14 printed pages. 
+4.  There are twenty questions in this paper. Answer all questions.  
+5. There are four sections in the paper: A, B, C and D. Internal choices have 
+been provided in two questions each in Sections B, C and D. 
+6. Section A consists of one question having fourteen sub-parts of one mark 
+each. 
+7. While attempting Multiple Choice Questions in Section A, you are 
+required to write only ONE option as the answer. 
+8. Section B consists of seven questions of two marks each. 
+9. Section C consists of nine questions of three marks each. 
+10. Section D consists of three questions of five marks each. 
+11. The intended marks for questions are given in brackets [ ]. 
+12. A list of useful constants and relations is given at the end of this paper. 
+13. A simple scientific calculator without a programmable memory may be 
+used for calculations. 
+Instruction to Supervising Examiner 
+1. Kindly read aloud the Instructions given above to all the candidates present 
+in the examination hall. 
+ 
+ 
 
-SECTION A (14 Marks)
-Question 1
-(i) The electric flux through a closed Gaussian surface depends only on: [1]
-(a) the shape of the surface
-(b) the size of the surface
-(c) the net charge enclosed
-(d) the permittivity of the surrounding medium outside
+ 
+---------------------------------------------------------------------------------------------------------------- 
+ISC (CLASS XII) SPECIMEN QUESTION PAPER 2026 
+2 
+Note: The Specimen Question Paper in the subject provides a realistic format of the                               
+Board Examination Question Paper and should be used as a practice tool. The questions for 
+the Board Examination can be set from any part of the syllabus, though the format of the 
+Board Examination Question Paper will remain the same as that of the Specimen Question 
+Paper. The weightage allocated to various topics, as given in the syllabus, will be strictly 
+adhered to. 
+SECTION A– 14 MARKS 
+Question 1  
+(A) In questions (i) to (vii) below, choose the correct alternative (a), (b), (c) or (d) 
+for each of the questions given below: 
+ 
+(i)  Two point charges +50nc and -50nc separated a distance of 1mm are kept well 
+inside a large sphere of radium 1m. Electric flux emanating from the sphere 
+is:                                                                                                          (Analysis) 
+[1] 
+ (a) 50 × 10−12 Vm  
+ (b) 50 × 10−9 Vm  
+ (c) 50 × 10−6 Vm  
+ (d) Zero  
+(ii) Three straight, parallel wires are coplanar and perpendicular to the plane of the 
+page. The currents I1 and I3 are directed out of the page. If wire 3 experiences 
+no force due to the currents I1 and I2, then the current in the wire 2 is:                           
+ 
+ 
+(Analysis) 
+[1] 
+ (a) I2 = 2I1 and directed into the page  
+ (b) I2 = 0.5I1 and directed into the page  
+ (c) I2 = 2I1 and directed out of the page  
+ (d) I2 = 0.5I1 and directed out of the page  
+(iii) The variation of magnetic susceptibility (x) with absolute temperature (T) for 
+a diamagnetic substance is:                                                                   (Recall) 
+[1] 
+ (a)  
+ 
+ 
+Figure 1 
+x 
+ 
+---------------------------------------------------------------------------------------------------------------- 
+ISC (CLASS XII) SPECIMEN QUESTION PAPER 2026 
+3 
+ (b)   
+ 
+ 
+ (c)  
+ 
+ 
+ (d)  
+ 
+ 
+(iv) The wavelength e of an electron and p of a photon of same energy E are 
+related by:                                                                               (Understanding) 
+[1] 
+ (a) p  e  
+ (b) p  1 e   
+ (c) p  2 e  
+ (d) p  e  
+(v) In which of the following figures, is the p-n diode forward biased?    (Recall)  [1] 
+  (P) 
++5 V
+R
++10 V
+ 
+ 
+  (Q) 
+10 V
+R
+ 
+ 
+  (R) 
+R−12 V
+−5 V
+ 
+ 
+x 
+x 
+x 
+T 
+ 
+---------------------------------------------------------------------------------------------------------------- 
+ISC (CLASS XII) SPECIMEN QUESTION PAPER 2026 
+4 
+  (S) 
+R
++5 V
+ 
+ 
+ (a) Only (P), (Q) and (S)   
+ (b) Only (R)   
+ (c) Only (P) and (R)  
+ (d) Only (Q) and (S)  
+(vi) When a beam of white light is incident on a prism, the prism: 
+(Understanding) 
+[1] 
+ (a) only disperses the incident light.  
+ (b) only deviates the incident light.  
+ (c) deviates as well as disperses incident light.  
+ (d) neither deviates nor disperses incident light.  
+(vii) Given below are two statements marked, Assertion and Reason. Read the two 
+statements and choose the correct option. 
+Assertion:  The focal length of the convex mirror will increase, if the mirror 
+is placed in water. 
+Reason:  The focal length of a convex mirror of radius R is equal to R/2. 
+(Analysis) 
+[1] 
+ (a) Both Assertion and Reason are true and Reason is the correct 
+explanation for Assertion. 
+ 
+ (b) Both Assertion and Reason are true but Reason is not the correct 
+explanation for Assertion. 
+ 
+ (c) Assertion is true and Reason is false.  
+ (d) Assertion is false and Reason is true.  
+ 
+ 
+(B) Answer the following questions briefly:  
+(i) Current I flowing through a metallic wire is gradually increased.                                
+Show graphically how heating power (P) developed in it varies with the 
+current (I).                                                                                    (Application) 
+[1] 
+(ii) State one method to minimise flux loss in a transformer.                   (Recall) [1] 
+(iii) Why are giant telescopes of reflecting type? Give any one scientific reason.                                                                                         
+(Recall)   
+[1] 
+(iv) 
+ 
+Give any one example where a ray of light travelling from one optical medium 
+to another travels undeviated.                                                 (Understanding)   
+[1] 
+ 
+---------------------------------------------------------------------------------------------------------------- 
+ISC (CLASS XII) SPECIMEN QUESTION PAPER 2026 
+5 
+(v) Two charged particles having same charge but different masses, are passed 
+through a potential difference V. When V is varied, de-Broglie wavelength (ג) 
+of the particles varies as shown in graphs below. Which graph is for heavier 
+particles and why?                                                                                  (Analysis)                                   
+ 
+[1] 
+(vi) What happens when an electron collides with a positron?                     (Recall)   [1] 
+(vii) What is the direction of flow of electrons in a solar cell?                     (Recall)   [1] 
+SECTION B – 14 MARKS 
+Question 2 [2] 
+(i) Find the capacitance of the following combinations between terminals A and 
+B. Area of each plate is A and separation between nearest two plates is ‘d’. 
+(Analysis) 
+ 
+ (a) 
+ 
+ 
+ (b) 
+ 
+ 
+ OR  
+(ii) The current (I)-voltage (V) graphs for a conductor are given at two different 
+temperatures T1 and T2.                                                                      (Analysis) 
+ 
+ 
+ 
+ 
+ (a) At which temperature T1 or T2 is the resistance higher?     
+ (b) Which temperature T1 or T2 is higher?                              
+Figure 2 
+Figure 3 
+ 
+---------------------------------------------------------------------------------------------------------------- 
+ISC (CLASS XII) SPECIMEN QUESTION PAPER 2026 
+6 
+Question 3 [2] 
+Arrangement of an oxygen ion and two hydrogen ions in a water molecule is shown 
+in Figure 4 below. 
+Calculate electric dipole moment of water molecule. Express your answer in terms of 
+e (charge on hydrogen ion), l and θ.                                                        (Application) 
+ 
+ 
+ 
+ 
+ 
+ 
+   
+ 
+ 
+ 
+ 
+Question 4 [2] 
+(i) Two cells of same emf E, but different internal resistance r1 and r2 are connected 
+to an external resistance R as shown in Figure 5 given below. The voltmeter V 
+reads zero. Obtain an expression for R in terms of r1 and r2. (Assume that the 
+voltmeter V is of infinite resistance).                                               (Application) 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ OR  
+(ii) Ramesh performed an experiment to determine an unknown resistance R using 
+the circuit shown in Figure 6 below. X is a resistance box and PQ is a 100cm 
+potentiometer wire. He closed the key and inserted X = 1Ω, 2Ω ….. and 
+recorded the null point (l) corresponding to different values of X.  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+(Application) 
+ 
+Figure 4 
+θ 
+l 
+l 
+H+ 
+H+ 
+- 
+- 
+Figure 5 
+V 
+E 
+ E 
+R 
+r1 
+ r2 
+Figure 6 
+ 
+---------------------------------------------------------------------------------------------------------------- 
+ISC (CLASS XII) SPECIMEN QUESTION PAPER 2026 
+7 
+ (a) Identify the principle involved in calculating R.  
+ (b) Write down a relation required to calculate the resistance R in terms of X 
+and (l). 
+ 
+ 
+Question 5 [2] 
+Two moving coil galvanometers G1 and G2 are identical except that they have 50 turns 
+and 20 turns and resistance of 10Ω and 1Ω respectively. Perform necessary 
+calculations to check which one has greater voltage sensitivity.                      
+(Application) 
+ 
+ 
+ 
+Question 6 [2] 
+Two similar convex lenses are made up of two different materials as shown in                    
+Figures 7 and 8 below. Find the number of images formed in the following set ups:                                                                                                           
+(Application) 
+ 
+(i)  
+ 
+ 
+           
+                                                                                                      
+ 
+(ii)       
+ 
+ 
+ 
+ 
+  
+ 
+ 
+ 
+ 
+Question 7 [2] 
+Name the electromagnetic wave used in:                                     (Recall)  
+(a) radars  
+(b) crystallography  
+ 
+ 
+Question 8 [2] 
+In the photoelectric effect, the maximum kinetic energy of the emitted photoelectron 
+is ‘a’ and the work function of the metal is W0. If the frequency of incident radiation 
+is made ‘K’ times, then calculate the change in maximum KE of the ejected electron.                                                                                                       
+(Application) 
+ 
+ 
+ 
+Figure 8 
+Figure 7 
+ 
+ 
+ 
+ 
+---------------------------------------------------------------------------------------------------------------- 
+ISC (CLASS XII) SPECIMEN QUESTION PAPER 2026 
+8 
+SECTION C – 27 MARKS 
+Question 9 [3] 
+Obtain an expression for electric potential (V) at a point near a point charge ‘Q’.                                     
+(Recall) 
+ 
+ 
+ 
+Question 10 [3] 
+(i) Five identical charges Q = 2𝜇𝐶 are placed equidistant on a semicircle as shown 
+in Figure 9. Another point charge q = 1𝜇𝐶 is kept at the center of the circle of 
+radius 2cm. Calculate the electrostatic force experienced by the charge q.                           
+(Application) 
+ 
+                                            
+ OR  
+(ii) Using Kirchoff’s laws of electrical networks, calculate the current I3.                                   
+                                                               (Application) 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Figure 9 
+Figure 10 
+A 
+ I1 
+ B 
+ I3 
+C 
+D 
+E 
+F 
+I3 
+I3 
+I2 
+I1 
+24V,  
+2 Ω 
+33V,  
+1 Ω 
+8Ω 
+ 
+2Ω 
+ 
+6Ω 
+ 
+Q 
+Q 
+Q 
+Q 
+Q 
+q 
+ 
+---------------------------------------------------------------------------------------------------------------- 
+ISC (CLASS XII) SPECIMEN QUESTION PAPER 2026 
+9 
+Question 11 [3] 
+Using Ampere circuital law, obtain an expression for magnetic field ‘B’ at a point at 
+a perpendicular distance ‘r’ from a long current carrying conductor.               (Recall)      
+ 
+ 
+ 
+Question 12 [3] 
+(i) A student records the following data for the magnitudes (B) of the magnetic 
+field at axial points at different distances x (See Figure 11 given below) from 
+the centre O of a circular coil of radius a carrying a current I.  
+Verify (for any two) that these observations are in good agreement with the 
+expected theoretical values of B.                                                               (Application) 
+ 
+ 
+ 
+X x = 0 x = a x = 2a x = 3a 
+B B0 B0
+2√2     
+B0
+5√5     
+B0
+10√10     
+ 
+ 
+ 
+ 
+ OR  
+(ii) An electron moving along positive X axis with a velocity of 8 ×107 ms-1 enters 
+a region having uniform magnetic field B = 1·3 × 10-3 T along positive Y axis. 
+(Application) 
+ 
+ (a) Explain why the electron describes a circular path.  
+ (b) Calculate the radius of the circular path described by the electron.  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Figure 11 
+ 
+---------------------------------------------------------------------------------------------------------------- 
+ISC (CLASS XII) SPECIMEN QUESTION PAPER 2026 
+10 
+Question 13 [3] 
+Study the diagram shown in Figure 12 given below.   
+  
+ 
+ Identify the following in Figure 12.                                                   (Understanding)                    
+ 
+(i) A primary wavefront  
+(ii) A secondary wavefront  
+(iii) A wave normal  
+ 
+Question 14 [3] 
+In Young’s double slit experiment, show that fringe width 𝜔 (fringe separation) is 
+given by 
+ 
+ 𝜔 =
+λD
+d  
+where the terms have their usual meaning.                                                       (Recall) 
+ 
+                
+Question 15 [3] 
+With reference to the lens maker’s formula, answer the following questions:     
+ (Understanding)                    
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Figure 12 
+Figure 13 
+ 
+---------------------------------------------------------------------------------------------------------------- 
+ISC (CLASS XII) SPECIMEN QUESTION PAPER 2026 
+11 
+(i) Apply the formula (expression) of refraction at a single spherical surface to:  
+ (a) refraction at first spherical surface.  
+ (b) refraction at second spherical surface.   
+(ii) Combine these two expressions / equations to obtain an expression for focal 
+length of the lens. 
+ 
+ 
+Question 16 [3] 
+(i) A student studies details of a microorganism with the help of an instrument. 
+Name the instrument used by him.                                                                           (Recall) 
+ 
+(ii) Draw a labelled ray diagram of an image formed by this instrument, assuming  
+(Recall) 
+ 
+ (a) a small upright object.  
+ (b) image lies at least distance of distinct vision.   
+ 
+Question 17 [3] 
+In a hydrogen atom, an electron jumps from the first excited state to the ground state, 
+and a photon is emitted. This photon is incident on a metal surface having a work 
+function of 2eV. Calculate the stopping potential of the electron emitted from the 
+metal surface.                                                                                                 (Analysis) 
+ 
+SECTION D – 15 MARKS 
+Question 18 [5] 
+(i) (a) Define the co-efficient of self-inductance.                               (Recall)  
+ 
+ 
+(b) 
+ 
+(1) Consider an A.C. source of frequency(
+200
+л ) Hz applied across a 
+coil. For each value of V- I in the tabulation, evaluate Inductive 
+reactance and Self – Inductance of the coil.                      (Analysis)         
+S.No. V(volt) I(A) Inductive  
+Reactance 
+Self - Inductance 
+1 3.0 0.5   
+2 6.0 1.0   
+3 9.0 1.5   
+               
+ 
+  (2) If a D.C. source be connected to the same coil, what would be the 
+value of inductive reactance?                                                      (Analysis) 
+ 
+OR  
+ 
+---------------------------------------------------------------------------------------------------------------- 
+ISC (CLASS XII) SPECIMEN QUESTION PAPER 2026 
+12 
+(ii) Three students, X, Y and Z performed an experiment for studying the variation 
+of A.C. with frequency in a series LCR circuit and obtained the graphs as 
+shown below. They all used an AC source of the same emf and inductance of 
+the same value.    
+ 
+ 
+ 
+ 
+ 
+ (a) Who used minimum resistance?                                               (Analysis)  
+ (b) In which case will the quality Q factor be maximum?            (Analysis)  
+ (c) What did the students conclude about the nature of impedance at 
+resonant frequency (f0)?                                                             (Analysis) 
+ 
+ (d) An ideal capacitor is connected across 220V, 50Hz, and 220V, 100Hz 
+supplies. Find the ratio of current flowing through it in the two cases.  
+(Application) 
+ 
+ 
+Question 19 [5] 
+(i) (a) Study the graph shown below and answer the questions that follow.       
+(Recall) 
+ 
+ 
+Indicate which region corresponds to: 
+ 
+  (1) Nuclei prone to fission  
+(2) Nuclei prone to fusion  
+(3) Most stable nuclei 
+ 
+f f0 f 
+Figure 14  
+ 
+---------------------------------------------------------------------------------------------------------------- 
+ISC (CLASS XII) SPECIMEN QUESTION PAPER 2026 
+13 
+ (b) In Rutherford’s scattering experiment when an alpha particle (charge = 
++2e, mass = 4mp) approaches a gold nucleus (Z = 79), it is continuously 
+repelled, so it loses its kinetic energy(K) and its potential energy 
+increases. Finally, -particle comes to rest momentarily when whole of 
+the kinetic energy is change into the potential energy of the charge at 
+that distance from the nucleus. Let this distance be ro after which -
+particle returns back again due to electrostatic repulsion. 
+Using the above information, derive an expression for ro. (Application) 
+ 
+ OR  
+(ii) (a) In an atom X, electrons absorb the energy from an external source.              
+This energy “excites” the electrons from a lower-energy level to a 
+higher-energy level around the nucleus of the atom. When electrons 
+return to the ground state, they emit photons.   
+Figure 15 below is the energy level diagram of atom X with three 
+energy levels, E1 = 0·00eV, E2 = 1·78eV and E3 = 2·95eV. The ground 
+state is considered 0 eV for reference.  
+ 
+     
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  What wavelength of radiation is needed to excite the atom to energy 
+level E2 from E1?                                                                (Application)  
+ 
+ (b) According to Bohr’s theory of hydrogen atom, calculate (Application)  
+  (1) angular momentum of the electron in second Bohr orbit.  
+  (2) radius of the third Bohr orbit.  
+ 
+Question 20 [5] 
+(i) A band gap is the distance between the valence band of electrons and the 
+conduction band. Essentially, the band gap represents the minimum energy that 
+is required to excite an electron up to a state in the conduction band where it 
+can participate in conduction. The lower energy level is the valence band, and 
+thus if a gap exists between this level and the higher energy conduction band, 
+energy must be input for electrons to become free. 
+An LED is made of a p-type semiconductor material (which has a higher 
+concentration of "holes" or positive charge carriers) and an n-type 
+semiconductor material (which has a higher concentration of electrons or 
+negative charge carriers). This recombination process releases energy in the 
+form of light and heat. The specific wavelength (and therefore the colour) of 
+the emitted light depends on the energy band gap of the semiconductor material 
+used. 
+I-V characteristic of LED bulb is given below.  
+ 
+Figure 15 
+1∙78 eV 
+E3 
+E2 
+E1 
+2∙95 eV 
+0 eV 
+ 
+---------------------------------------------------------------------------------------------------------------- 
+ISC (CLASS XII) SPECIMEN QUESTION PAPER 2026 
+14 
+ 
+Identify the wavelength that has:                                                        (Application) 
+ (a) The maximum energy gap  
+ (b) The minimum energy gap  
+(ii) E is the energy of the incident photon and Eg is energy gap, which is produced 
+across the depletion layer. What will happen in the following cases:   
+(Understanding) 
+ 
+ (a) E > Eg   
+ (b) E = Eg  
+ (c) E < Eg   
+ 
+ 
+USEFUL CONSTANTS AND RELATIONS    
+1. Planck's constant h = 6·6 × 10-34 Js 
+2. Speed of light in vacuum c = 3 × 108 ms-1 
+3. Charge of a proton = Charge of an electron e = + 1·6 × 10-19 C 
+4. Mass of an electron m = 9·1 × 10-31 Kg 
+5. Bohr radius ao = 5·3 × 10-11 m 
+6. Ionisation energy of hydrogen atom E 
+ 
+= 13·6 eV 
+7. One electron volt 1 eV = 1·6 × 10-19 J 
+ 
+ 
+ 
+1 2 3 
+ 
+---------------------------------------------------------------------------------------------------------------- 
+ISC (CLASS XII) SPECIMEN ANSWER KEY 2026 
+1 
+PHYSICS  
+PAPER 1 
+(THEORY) 
+ANSWER KEY 
+(Equivalent answers are acceptable.) 
+SECTION A– 14 MARKS 
+Question 1  
+(A) In answering Multiple Choice Questions, candidates have to write either 
+the correct option number or the statement against it. Please note that 
+only ONE correct answer should be written. 
+ 
+(i) (d) or Zero [1] 
+(ii) (c) or I2 = 2I1 and directed out of the page [1] 
+(iii) (a) or 
+ 
+[1] 
+(iv) (c) or p   2 e [1] 
+(v) (b) or Only (R) [1] 
+(vi) (c) or deviates as well as disperses incident light. [1] 
+(vii) (d) or Assertion is false and Reason is true. [1] 
+ 
+(B) Answer the following questions briefly:  
+(i) 
+ 
+[1] 
+(ii) By winding the primary and secondary coils close together, ideally one over 
+the other (interleaving), and by using a core with a high permeability. 
+[1] 
+x 
+ 
+---------------------------------------------------------------------------------------------------------------- 
+ISC (CLASS XII) SPECIMEN ANSWER KEY 2026 
+2 
+(iii) Images formed by a reflecting telescope are free from the defect of chromatic 
+aberration. / Images formed by a reflecting telescope are free from the defect 
+of spherical aberration. / Images formed by a reflecting telescope are brighter. 
+[1] 
+(iv) When a ray of light is incident normally on the surface of separation 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+OR 
+When refractive index of medium 1is equal to refractive index of medium 2. 
+OR 
+𝜇1 =  𝜇2 
+[1] 
+(v) MB >MA as slope of line B >slope of line A. S = ℎ √2𝑚𝑒𝑉 
+OR 
+Graph B refers to heavier particles. 
+[1] 
+(vi) They annihilate each other producing gamma ray photons. [1] 
+(vii) Electrons move towards the n-type material, and holes move towards the                
+p-type material, creating a flow of current when a circuit is connected.  
+[1] 
+SECTION B – 14 MARKS 
+Question 2 [2] 
+(i) (a) When A and B are connected to the positive and negative plates of the 
+battery respectively, the charges will appear on them as: 
+           
+ 
+ 
+It is clear from the figure that two capacitors form which are in parallel. 
+Thus, 
+   CAB = 2C = 
+20A
+d  
+ 
+ 
+ 
+medium 1 
+medium 2 
+ 
+---------------------------------------------------------------------------------------------------------------- 
+ISC (CLASS XII) SPECIMEN ANSWER KEY 2026 
+3 
+ (b)            
+ 
+ 
+ 
+ 
+There are three capacitors in parallel. Thus, CAB = 3C = 
+30A
+d  
+ 
+ OR  
+(ii) (a) For the I-V graph, the slope of the I-V graph gives the conductance 
+R = 
+𝑉
+𝐼 = 
+1
+tanθ 
+Since θ1 > θ2 
+tanθ1 > tanθ2 
+So Resistance at T1 < Resistance at T2. 
+ 
+ (b) Since the resistance of a conductor rises with temperature and ‘R’ at T2 
+is higher than ‘R’ at T1, so T2 > T1.           
+ 
+ 
+Question 3 [2] 
+P1 = P2 = e × l                           
+P = 2p cos α = 2 e × l cos (θ/2)   
+ 
+ 
+Question 4 [2] 
+(i) The total emf in the circuit is, 𝐸+𝐸=2𝐸  
+The total resistance in the circuit is, 𝑅+𝑟1+𝑟2 
+The current in the circuit is given by: 𝐼 =
+2𝐸
+𝑅+𝑟1+𝑟2
+ 
+Given V = E - I𝑟1 = 0 
+∴ I𝑟1 = E 
+∴ 2𝐸 𝑅 + 𝑟1 + 𝑟2  ×  𝑟1 = 𝐸  
+R = 𝑟1 −  𝑟2 
+ 
+ OR  
+(ii) (a) Wheatstone Bridge Principle  
+ (b) R = 𝑋(100−𝑙) 𝑙   
+ 
+ 
 
-Question 2
-Assertion (A): Core of a transformer is laminated to reduce eddy current losses.
-Reason (R): Narrow lamination strips reduce the continuous loop path for circulating currents. [1]
-(a) Both A and R are true and R is the correct explanation of A.
-(b) Both A and R are true but R is not the correct explanation of A.
-(c) A is true but R is false.
-(d) A is false but R is true.
+ 
+---------------------------------------------------------------------------------------------------------------- 
+ISC (CLASS XII) SPECIMEN ANSWER KEY 2026 
+4 
+Question 5 [2] 
+Voltage sensitivity 𝛽 =  
+𝐵𝐴𝑁
+𝐶𝑅  
+ 
+𝛽 (𝐺1) =  𝐵. 𝐴. 50 𝐶. 10 = 5 𝐵𝐴 𝑐  
+ 
+𝛽 (𝐺2) =  𝐵. 𝐴. 20 𝐶. 1 = 20 𝐵𝐴 𝑐  
+ 
+𝐺2 has greater voltage sensitivity. 
+ 
+ 
+ 
+Question 6 [2] 
+(i) Two images  
+(ii) One image  
+ 
+ 
+Question 7 [2] 
+(i) Microwaves  
+(ii) X rays  
+ 
+ 
+ 
+Question 8 [2] 
+a1 =hv – Wo 
+a2 = h (kv) –Wo 
+a2 – a1 = (khv –Wo) – (hv –Wo) 
+    = khv – hv 
+    = (k–1) hv 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+---------------------------------------------------------------------------------------------------------------- 
+ISC (CLASS XII) SPECIMEN ANSWER KEY 2026 
+5 
+SECTION C – 27 MARKS 
+Question 9 [3] 
+ 
+            
+                           r                  
+                                            
+                                            x 
+F = 
+1
+4𝜋∈0
+ . 
+𝑄×1
+𝑥2 =  ( 
+1
+4𝜋∈0
+) 
+𝑄
+𝑥2 
+dW = -Fdx 
+ = - ( 
+1
+4𝜋∈0
+) 
+𝑄
+𝑥2 dx 
+V = W = ∫ 𝑑𝑊 =  ∫ − ( 
+1
+4𝜋∈0
+) 
+𝑄
+𝑥2  𝑑𝑥
+𝑟
+ထ
+𝑟
+ထ  
+V = ( 
+1
+4𝜋∈0
+) 
+𝑄
+𝑟 
+This is the desired expression. 
+ 
+ 
+Question 10 [3] 
+(i) Force acting on q due to Q1 and Q5 are opposite direction, so cancel to each 
+other. 
+ 
+Force acting on q due to Q3 is F3 = 
+𝑞𝑄3
+4𝜋𝜀𝑜 𝑅2  
+Force acting on q due to Q2 and Q4 
+ 
+Resolving in two-component method: 
+(1) Vertical Component: 
+Q2 Sin θ and Q4 Sinθ are equal and opposite directions, so they cancel to each 
+other. 
+(2) Horizontal Component: 
+Q2 Sin θ and Q4 cos θ are equal and same direction, so they can get added. 
+F24 = F2q + F4q = F2 cos 45° + F4 cos 45° 
+F24 = 
+𝑞𝑄2
+4𝜋𝜀𝑜 𝑅2 cos 45° + 
+𝑞𝑄4
+4𝜋𝜀𝑜 𝑅2 cos 45° 
+Resultant net force F 
+ 
+                    
+ 
+O 
+Q 
+P 
+B 
+ A 
+dx 
++1 
+ 
+---------------------------------------------------------------------------------------------------------------- 
+ISC (CLASS XII) SPECIMEN ANSWER KEY 2026 
+6 
+ OR  
+(ii) I3 =  I3 + I2  
+Applying KVL to the loop ABCDEFA, 
+2I1 + 8 (I1 + I2) + 1I1 = 33  
+11I1 + 8I2 = 33  
+Applying KVL to the loop BCDEB, 
+6I2 + 8 (I1 + I2) + 2I2 = 26  
+8I1 + 9I2 = 24  
+ 
+On solving, we get 
+I1 = 3A, I2 = 0 
+ ∴  I3 = 3A  
+ 
+ 
+ 
+Question 11 [3] 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+By Ampere Circuital law, 
+∮ 𝐵.⃗⃗⃗  𝑑𝑙⃗⃗⃗  = 𝜇0𝐼                     
+∮ 𝐵𝑑𝑙 cos 𝜃 ° = 𝜇0𝐼  
+∮ B𝑑𝑙 = 𝜇0𝐼 
+B ∮ 𝑑𝑙 = 𝜇0𝐼 
+B.2𝜋𝑟 = 𝜇0𝐼 
+𝐵 =  
+𝜇0𝐼
+2𝜋𝑟                          
+ 
+ 
+Question 12 [3] 
+(i) The expression for B at an axial point of a circular coil carrying current is,  
+B = 
+0
+4 2NI(a2) r3    , for N turns 
+B = 
+0
+4 2I(a2) r3    , for N= 1 turn  
+At the center, x = 0:  = 
+0
+2  I a    
+ 
+I 
+I 
+r 
+dl 
+ 
+---------------------------------------------------------------------------------------------------------------- 
+ISC (CLASS XII) SPECIMEN ANSWER KEY 2026 
+7 
+At x = a: = 
+B0
+2√2                      
+At x = 2a : = 
+B0
+5√5      
+      At x = 3a : = 
+B0
+10√10     
+ OR  
+(ii) (a) Because force exerted by the magnetic field is always perpendicular to 
+its velocity. So, it provides the necessary centripetal force to the 
+electron. 
+ 
+ (b)  𝑒 𝑚 = 𝑣 𝐵𝑟         
+ 
+1·6 × 10−19
+9·1 × 10−31   = 
+8 × 10 × 7
+1·3 × 10−3× 𝑟    
+ So, r = 0·35m           
+ 
+ 
+Question 13 [3] 
+(i) ABCD  
+(ii) A’B’C’D’  
+(iii) SDD’ or SCC’ or SBB’ or SAA’  
+ 
+Question 14 [3] 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Because  𝜃 is small, 
+tan 𝜃 ≈ 𝑠𝑖𝑛 𝜃  
+𝑦𝑚
+𝐷 =  
+𝐵𝑁
+𝐴𝐵 =  
+𝑚λ
+𝑑   
+𝑦𝑚 =  
+𝑚λ
+𝑑   
+𝜔 =  𝑦𝑚 −  𝑦𝑚−1     
+=  
+𝑚λD
+𝑑 − (𝑚 − 1) λD 𝑑   
+𝜔 =  
+λD
+𝑑   (Proved) 
+ 
+ 
+ym 
+d 
+N 
+A 
+M 
+B 
+P 
+O 
+D 
+𝜃 
+𝜃 
+ 
+---------------------------------------------------------------------------------------------------------------- 
+ISC (CLASS XII) SPECIMEN ANSWER KEY 2026 
+8 
+Question 15 [3] 
+(i) (a) 𝜇1
+𝑢 +  𝜇2 𝜗′ =  𝜇2 −  𝜇1 𝑅1   
+1
+𝜇 +  𝜇2 𝜗′ =  𝜇2 −  1 𝑅1   
+ 
+ (b) 𝜇2
+−𝜗′ +  𝜇2 𝜗 =  𝜇2 −  1 𝑅2   
+(ii) Adding 
+1
+𝑢 +  
+1
+𝜗 = (𝜇2 −  1) (
+1
+𝑅1
++  
+1
+𝑅2
+) 
+When u = ထ,  𝜗 = 𝑓 
+1
+ထ +  
+1
+𝑓 = (𝜇2 −  1) (
+1
+𝑅1
++  
+1
+𝑅2
+) 
+∴ 
+1
+𝑓 = (𝜇2 −  1) (
+1
+𝑅1
++  
+1
+𝑅2
+) 
+ 
+ 
+Question 16 [3] 
+(i) Compound microscope  
+(ii) 
+ 
+ 
+ 
+Question 17 [3] 
+E = -3.4 –(-13.6) = 10.2ev 
+eVo = E – Wo 
+       = 10.2 – 2  
+Or,        V   = 8.2V               
+ 
+ 
+ 
+ 
 
-SECTION B (14 Marks)
-Question 3
-Derive an expression for the drift velocity of free electrons in a metallic conductor in terms of relaxation time. [2]
-
-Question 4
-State Huygens' principle. Use it to construct a refracted wavefront when a plane wave is incident on a denser medium. [2]
-
-Question 5
-Two capacitors of capacitance 3 uF and 6 uF are connected in series across a 120 V DC supply. Calculate the potential difference across the 3 uF capacitor. [2]
-
-SECTION C (27 Marks)
-Question 6
-Draw a neat labeled circuit diagram of a Wheatstone bridge. Derive the balanced condition using Kirchhoff's laws. [3]
-
-Question 7
-An alternating voltage given by V = 282 sin(100 pi t) is connected across a series LCR circuit with R = 30 ohm, L = 0.4 H, and C = 25 uF. Determine:
-(i) the resonance frequency,
-(ii) the impedance at resonance,
-(iii) the power factor. [3]
-
-SECTION D (15 Marks)
-Question 8
-(a) With the help of a labeled ray diagram, explain the working of an astronomical telescope in normal adjustment. Derive the expression for its magnifying power. [5]
-OR
-(b) State the postulates of Bohr's atomic model. Derive an expression for the radius of the nth orbit of an electron in a hydrogen atom. [5]
+ 
+---------------------------------------------------------------------------------------------------------------- 
+ISC (CLASS XII) SPECIMEN ANSWER KEY 2026 
+9 
+SECTION D – 15 MARKS 
+Question 18 [5] 
+(i) (a) It is defined as magnetic flux linked with the solenoid when unit 
+current flows through it. 
+Or 
+It is defined as a ratio of magnetic flux linked with the solenoid to the 
+current flowing through it. 
+ 
+ (b) (1)  
+S.No. V(volt) I(A) Inductive  
+Reactance 
+Self - 
+Inductance 
+1 3∙0 0∙5 6∙0 Ω  0∙015H 
+2 6∙0 1∙0 6∙0 Ω  0∙015H 
+3 9∙0 1∙5 6∙0 Ω  0∙015H 
+ 
+ 
+  (2) Zero                 
+ OR  
+(ii) (a) Resistance used by X is the least and resistance used by Z is the 
+maximum. 
+ 
+ (b) Q will be maximum for X.                                                                        
+ (c) At resonance impedance is equal to ohmic resistance.                       
+ (d) In a capacitor the current is dependent directly on frequency                 
+I1
+I2 = 1 2                                                                                                                                       
+ 
+ 
+ 
+Question 19 [5] 
+(i) (a) (1)   Region C 
+(2)   Region A 
+(3) Region B  
+ 
+ (b) At the distance of closest approach 𝑟0 this energy has changed into 
+potential energy U of the -particle. 
+U = 
+1
+4𝜋𝜖0
+ ×  
+(𝑍𝑒∙2𝑒)
+𝑟0
+  
+where Z = 79 is the atomic number of gold nucleus 
+Thus we have, 
+K = 
+1
+4𝜋𝜖0
+ ×  
+2(79)𝑒2
+𝑟0
+ 
+𝑟0 = 
+1
+4𝜋𝜖0
+ ×  
+158𝑒2
+𝐾  
+ 
+ OR 
+ 
+ 
+ 
+---------------------------------------------------------------------------------------------------------------- 
+ISC (CLASS XII) SPECIMEN ANSWER KEY 2026 
+10 
+(ii) (a) 𝐸 =  𝐸2 −  𝐸1  
+ℎ𝑐
+λ =  𝐸2 −  𝐸1 
+=  
+6∙6 × 10−34 ×3 × 108 
+λ  = (1∙ 78 − 0)  ×  1 ∙ 6 ×  10−19 
+λ =  6 ∙ 6 ×  3 ×  10−26 1 ∙ 78 ×  1 ∙ 6  ×  10−19 
+λ =  6 ∙ 952 × 10−7𝑚 
+ 
+ (b) (1) 𝑙2 = 2h =  2ℎ 2𝜋 
+ =  6 ∙ 6 ×  10−34 3 ∙ 14  
+=  2 ∙ 1 × 10−34𝐽𝑠 
+ 
+ 
+  (2) 𝑟𝑛 =  𝑛2 𝑎0 
+𝑟3 =  32 × 5 ∙ 3 × 10−11 
+=  47 ∙ 7 × 10−11𝑚 
+ 
+ 
+ 
+Question 20 [5] 
+(i) (a) 3 
+(b) 1 
+ 
+(ii) (a) Emission of photon with energy  
+ (b) Emission of photon with no energy  
+ (c) No emission of photon  
+ 
+ 

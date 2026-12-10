@@ -1,0 +1,2348 @@
+ 
+ 
+Analysis of Pupil 
+Performance 
+ 
+ 
+ 
+Research Development and Consultancy Division 
+Council for the Indian School Certificate Examinations
+ 
+New Delhi 
+PHYSICS 
+
+ 
+ 
+ 
+ 
+ 
+ 
+Year 2018 
+__________________________________________________________________________________ 
+ 
+Published by:  
+Research Development and Consultancy Division (RDCD) 
+Council for the Indian School Certificate Examinations 
+Pragati House, 3rd Floor 
+47-48, Nehru Place  
+New Delhi-110019 
+ 
+Tel: (011) 26413820/26411706 
+E-mail: council@cisce.org 
+ 
+ 
+© Copyright, Council for the Indian School Certificate Examinations 
+All rights reserved. The copyright to this publication and any part thereof solely vests in the Council for 
+the Indian School Certificate Examinations. This publication and no part thereof may be reproduced, 
+transmitted, distributed or stored in any manner whatsoever, without the prior written approval of the 
+Council for the Indian School Certificate Examinations. 
+ 
+ i 
+ 
+ 
+ 
+ 
+ 
+ 
+This document of the Analysis of Pupils’ Performance at the ISC Year 12 and ICSE Year 10 
+Examination is one of its kind.  It has grown and evolved over the years to provide feedback to 
+schools in terms of the strengths and weaknesses of the candidates in handling the examinations. 
+ 
+We commend the work of Mrs. Shilpi Gupta (Deputy Head) of the Research Development and 
+Consultancy Division (RDCD) of the Council and her team, who have painstakingly prepared this 
+analysis. We are grateful to the examiners who have contributed through their comments on the 
+performance of the candidates under examination as well as for their suggestions to teachers and 
+students for the effective transaction of the syllabus. 
+ 
+We hope the schools will find this document useful.  We invite comments from schools on its 
+utility and quality. 
+ 
+ 
+                        
+ 
+ 
+           Gerry Arathoon 
+October 2018                                                                                   Chief Executive & Secretary 
+                                                                                           
+ 
+ 
+                        
+  
+FOREWORD 
+ 
+ii 
+ 
+ 
+ 
+The Council has been involved in the preparation of the ICSE and ISC Analysis of Pupil Performance 
+documents since the year 1994. Over these years, these documents have facilitated the teaching-learning 
+process by providing subject/ paper wise feedback to teachers regarding performance of students at the ICSE 
+and ISC Examinations. With the aim of ensuring wider accessibility to all stakeholders, from the year 2014, 
+the ICSE and the ISC documents have been made available on the Council’s website www.cisce.org.  
+The documents include a detailed qualitative analysis of the performance of students in different subjects 
+which comprises of examiners’ comments on common errors made by candidates, topics found difficult or 
+confusing, marking scheme for each answer and suggestions for teachers/ candidates.   
+In addition to a detailed qualitative analysis, the Analysis of Pupil Performance documents for the Examination 
+Year 2018 have a component of a detailed quantitative analysis. For each subject dealt with in the document, 
+both at the ICSE and the ISC levels, a detailed statistical analysis has been done, which has been presented in 
+a simple user-friendly manner.    
+It is hoped that this document will not only enable teachers to understand how their students have performed 
+with respect to other students who appeared for the ICSE/ISC Year 2018 Examinations, but also provide 
+information on how they have performed within the Region or State, their performance as compared to other 
+Regions or States, etc. It will also help develop a better understanding of the assessment/ evaluation process. 
+This will help teachers in guiding their students more effectively and comprehensively so that students prepare 
+for the ICSE/ ISC Examinations, with a better understanding of what is required from them. 
+The Analysis of Pupil Performance document for ICSE for the Examination Year 2018 covers the following 
+subjects: English (English Language, Literature in English), Hindi, History, Civics and Geography (History 
+and Civics, Geography), Mathematics, Science (Physics, Chemistry, Biology), Commercial Studies, 
+Economics, Computer Applications, Economic Applications, Commercial Applications. 
+Subjects covered in the ISC Analysis of Pupil Performance document for the Year 2018 include English 
+(English Language and Literature in English), Hindi, Elective English, Physics (Theory), Chemistry (Theory), 
+Biology (Theory), Mathematics, Computer Science, History, Political Science, Geography, Sociology, 
+Psychology, Economics, Commerce, Accounts and Business Studies. 
+I would like to acknowledge the contribution of all the ICSE and the ISC examiners who have been an integral 
+part of this exercise, whose valuable inputs have helped put this document together. 
+I would also like to thank the RDCD team of, Dr. M.K. Gandhi, Dr. Manika Sharma, Mrs. Roshni George and 
+Mrs. Mansi Guleria who have done a commendable job in preparing this document.  
+ 
+                                                     Shilpi Gupta 
+October 2018                                                                                                              Deputy Head - RDCD 
+PREFACE 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ Page No. 
+FOREWORD i 
+PREFACE ii 
+INTRODUCTION   1 
+QUANTITATIVE ANALYSIS  3 
+QUALITATIVE ANALYSIS 10 
+ 
+ 
+ 
+ 
+  
+CONTENTS 
+
+1 
+ 
+ 
+ 
+ 
+ 
+This document aims to provide a comprehensive picture of the performance of candidates in the 
+subject. It comprises of two sections, which provide Quantitative and Qualitative analysis results in 
+terms of performance of candidates in the subject for the ISC Year 2018 Examination. The details of 
+the Quantitative and the Qualitative analysis are given below. 
+Quantitative Analysis 
+This section provides a detailed statistical analysis of the following: 
+ Overall Performance of candidates in the subject (Statistics at a Glance) 
+ State wise Performance of Candidates 
+ Gender wise comparison of Overall Performance 
+ Region wise comparison of Performance 
+ Comparison of Region wise performance on the basis of Gender 
+ Comparison of performance in different Mark Ranges and comparison on the basis of Gender for 
+the top and bottom ranges 
+ Comparison of performance in different Grade categories and comparison on the basis of Gender 
+for the top and bottom grades 
+The data has been presented in the form of means, frequencies and bar graphs. 
+Understanding the tables 
+Each of the comparison tables shows N (Number of candidates), Mean Marks obtained, Standard 
+Errors and t-values with the level of significance. For t-test, mean values compared with their 
+standard errors indicate whether an observed difference is likely to be a true difference or whether it 
+has occurred by chance. The t-test has been applied using a confidence level of 95%, which means 
+that if a difference is marked as ‘statistically significant’ (with * mark, refer to t-value column of the 
+table), the probability of the difference occurring by chance is less than 5%. In other words, we are 
+95% confident that the difference between the two values is true.   
+t-test has been used to observe significant differences in the performance of boys and girls, gender 
+wise differences within regions (North, East, South and West), gender wise differences within marks 
+ranges (Top and bottom ranges) and gender wise differences within grades awarded (Grade 1 and 
+Grade 9) at the ISC Year 2018 Examination.  
+The analysed data has been depicted in a simple and user-friendly manner. 
+         INTRODUCTION 
+
+2 
+ 
+ 
+Given below is an example showing the comparison tables used in this section and the manner in 
+which they should be interpreted. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Qualitative Analysis 
+The purpose of the qualitative analysis is to provide insights into how candidates have performed in 
+individual questions set in the question paper.  This section is based on inputs provided by examiners 
+from examination centres across the country. It comprises of question wise feedback on the 
+performance of candidates in the form of Comments of Examiners on the common errors made by 
+candidates along with Suggestions for Teachers to rectify/ reduce these errors. The Marking Scheme 
+for each question has also been provided to help teachers understand the criteria used for marking.  
+Topics in the question paper that were generally found to be difficult or confusing by candidates, 
+have also been listed down, along with general suggestions for candidates on how to prepare for the 
+examination/ perform better in the examination.  
+ 
+ 
+Comparison on the basis of Gender 
+ 
+Gender N Mean SE t-value 
+Girls 2,538 66.1 0.29 11.91* Boys 1,051 60.1 0.42 
+*Significant at 0.05 level 
+ 
+ 
+ 
+ 
+                                                                                                                    
+ 
+ 
+                                
+                                
+The table shows comparison 
+between the performances of boys 
+and girls in a particular subject.    
+The t-value of 11.91 is significant at 
+0.05 level (mentioned below the 
+table) with a mean of girls as 66.1 
+and that of boys as 60.1. It means 
+that there is significant difference 
+between the performance of boys 
+and girls in the subject. The 
+probability of this difference 
+occurring by chance is less than 5%. 
+The mean value of girls is higher 
+than that of boys. It can be 
+interpreted that girls are performing 
+significantly better than boys.  
+ 
+The results have also been depicted 
+pictographically. In this case, the girls 
+performed significantly better than the 
+boys. This is depicted by the girl with a 
+medal. 
+3 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Total Number of 
+Candidates: 42,069 
+Mean Marks: 
+66.5 
+Highest Marks: 100 
+Lowest Marks: 03 
+STATISTICS AT A GLANCE 
+4 
+ 
+ 
+ 
+ 
+ 
+  
+77.5
+57.3
+81.6
+66.5
+71.0
+55.4
+70.0
+67.7
+76.0
+69.6
+63.6
+75.2
+73.2
+62.8
+74.4
+53.4
+66.3
+78.7
+61.8
+88.0
+62.4
+65.8
+54.4
+75.6
+63.7
+56.2
+64.5
+67.3
+68.3
+Foreign
+Andhra Pradesh
+Assam
+Bihar
+Chandigarh
+Chhattisgarh
+Goa
+Gujarat
+Haryana
+Himachal Pradesh
+Jharkhand
+Karnataka
+Kerala
+Madhya Pradesh
+Maharashtra
+Manipur
+Meghalaya
+New Delhi
+Odisha
+Puducherry
+Punjab
+Rajasthan
+Sikkim
+Tamil Nadu
+Telangana
+Tripura
+Uttar Pradesh
+Uttarakhand
+West Bengal
+ 
+ 
+ 
+PERFORMANCE (STATE-WISE & FOREIGN) 
+The States/ UTs of Puducherry, Assam and New Delhi secured 
+highest mean marks. Mean marks secured by candidates 
+studying in schools abroad were 77.5. 
+5 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Comparison on the basis of Gender 
+ 
+Gender N Mean SE t-value 
+Girls 17,239 67.0 0.14 4.54* Boys 24,830 66.2 0.12 
+*Significant at 0.05 level  
+ 
+ 
+ 
+ 
+ 
+ 
+                                                                                                                    
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+           
+GIRLS    
+Mean Marks: 67.0 
+Number of 
+Candidates: 17,239 
+ 
+   
+         BOYS 
+Mean Marks: 66.2 
+Number of 
+Candidates: 24,830 
+ 
+GENDER-WISE COMPARISON 
+Girls performed 
+significantly better than 
+boys. 
+ 
+ 
+                                
+
+6 
+ 
+ 
+  
+REGION-WISE COMPARISON 
+Mean Marks: 66.5
+Number of  
+Candidates: 12,706
+Highest Marks: 100
+Lowest Marks: 03
+Mean Marks: 64.8
+Number of  
+Candidates: 22,630
+Highest Marks: 100
+Lowest Marks: 03
+Mean Marks: 72.2
+Number of  
+Candidates: 4,529
+Highest Marks: 100
+Lowest Marks: 16
+Mean Marks: 71.3
+Number of  
+Candidates: 2,009
+Highest Marks: 100
+Lowest Marks: 13
+East  
+ North 
+West 
+South 
+Mean Marks: 77.5 
+ 
+Number of 
+Candidates: 195 
+ 
+Highest Marks: 100 
+Lowest Marks: 35 
+Foreign 
+REGION 
+7 
+ 
+Mean Marks obtained by Boys and Girls-Region wise 
+ 
+ 
+65.0 67.1
+73.1 71.9
+79.1
+64.8 66.2
+71.5 70.9
+76.3
+North East South West Foreign
+Comparison on the basis of Gender within Region 
+Region Gender N Mean SE t-value 
+North (N) Girls  9,039 65.0 0.19 0.92 Boys 13,591 64.8 0.16 
+East (E) Girls 5,142 67.1 0.26 2.59* Boys 7,564 66.2 0.23 
+South (S) Girls 2,203 73.1 0.37 3.12* Boys 2,326 71.5 0.37 
+West (W) Girls 771 71.9 0.68 1.14 Boys 1,238 70.9 0.56 
+Foreign (F) Girls 84 79.1 1.83 1.13 Boys 111 76.3 1.73 
+*Significant at 0.05 level  
+ 
+ 
+ 
+ The performance of girls 
+was significantly better than 
+that of boys in the eastern 
+and southern region. In 
+other regions no significant 
+difference was observed. 
+                                
+
+8 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+15.8
+34.9
+50.9
+70.4
+89.4
+16.6
+35.1
+51.0
+70.5
+89.2
+15.5
+34.8
+50.8
+70.4
+89.5
+0 - 20
+21 - 40
+41 - 60
+61 - 80
+81 - 100
+Boys Girls All Candidates
+ 
+Comparison on the basis of gender in top and bottom mark ranges 
+Marks Range Gender N Mean SE t-value 
+Top Range (81-100) Girls 4,919 89.2 0.08 -3.50* Boys 7,094 89.5 0.06 
+Bottom Range (0-20) Girls 8 16.6 1.86 0.53 Boys 28 15.5 1.04 
+*Significant at 0.05 level  
+ 
+ 
+ 
+ 
+ 
+MARK RANGES : 
+COMPARISON GENDER-WISE 
+ 
+Marks Range (81-100) 
+ 
+ 
+ 
+Marks Range (81-100) 
+ 
+Marks Range (0-20) 
+ 
+ 
+9 
+ 
+ 
+ 
+ 
+ 
+ 
+ 28.9
+39.6
+47.1
+52.0
+57.0
+64.5
+74.4
+84.4
+94.2
+29.2
+39.6
+47.1
+52.1
+57.0
+64.4
+74.4
+84.4
+94.1
+28.7
+39.6
+47.1
+52.0
+57.0
+64.5
+74.4
+84.4
+94.3
+9
+8
+7
+6
+5
+4
+3
+2
+1
+Boys Girls All Candidates
+ 
+Comparison on the basis of gender in Grade 1 and Grade 9 
+ 
+Grades Gender N Mean SE t-value 
+Grade 1 Girls 2,278 94.1 0.06 -2.75* Boys 3,470 94.3 0.05 
+Grade 9 Girls 461 29.2 0.14 2.27* Boys 867 28.7 0.13 
+*Significant at 0.05 level  
+ 
+ 
+ 
+ 
+ 
+Grade 1 
+ 
+ 
+Grade 9 
+ 
+Grade 9 
+ 
+ 
+GRADES AWARDED :  
+COMPARISON GENDER-WISE 
+ 
+Grade 1 
+ 
+ 
+10 
+ 
+ 
+ 
+ 
+ 
+ 
+Section A 
+Answer all questions. 
+Question 1  
+(A) Choose the correct alternative (a), (b), (c) or (d) for each of the questions given below: [5×1] 
+ (i) The order of coloured rings in a carbon resistor is red, yellow, blue and silver.  The 
+resistance of the carbon resistor is: 
+ 
+  (a) 24×106 Ω ± 5%  
+  (b) 24×106 Ω ± 10%  
+  (c) 34×104 Ω ± 10%  
+  (d) 26×104 Ω ± 5%  
+ (ii) A circular coil carrying a current I has radius R and number of turns N. If all the 
+three, i.e. the current I, radius R and number of turns N are doubled, then, magnetic 
+field at its centre becomes: 
+ 
+  (a) Double  
+  (b) Half  
+  (c) Four times  
+  (d) One fourth  
+ 
+(iii) An object is kept on the principal axis of a concave mirror of focal length 10 cm, 
+at a distance of 15 cm from its pole.  The image formed by the mirror is: 
+ 
+ 
+ (a) Virtual and magnified  
+ 
+ (b) Virtual and diminished  
+ 
+ (c) Real and magnified  
+ 
+ (d) Real and diminished  
+ (iv) Einstein’s photoelectric equation is:   
+  (a) Emax = hλ – 𝜑𝜑0  
+  (b) Emax = ℎ𝑐𝑐 λ  – 𝜑𝜑0  
+  (c) Emax = hv + 𝜑𝜑0  
+QUALITATIVE ANALYSIS 
+THEORY (PAPER 1)  
+11 
+ 
+  (d) Emax = ℎ𝑐𝑐 𝜆𝜆  + 𝜑𝜑0  
+ (v) In Bohr's model of hydrogen atom, radius of the first orbit of an electron is  
+Then, radius of the third orbit is: 
+ 
+  (a)   
+  (b)   
+  (c)    
+  (d)   
+ 
+(B) Answer the following questions briefly and to the point. [7×1] 
+ (i) In a potentiometer experiment, balancing length is found to be 120 cm for a 
+cell E1 of emf 2V.  What will be the balancing length for another cell E2 of 
+emf 1·5V?  (No other changes are made in the experiment.)  
+ 
+ (ii) How will you convert a moving coil galvanometer into a voltmeter?  
+ (iii) A moving charged particle q travelling along the positive x-axis enters a 
+uniform magnetic field B.  When will the force acting on q be maximum? 
+ 
+ (iv) Why is the core of a transformer laminated?  
+ (v) Ordinary (i.e. unpolarised) light is incident on the surface of a transparent 
+material at the polarising angle.  If it is partly reflected and partly refracted, 
+what is the angle between the reflected and the refracted rays? 
+ 
+ (vi) Define coherent sources of light.  
+ (vii) Name a material which is used in making control rods in a nuclear reactor.  
+                                             
+.r0
+9
+r0
+0r
+0r3
+0r9
+12 
+ 
+Comments of Examiners 
+A. (i)   Many candidates made mistake in decoding 
+tolerance percentage and selected option (a) in this 
+part, in place of correct option (b). 
+    (ii) Some candidates could not recall the correct     
+formula while a few made errors in calculation.  
+   (iii)  Many candidates got confused between real and 
+magnified and virtual and diminished image 
+formed by the mirror. 
+   (iv)  This question was attempted correctly by most of 
+the candidates. A few were not clear about the 
+symbols. 
+    (v)   A few candidates either chose alternative (a) or (c) 
+instead of (d). 
+B.  (i)  Some candidates made calculation errors, and a 
+few did not express the answer with unit. 
+(ii)  Most of the candidates attempted this part of the 
+question correctly. 
+(iii) Most candidates answered this question correctly. 
+   (iv) Most of the candidates could not write the correct 
+reason for lamination of the core of a transformer. 
+   (v)  The angle between the reflected and the refracted rays 
+was written correctly by most of the candidates. 
+   (vi) Most candidates defined coherent sources of light 
+correctly. 
+  (vii) A few candidates wrote incorrect name of the material 
+used for making control rods in a nuclear reactor.   
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Suggestions for teachers 
+− Develop the concept of tolerance by 
+putting up more questions in the 
+class. 
+− Give ample practice to students by 
+discussing conceptual problems/ 
+numerical problems in class to 
+develop understanding of 
+mathematical formulae, equations, 
+laws and principles.   
+− Clarify the concept of magnification 
+and sign-convention with the help of 
+numerical and conceptual problems. 
+− Explain the relation between the 
+radius and number of the orbit, the 
+difference between the energy and the 
+radius, quantization formula for             
+H – atom clearly and give sufficient 
+practice in class.  
+− Advise students to learn definitions, 
+laws, principles in Physics, by heart 
+and to practise by writing frequently. 
+− Clarify about shunt and its use in the 
+electrical circuit. 
+− Teach students the vector equation 
+like  𝐹𝐹⃗ = 𝑞𝑞(𝑣𝑣⃗ × 𝐵𝐵�⃗)  and the idea of 
+maximum force along with direction 
+and discuss it with appropriate 
+examples. 
+− Give students enough practice of 
+drawing labelled diagrams.  
+− Teach wave optics explaining the 
+meaning and importance of terms 
+such as, coherent sources of light with 
+minute details. 
+− Revise the functions of each 
+component in a nuclear reactor 
+especially graphite/ D2O for 
+moderators and cadmium/boron for 
+control rods from time to time. 
+13 
+ 
+ 
+MARKING SCHEME 
+Question 1 
+(A)  
+ (i) (b) or 24×106 Ω ± 10% 
+ (ii) (a)  or Double  
+(iii) (c)  or Real and magnified 
+ (iv) (b)  or  ℎ𝑐𝑐 λ  – 𝜑𝜑0 
+ (v) (d)  or   9 r0 
+(B)  
+ (i) 𝐸𝐸1
+𝐸𝐸2
+=  
+𝑙𝑙1
+𝐿𝐿2
+     or 
+        
+2
+1·5 =  
+120
+𝐿𝐿2
+ 
+    ∴  𝐿𝐿2 = 90 𝑐𝑐𝑐𝑐   or answer expressed with any alternate correct unit. 
+ (ii) By connecting a high resistance in series with the galvanometer. 
+OR 
+A correct diagram.   
+ 
+ (iii) When it is moving perpendicular to the magnetic field. 
+OR 
+90o / π/2 /   / correct diagram/   
+OR 
+B is along Y axis or B is along Z axis.                 
+ (iv) To minimize the loss due to induced current or eddy current. 
+ (v) 90o / π/2 /    to each other/ shown in the diagram 
+ (vi) Sources which emit light waves which are either in phase / which 
+have a zero / a constant phase difference. 
+(Same wavelength or frequency; same amplitude) 
+ (vii) Cadmium, boron, silver and Indium                                                               (Any one) 
+ 
+     
+
+14 
+ 
+ 
+Section B 
+Answer all question. 
+Question 2 [2] 
+Define current density.  Write an expression which connects current density with drift 
+speed. 
+ 
+Comments of Examiners 
+Most candidates defined current density correctly but 
+could not write correct relation between current density 
+and drift speed. 
+MARKING SCHEME 
+Question 2        
+Current density is defined as current per unit cross sectional area.  Or  𝐼𝐼 𝐴𝐴⁄  
+Current density, J = n vd e or n v e or  
+𝑁𝑁𝑁𝑁𝑁𝑁
+𝑉𝑉         
+ 
+Question 3 [2] 
+(a) 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+A long horizontal wire P carries a current of 50A. It is rigidly fixed. Another wire Q 
+is placed directly above and parallel to P, as shown in Figure 1 below. The weight per 
+unit length of the wire Q is 0·025 N m-1 and it carries a current of 25A. Find the 
+distance ‘r’ of the wire Q from the wire P so that the wire Q remains at rest. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+OR  
+(b) Calculate force per unit length acting on the wire B due to the current flowing in the 
+wire A.  (See Figure 2 below) 
+ 
+ 
+Suggestions for teachers 
+Teach students clearly about defining 
+equations and their relationship with 
+other parameters.   
+Figure 1 
+25A 
+50A 
+r 
+P 
+Q 
+Vacuum 
+15 
+ 
+ 
+ 
+ 
+ 
+  
+ 
+ 
+Comments of Examiners 
+(a) Some candidates used incorrect formula 
+𝐹𝐹
+𝑙𝑙 =
+ �
+𝜇𝜇0
+4𝜋𝜋� 
+𝐼𝐼𝐼𝐼ʹ
+𝑟𝑟   or  
+𝐹𝐹
+𝑙𝑙 =  �
+𝜇𝜇0
+4𝜋𝜋� 
+𝐼𝐼𝐼𝐼ʹ
+𝑟𝑟2   to calculate the 
+distance of the wire Q from the wire P. Several 
+candidates could not interpret the relation 
+between force and weight.  
+(b) Candidates who had attempted part (b) of this 
+question, also made similar type/s of error/s as 
+both parts (a) and (b) involved the same 
+expression.  
+ 
+MARKING SCHEME 
+Question 3       
+(a) 𝐹𝐹
+𝑙𝑙 =  �
+𝜇𝜇0
+4𝜋𝜋� 
+2𝐼𝐼𝐼𝐼ʹ
+𝑟𝑟      or  
+𝜇𝜇0𝐼𝐼𝐼𝐼ʹ
+𝟐𝟐𝟐𝟐𝟐𝟐  or 
+µ0𝐼𝐼1𝐼𝐼2
+2𝜋𝜋𝑟𝑟                                                                                                                 
+OR 
+0.025= 
+𝟏𝟏𝟏𝟏−𝟕𝟕×𝟐𝟐×𝟓𝟓𝟏𝟏×𝟐𝟐𝟓𝟓
+𝟐𝟐                                         Correct substitution with or without formula   
+∴ r = 0·01 m       or 1cm                
+(b) 𝐹𝐹ʹ =  � 𝜇𝜇𝑜𝑜
+4𝜋𝜋�
+2𝐼𝐼 𝐼𝐼ʹ
+𝐿𝐿                                                                                                                                                                 
+OR 
+     = 10−7 × 2×20×75 0·01                                        Correct substitution with or without formula 
+     =3 × 10−2     𝑁𝑁𝑐𝑐−1                                    Correct answer with correct unit                                                                                                               
+ 
+ 
+ 
+ 
+ 
+ 
+20A 
+75A 
+Vacuum 
+A 
+B 
+r = 1cm 
+Figure 2 
+Suggestions for teachers 
+Give ample practice to students in correct 
+usage of the formula, substitution and 
+units. 
+ 
+16 
+ 
+Question 4 [2] 
+(i) Explain Curie’s law for a paramagnetic substance.  
+(ii) A rectangular coil having 60 turns and area of 0·4m2 is held at right angles to a uniform 
+magnetic field of flux density 5×10-5T. Calculate the magnetic flux passing through 
+it. 
+ 
+Comments of Examiners 
+(i)  Most candidates defined curie temperature instead of 
+the relation of magnetic susceptibility and absolute 
+temperature.  
+(ii) In calculation of magnetic flux, some candidates did not 
+understand the concept of using angle i.e., the angle 
+made by the coil with the magnetic field.  
+ 
+MARKING SCHEME 
+Question 4 
+(i) Magnetic susceptibility of a paramagnetic substance varies inversely with its absolute 
+temperature.      
+   OR   𝜒𝜒 =
+𝐶𝐶 𝜇𝜇0
+𝑇𝑇      OR    𝝌𝝌 𝜶𝜶 
+𝟏𝟏
+𝑻𝑻    OR       
+  
+(Alternate correct statements also acceptable.) 
+(ii) ⏀ = BAN                                                                          
+    = 60 ×5×10-5×0·4 
+    = 1·2×10-3 Wb                             correct answer expressed with any alternate correct unit.   
+OR 
+If the angle between the magnetic field and area vector is taken to be 900.  
+Then, ⏀ = BAN cos 900 = 0        
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Suggestions for teachers 
+A clear understanding of the angle is 
+called for from the students in the 
+expression φ = BA cos θ, where θ is the 
+angle between area vector, A and 
+magnetic field B, not the angle between 
+plane of the coil and magnetic field. 
+Visual meaning of the same should be 
+done in details. 
+17 
+ 
+Question 5        [2] 
+What is motional emf?  State any two factors on which it depends.  
+Comments of Examiners 
+Most of the candidates did not know the correct 
+meaning of motional emf. Some defined batteries emf 
+while some mentioned changing flux causes emf etc. 
+ 
+                                        MARKING SCHEME 
+Question 5 
+ (i) It is the emf induced in a conductor (rod / disc) due to its motion in a magnetic field.                          
+ (ii) (a) length of the rod 
+(b) magnetic flux density 
+(c) velocity (with which it is moved) 
+(d) Sin θ (where θ is the angle between the rod and the field)         
+                                                                (Any two) 
+Question 6 
+[2] 
+(i) What is the ratio of the speed of gamma rays to that of radio waves in vacuum?  
+(ii) Name an electromagnetic wave which is used in the radar system used in aircraft 
+navigation. 
+ 
+Comments of Examiners 
+(i)  A few candidates used the ratio of wave length to find 
+the ratio of speed in vacuum. 
+(ii) Some candidates wrote IR rays or UV rays or X-rays 
+as the answer.  
+MARKING SCHEME 
+Question 6 
+(i) 1 OR 1:1   OR equivalent      
+(ii) Short Radio waves or Microwaves      
+ 
+ 
+ 
+Suggestions for teachers 
+Explain the phenomenon of 
+electromagnetic induction to students 
+comprehensively. 
+Suggestions for teachers 
+A clear understanding of properties of 
+electromagnetic waves is called for. 
+ 
+18 
+ 
+Question 7 [2] 
+A biconvex lens made of glass (refractive index 1·5) has two spherical surfaces having radii 
+20 cm and 30 cm.  Calculate its focal length. 
+ 
+Comments of Examiners 
+Many candidates made errors in the formula – they used 
+R= f and then 1/F = 1/f1 + 1/f2 and most of the candidates 
+also did not apply the correct sign in the formula                           
+1
+𝑓𝑓 =  (𝜇𝜇 − 1)  � 1 𝑅𝑅1 ∓ 1 𝑅𝑅2 � 
+ 
+MARKING SCHEME 
+Question 7       
+1
+𝑓𝑓 =  (𝜇𝜇 − 1)  � 1 𝑅𝑅1 ∓ 1 𝑅𝑅2 �      
+        OR 
+    = (1 · 5 − 1)   ( 1 20 + 1 30)                                                
+∴     𝑓𝑓 = 24 𝑐𝑐𝑐𝑐           
+ 
+Question 8      [2] 
+State any two differences between primary rainbow and secondary rainbow.  
+Comments of Examiners 
+Most of the candidates were able to attempt this question 
+correctly.  
+ 
+ 
+ 
+ 
+ 
+MARKING SCHEME 
+Question 8      
+Any two of the following: 
+1. Total internal reflection takes place once in primary rainbow and twice in secondary rainbow.  
+2. Primary rainbow has violet colour on the inner edge whereas secondary rainbow has red colour 
+on inner edge.                                     
+Suggestions for teachers 
+− Stress upon drawing correct ray-
+diagrams with arrows marked on the 
+straight lines indicating the path of 
+light. 
+− Give adequate practice of the 
+numerical with correct sign 
+convention.  
+Suggestions for teachers 
+Give ample practice in drawing the 
+correct diagram along with correct 
+positions of red and violet colours with 
+correct semi vertical angles . 
+19 
+ 
+OR 
+Primary rainbow has red colour on the outer edge whereas secondary rainbow has violet colour 
+on outer edge.                                              
+3. Primary rainbows are brighter than secondary rainbows.       
+4. Secondary rainbow is larger than primary rainbow.   
+5. Semi vertical angle for primary rainbow is 410 to 430 and that for a secondary rainbow is 510 to 
+540. 
+             
+ 
+ 
+ 
+Question 9 [2] 
+(i) State de Broglie hypothesis.  
+(ii) With reference to photoelectric effect, define threshold wavelength.  
+Comments of Examiners 
+(i) Many candidates did not write the key word 
+‘moving’ in stating the de Broglie hypothesis. 
+(ii) A number of candidates did not understand that the 
+wavelength corresponding to threshold frequency is 
+not minimum but maximum wavelength beyond 
+which no emission takes place. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Suggestions for teachers 
+− Stress upon the keyword moving 
+while teaching the de Broglie 
+hypothesis in class. All moving 
+particles (not only charges like e-) 
+exhibit wave nature.    
+−  Explain to students that for photons c 
+= ν × λ, i.e., frequency and wave 
+length have inverse relationship, for 
+the smallest frequency, λ must be the 
+largest. 
+20 
+ 
+MARKING SCHEME 
+Question 9       
+(b) Moving particles can behave like waves.      
+OR 
+Moving particles can show wave nature    
+OR 
+Moving Particles show / exhibit dual nature  
+OR 
+𝜆𝜆 =  
+ℎ
+𝑝𝑝 where p is momentum             
+OR 
+𝜆𝜆 =  
+ℎ
+𝑚𝑚𝑁𝑁   
+(b) Maximum or the largest wavelength of incident radiation / light for which photoelectric effect 
+takes place / observed / metal emits electrons. 
+Question 10 
+[2] 
+Calculate the minimum wavelength of the spectral line present in Balmer series of hydrogen.  
+Comments of Examiners 
+A few candidates made mistakes in calculation of the 
+minimum wavelength of the spectral line present in 
+Balmer series of hydrogen. They wrote n1 = 2 and n2=3 
+instead of n2 = ∞, as a result giving longest wavelength. 
+They did not understand the difference of energy levels 
+correctly. 
+ 
+ 
+MARKING SCHEME 
+Question 10       
+ 
+ 
+1
+𝜆𝜆𝑚𝑚𝑚𝑚𝑚𝑚
+= 𝑅𝑅 �
+1
+22 − �
+1
+∞��                                          
+OR 
+1
+𝜆𝜆𝑚𝑚𝑚𝑚𝑚𝑚
+=
+𝑅𝑅
+4          
+OR 
+1
+𝜆𝜆𝑚𝑚𝑚𝑚𝑚𝑚
+=
+1·097×107
+4            
+So,  𝜆𝜆𝑚𝑚𝑚𝑚𝑚𝑚 = 3·646×10-7 m  
+364·6 nm or equivalent 
+Alternate method: 
+ℎ𝑐𝑐
+𝜆𝜆 =  𝐸𝐸∞ −  𝐸𝐸2 
+Suggestions for teachers 
+Give adequate practice in solving 
+numerical for calculation of 
+frequency/wavelength of different lines of 
+emission spectra. 
+ 
+21 
+ 
+= 0 – (- 3.4)                                    
+OR  
+6.6 ×10−34× 3 ×108
+𝜆𝜆  = 3.4 × 1.6 ×− 19 (n1 = 2 & n = ꝏ)   
+𝜆𝜆𝑚𝑚𝑚𝑚𝑚𝑚 = 3·646×10-7 m                                                  
+(Accept ‘λ’ in the range 3·63×10-7 m to 3·65×10-7 m) 
+ 
+Question 11 [2] 
+(a) What is meant by pair annihilation? Write a balanced equation for the same.  
+ OR  
+(b) What is meant by the terms half-life of a radioactive substance and binding energy 
+of a nucleus? 
+ 
+Comments of Examiners 
+(a) Many candidates were confused between pair 
+annihilation and pair production. 
+(b) Half-life was correctly explained by most candidates 
+but only a few candidates could write the correct 
+meaning of binding energy of a nucleus. 
+ 
+ 
+ 
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+MARKING SCHEME 
+Question 11       
+(a) When a particle / electron meets an antiparticle / positron, they destroy / each other, creating 
+energy.  Annihilate.       
+𝑒𝑒−1 0  +  𝑒𝑒1 0   → γ + γ    
+OR 
+𝑒𝑒−1 0  +  𝑒𝑒1 0   →  hv+ h𝑣𝑣 
+ 
+OR 
+𝛽𝛽−1 0  + 𝛽𝛽+1 0   → γ + γ      
+ 
+Suggestions for teachers 
+− Teach students mass energy principle 
+in depth to give them clear 
+understanding of pair annihilation and 
+pair production.  
+−  Explain clearly the various terms 
+discussed in Nuclear physics (e.g., 
+half-life, mean life, disintegration 
+constant, mass defect, binding energy 
+etc.) and ensure by giving ample 
+practice that they understand the 
+terms and are able to apply them in 
+different numerical problems. 
+22 
+ 
+(b) Half-life: It is that time in which a given amount of radioactive substance becomes half.                      
+OR           It is that time in which half the given number of nuclei disintegrate. 
+Binding energy of a nucleus:  It is the minimum amount of energy required to separate all the 
+nucleons/protons and neutrons of a nucleus from each other.      
+ 
+ 
+Question 12 [2] 
+In a communication system, what is meant by modulation?  State any two types of 
+modulation. 
+ 
+Comments of Examiners 
+Many candidates did not define the modulation 
+correctly.  
+MARKING SCHEME 
+Question 12       
+Modulation: Superposition or overlapping of a modulating wave /signal / low frequency wave on a 
+carrier wave / high frequency wave is called modulation.  
+Any two of the following:     
+1. Amplitude modulation or AM 
+2. Frequency modulation or FM 
+3. Phase modulation or PM 
+ 
+Question 13 [3] 
+Obtain an expression for intensity of electric field at a point in end on position, i.e. axial 
+position of an electric dipole. 
+ 
+Suggestions for teachers 
+Ensure that students understand the term 
+modulation and its types.  
+ 
+23 
+ 
+Comments of Examiners                
+A few candidates derived an expression for intensity 
+of electric field at a point in broad side on position, 
+instead of end on position of an electric dipole. 
+Some candidates used 1/r in place of 1/r2 in electric 
+field formula, for calculation of electric field intensity 
+at a point due to a charge at a point. Several candidates 
+made mathematical errors in calculation of the 
+resultant electric field while some took dipole moment 
+as q.l in place of q.2l. 
+ 
+ 
+ 
+ 
+ 
+ 
+                                      MARKING SCHEME 
+Question 13       
+ 
+ 
+                                                                                        
+ 
+E1 =  
+1
+4𝜋𝜋𝜖𝜖0
+     
+𝑞𝑞
+(𝑟𝑟−𝑙𝑙)2 
+E2 =  
+1
+4𝜋𝜋𝜖𝜖0
+     
+𝑞𝑞
+(𝑟𝑟+𝑙𝑙)2     
+ 
+E = E1 − E2  
+E = 
+1
+4𝜋𝜋𝜖𝜖0
+    
+2 𝑝𝑝 𝑟𝑟
+(𝑟𝑟2−𝑙𝑙2)2     / with some working          
+or   E = 
+1
+4𝜋𝜋𝜖𝜖0
+   
+4 𝑞𝑞𝑙𝑙𝑟𝑟
+(𝑟𝑟2−𝑙𝑙2)2  /   
+ 𝑞𝑞𝑙𝑙𝑟𝑟
+𝜋𝜋𝜖𝜖0(𝑟𝑟2−𝑙𝑙2)2             
+ 
+E = 
+1
+4𝜋𝜋𝜖𝜖0
+   
+2 𝑝𝑝𝑟𝑟
+(𝑟𝑟2−𝑙𝑙2)2   
+E = 
+𝟏𝟏
+𝟒𝟒𝟐𝟐𝝐𝝐𝟏𝟏
+   
+𝟐𝟐 𝒑𝒑
+𝟐𝟐𝒓𝒓    for r >> l 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Suggestions for teachers 
+− Explain the role of vectors in Physics, 
+especially in Electric charges and 
+Fields. 
+− Train students to read the question 
+carefully. Advise them to pause and 
+think over before writing the answer. 
+− Advise students to study and practice 
+diagrams, along with learning of 
+derivations. 
+ 
+• • l l • 
+r 
++q −q 
+𝐸𝐸2����⃗ 𝐸𝐸1����⃗ 𝑃𝑃 
+24 
+ 
+Question 14 [3] 
+Deduce an expression for equivalent capacitance C when three capacitors C1, C2 and C3 are 
+connected in parallel. 
+ 
+Comments of Examiners 
+Some candidates could not draw the correct diagram required 
+for deducing an expression for equivalent capacitance for 
+three capacitors connected in parallel. For obtaining 
+equivalent capacitance, a few candidates used Q to be 
+constant and V different (V= V1 + V2 + V3), as a result 
+final expression obtained for equivalent capacitance was 
+incorrect. 
+ 
+ 
+MARKING SCHEME 
+Question 14       
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Q = Q1 + Q2 + Q3     
+CV = C1V + C2V + C3V     
+C = C1 + C2 + C3    
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Suggestions for teachers 
+Give ample practice of connecting 
+capacitors in a circuit in series and in 
+parallel combinations, clearly explaining 
+the status of charge on each capacitor and 
+potential difference across each 
+capacitor.  
+ 
+Q1 
+C1 
+V 
+C2 
+V 
+Q2 
+Q3 
+V 
+V 
+25 
+ 
+Question 15 [3] 
+(a) 𝜀𝜀1 and 𝜀𝜀2  are two batteries having emf of 34V and 10V respectively and internal 
+resistance of 1Ω and 2Ω respectively.  They are connected as shown in Figure 3 
+below. Using Kirchhoff’s’ Laws of electrical networks, calculate the currents I1 and 
+I2. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+(b) An electric bulb is marked 200 V, 100 W.  Calculate electrical resistance of its 
+filament.  If five such bulbs are connected in series to a 200 V supply, how much 
+current will flow through them? 
+ 
+Comments of Examiners 
+(a) Many candidates could not solve this part of the 
+question based on Kirchhoff’s’ Laws of electrical 
+networks, correctly due to following reasons:  
+− did not consider the sign convention; 
+− ignored the polarity of the cells completely;  
+− ignored the role of internal resistance in the 
+loops; 
+− could not solve the simultaneous equations 
+formed.  
+(b) Some candidates could not use the formula P = V2/R 
+correctly. Some candidates took the effective 
+resistance R/5 instead of 5 × R while a few took the 
+potential difference as 200 V in all of them 
+separately.            
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Suggestions for teachers 
+− Explain Kirchhoff’s laws of electrical 
+networks comprehensively giving 
+adequate practice in solving 
+numerical problems based on these 
+laws.  
+− Encourage students to draw a circuit 
+diagram as per the data given in the 
+question so as to understand by visual 
+inspection about the magnitude of 
+current and voltage between any two 
+points in the circuit. Also train them 
+to apply relevant law in different parts 
+of the electrical circuit. 
+5Ω 
+7Ω 
+7Ω 
+4Ω 
+4Ω 
+1Ω 
+34V, 
+I1 
+I2 
+10V, 
+ 2Ω 
+Figure 3 
+𝜀𝜀1 
+𝜀𝜀2 
+A 
+B 
+C D 
+E 
+F 
+• • 
+I1+ I2 
+ 
+26 
+ 
+MARKING SCHEME 
+Question 15       
+(a) In the loop ABEFA 
+4I1 + 5 (I1 + I2) + 7I1  + 1 I1, = 34    
+Or 17I1 + 5I2 = 34  ……[1] 
+ 
+In the loop CBEDC 
+4I2 + 5 (I1 + I2) + 7I2  + 2 I2, = 10   
+Or 5I1 + 18I2 = 10    ……[2] 
+ 
+Solving, equations [1] and [2], we get 
+     I1 = 2A and I2 = 0    
+In the loop ABCDEFA. 
+4I1 – 4I2 – 2I2 -7I2 + 7I1 + 1I1 = 34 – 10  
+Or   12I1 + 13I2 = 24 ……..[3] 
+ 
+(b) 
+ 
+ 
+R = 
+𝑉𝑉2
+𝑃𝑃 =/
+200×200
+100  = 400 Ω       
+Total resistance = 5×400 = 2000 Ω      
+Reading of ammeter = Current 
+                                  = 
+𝜀𝜀
+𝑅𝑅  = 
+200
+2000 
+                                   = 0·1 A             
+ 
+Question 16 [3] 
+(a) For any prism, prove that: 
+                                    ‘n’ or  𝜇𝜇 =
+𝑆𝑆𝑚𝑚𝑚𝑚�𝐴𝐴+𝛿𝛿𝑚𝑚 2 �
+𝑆𝑆𝑚𝑚𝑚𝑚 �𝐴𝐴 2�   
+where the terms have their usual meaning. 
+ 
+OR  
+(b) When two thin lenses are kept in contact, prove that their combined or effective focal 
+length F is given by: 
+                                                        
+1
+F =  
+1
+𝑓𝑓1
++
+1
+𝑓𝑓2
+   
+where the terms have their usual meaning. 
+ 
+27 
+ 
+Comments of Examiners 
+(a) Some candidates could not draw the correct diagram. 
+The arrows were also found to be missing in many 
+cases. Some candidates could not apply the 
+conditions for minimum deviation. 
+(b) Only some candidates attempted this part of the 
+question. Common errors observed were: 
+− ray diagram not drawn correctly;  
+− arrows were not marked in the ray diagram; 
+− sign convention was not followed.  
+                                                      MARKING SCHOOL 
+Question 16       
+(a) For any prism: 
+         A = r1 + r2                                                                 
+         A + 𝛿𝛿 = i + e 
+ 
+In minimum deviation, 
+             i = e and r1 = r2 
+So,        i = 
+𝐴𝐴+𝛿𝛿𝑚𝑚
+2     and                                    
+r = 
+𝐴𝐴 
+2  
+By Snell’s Law:                              
+           𝜇𝜇 =  
+𝑆𝑆𝑚𝑚𝑚𝑚 𝑚𝑚
+𝑆𝑆𝑚𝑚𝑚𝑚 𝑟𝑟 
+    i.e.    𝜇𝜇 =  
+𝑆𝑆𝑚𝑚𝑚𝑚 �𝐴𝐴+𝛿𝛿𝑚𝑚 2 �
+𝑆𝑆𝑚𝑚𝑚𝑚 �𝐴𝐴 2�                     
+Suggestions for teachers 
+− Train students to draw ray diagram of 
+prism in minimum deviation 
+condition.  
+− Give adequate practice in applying 
+Snell’s law in different situations.  
+− Teach students the concepts of 
+equivalent lens and effect of 
+combination of lenses on their focal 
+lengths. 
+−  In Geometrical optics (or Ray optics) 
+emphasise on drawing correct ray 
+diagrams with arrows marked to 
+indicate the path of light.  
+− Stress upon proper sign convention. 
+28 
+ 
+ OR 
+(b)  
+ 
+ 
+ 
+For 1st Lens: 
+      
+1
+𝑢𝑢 +  
+1
+𝑁𝑁ʹ = 
+1
+𝑓𝑓1
+ 
+                 OR                
+    
+1
+𝑁𝑁ʹ −  
+1
+𝑢𝑢 = 
+1
+𝑓𝑓1
+ 
+For 2nd Lens: 
+    
+1
+−𝑁𝑁ʹ − 
+1
+𝑁𝑁 = 
+1
+𝑓𝑓2
+ 
+            OR                   
+1
+𝑁𝑁 −  
+1
+−𝑁𝑁ʹ = 
+1
+𝑓𝑓2
+ 
+On adding: 
+1
+𝑢𝑢 +  
+1
+𝑁𝑁 =  
+1
+𝑓𝑓1
++
+1
+𝑓𝑓2
+       
+OR 
+1
+𝑁𝑁 −  
+1
+𝑢𝑢 =
+1
+𝑓𝑓1
++  
+1
+𝑓𝑓2
+          
+i.e. 
+1
+𝐹𝐹 =
+1
+𝑓𝑓1
++  
+1
+𝑓𝑓2
+  
+Note: All sign conventions are acceptable. 
+ 
+Question 17 [3] 
+(i) In Young’s double slit experiment, show graphically how intensity of light varies with 
+distance. 
+ 
+(ii) In Fraunhofer diffraction, how is the angular width of the central bright fringe affected 
+when slit separation is increased? 
+ 
+• • • I Iʹ O v u 
+v
+ 
+L1 L2 
+29 
+ 
+Comments of Examiners 
+(i) In graphical representation of variation of intensity of 
+light with distance in Young’s double slit experiment, 
+many candidates got confused with diffraction pattern 
+and made incorrect intensity diagram. A few marked 
+the axis incorrectly. 
+(ii) This part was generally answered correctly. 
+ 
+ 
+ 
+MARKING SCHEME 
+Question 17       
+(i)  
+ 
+ 
+ 
+ 
+ 
+ 
+(ii) Decreases 
+ 
+Question 18 
+ 
+[3] 
+Write one balanced equation each to show:  
+(i) Nuclear fission  
+(ii) Nuclear fusion  
+(iii) Emission of β− (i.e. a negative beta particle)  
+Suggestions for teachers 
+− Explain the difference between 
+interference and diffraction clearly. 
+Give practice in drawing the variation 
+of intensity of light with distance in 
+both the cases with reasoning and axis 
+clearly marked.  
+− Discuss correct formula along with 
+mathematical reasoning in detail along 
+with graphical representations. 
+I 
+Distance 
+30 
+ 
+Comments of Examiners 
+Most of the candidates could not write correct balanced 
+equations for sub-parts (i), (ii) & (iii) of this question. 
+Besides this, the following errors were observed: 
+− Some candidates did not write neutron/s for fission 
+reaction.  
+− Some candidates did not change the element of the 
+daughter nuclei and wrote the same as the parent 
+nuclei.  
+− Antineutrino was not written by most of the 
+candidates. 
+                                       MARKING SCHEME 
+Question 18       
+(i) 𝑈𝑈 +  𝑛𝑛 →   𝐿𝐿𝐿𝐿 +  𝐵𝐵𝐵𝐵 +  30 1 35 85 57 148 0 1 92 235 𝑛𝑛     
+OR       𝑈𝑈 +  𝑛𝑛 →   𝐵𝐵𝐿𝐿 +  𝐾𝐾𝐵𝐵 + 30 1 36 92 56 141 0 1 92 235 𝑛𝑛     
+         OR any other correct balanced equation showing fission fragments. 
+(ii) 𝐻𝐻 +  𝐻𝐻 →  𝐻𝐻𝑒𝑒 +  𝑛𝑛0 1 2 3 1 2 1 2                        
+OR 
+𝐻𝐻 +  𝐻𝐻 →  𝐻𝐻𝑒𝑒 +  𝑛𝑛0 1 2 4 1 3 1 2  
+OR 
+41 1𝐻𝐻 → 𝐻𝐻𝑒𝑒 +  2−1 0 2 4 𝑒𝑒/𝛽𝛽 
+OR any other correct balanced equation showing nuclear fusion  
+(iii)  𝑛𝑛 →  𝐻𝐻 /  𝑝𝑝 +  𝑒𝑒 +  𝑣𝑣̅−1 0 1 1 0 1      
+OR 
+ 𝑐𝑐 →  𝑁𝑁 +  𝑒𝑒 + (𝑣𝑣̅−1 0 7 14 6 14 ) 
+                                            OR any other correct balanced equation showing emission of β− 
+          
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Suggestions for teachers 
+− Teach students that in a nuclear 
+reaction, mass number (A) and 
+atomic number (Z) should be 
+balanced. 
+− Give practice to students in writing 
+the basic equation of nuclear fission. 
+ 
+ 
+ 
+31 
+ 
+Question 19 [3] 
+With reference to semiconductor devices, define a p-type semiconductor and a Zener diode.  
+What is the use of a Zener diode? 
+ 
+Comments of Examiners 
+Some common errors observed in this question were: 
+− A few candidates could not define p-type 
+semiconductor and wrote that pentavalent impurity 
+must be added.  
+− Some candidates made the schematic of Zener Diode 
+but could not define the construction. Several 
+candidates wrote that Zener diode is used as a rectifier/ 
+current stabilizer.  
+ 
+ 
+MARKING SCHEME 
+Question 19       
+By adding/doping a trivalent group 3 element to a pure / intrinsic crystal of a semiconductor /(silicon 
+/ germanium) 
+It is that negative voltage                      
+OR voltage during reverse bias, at which current becomes large, current shoots up 
+OR 
+A Zener diode is a particular type of diode that, unlike a normal one, allows current to flow not only 
+from its anode to its cathode, but also in the reverse direction. 
+OR It is designed to operate under reverse bias in the breakdown region, its p and n regions are heavily 
+doped.        
+Use of a Zener diode: Voltage regulator or voltage stabilization or to provide steady voltage OR to 
+convert a fluctuating voltage to a steady voltage OR to prevent appliances from getting damaged due 
+to voltage fluctuations.               
+Suggestions for teachers 
+− Stress upon concept clarity and 
+comprehension of terms pertaining to 
+semiconductor devices and ensure 
+that students understand the terms 
+potential barrier, depletion region, 
+drift current, diffusion current, 
+forward bias, reverse bias, p-type 
+semiconductor, n-type 
+semiconductor, Zener diode, 
+characteristics of a diode, etc.  
+− Tell students to practice drawing 
+labelled diagrams/graphs. 
+ 
+32 
+ 
+Section D 
+Answer all questions. 
+Question 20 [5] 
+(a) An alternating emf of 220V is applied to a circuit containing a resistor R having 
+resistance of 160 Ω and a capacitor ‘C’ in series. The current is found to lead the 
+supply voltage by an angle 𝜃𝜃 = tan-1 (3/4).    
+ 
+ (i) Calculate: (1) The capacitive reactance (2) Impedance of the circuit                              
+(3) Current flowing in the circuit 
+ 
+ (ii) If the frequency of the applied emf is 50 Hz, what is the value of the 
+capacitance of the capacitor ‘C’? 
+ 
+ OR  
+(b) An A.C. generator generating an emf of 𝜀𝜀 = 300 sin (100𝜋𝜋𝜋𝜋) 𝑉𝑉 is connected to a series 
+combination of 16𝜇𝜇F capacitor, 1H inductor and 100 Ω resistor. Calculate: 
+ 
+ (i) Impedance of the circuit at the given frequency.  
+ (ii) Resonant frequency fo.  
+ (iii) Power factor at resonant frequency fo.  
+Comments of Examiners 
+Some common errors made by candidates in this question, 
+in parts (a) and (b), were: 
+(a) - Several candidates applied tan θ =R/Xc   instead of 
+tan θ = Xc/R; 
+- Some candidates calculated Xc incorrectly;  
+- A few wrote Xc in farad and expressed various other 
+terms in incorrect units; 
+- Most candidates did not make phasor diagram; 
+- A few candidates could not solve for impedance as 
+they wrote incorrect formula; 
+- Many candidates could not differentiate between 
+‘ω’and ‘f’.  
+- Xc = 
+1
+2𝜋𝜋𝑓𝑓𝐶𝐶  was not applied properly by a number of 
+candidates.  
+ 
+ 
+ 
+ 
+ 
+Suggestions for teachers 
+− Train the students to read the question 
+carefully, ascertain the requirement 
+and answer it accordingly. 
+− Explain the topics reactance, 
+impedance, LCR series circuit, 
+resonance, power in ac circuit etc. 
+thoroughly and give adequate practice 
+in solving numerical problems based 
+on these topics. 
+− Train students by giving regular 
+practice in the class to solve the 
+numerical problems based on variation 
+of voltage and current in ac circuits 
+consisting of only resistor, only 
+inductor, only capacitor (phasor 
+representation), series circuits-LC, RL, 
+RC and LCR, phase lag and phase lead 
+and other concepts of this unit as per 
+the prescribed syllabus. 
+33 
+ 
+ 
+(b) - Most of the candidates used Z= �𝑅𝑅2 + 𝑋𝑋𝐿𝐿 2 − 𝑋𝑋𝐶𝐶 2 instead of using the formula Z= 
+   �𝑅𝑅2 + (𝑋𝑋𝐿𝐿 − 𝑋𝑋𝐶𝐶)2  
+- Many candidates did not write the answer in correct significant figures and as a result the 
+answer did not come within the range; 
+- The capacitance of a capacitor given in the unit µF was not converted into farad by many 
+candidates; 
+- A few candidates used  ω= 
+1
+ √𝐿𝐿𝐶𝐶instead of f =
+1
+2π√LC ;  
+- Some candidates used XL = 1/ωL and XC = ωC; 
+- Most candidates calculated the incorrect value of Power factor. 
+ 
+MARKING SCHEME 
+Question 20       
+(a)  (i)  (1) tan 𝜃𝜃 = 𝑋𝑋𝑐𝑐
+𝑅𝑅   
+𝑜𝑜𝐵𝐵 𝑋𝑋𝑐𝑐 =
+3
+4 × 160 = 120 Ω      
+Correct result with unit with correct formula. 
+ (2) Z = �𝑋𝑋𝑐𝑐2 + 𝑅𝑅2  
+   = √1202 + 1602 
+   = 200 Ω     
+Correct result with correct unit with correct formula or correct substitution 
+ (3) I = 𝑉𝑉 𝑧𝑧 / 220 200 = 1·1 A 
+    (ii) Xc = 1 2𝜋𝜋𝑓𝑓𝐶𝐶   
+120 = 
+1
+2×3·14×50 𝐶𝐶 
+∴  �𝐶𝐶 =  1 120 × 314� 
+∴ 𝐶𝐶 = 2 · 65 × 10−5  F or equivalent   
+OR 
+(b) (i)          Z = √(XL – XC)2 + R2 
+        or    = ��100𝜋𝜋 x 1 − 1 100𝜋𝜋×16×10−6� 2 + 1002              
+            = �(314 − 199)2 + 1002 
+            = 152·4 Ω         
+RANGE ~ 152·4 to 152·6 Ω 
+34 
+ 
+ (ii)   f0     = 1 2𝜋𝜋√𝐿𝐿𝐶𝐶      
+or      = 
+1
+2×3·14√1×16×10−6   
+         = 39·8 Hz (Range from 39.6 Hz – 40.0 Hz)          
+ (iii) 1 / cos 0                            
+ 
+Question 21 [5] 
+(a) Draw a labelled ray diagram of an image formed by a refracting telescope with final 
+image formed at infinity. Derive an expression for its magnifying power with the final 
+image at infinity.  
+ 
+ OR  
+(b) (i) Using Huygen’s wave theory, derive Snell’s law of refraction.  
+ (ii) With the help of an experiment, state how will you identify whether a given 
+beam of light is polarised or unpolarised.  
+ 
+Comments of Examiners 
+(a) A few candidates made the diagram of compound 
+microscope instead of refracting telescope. Many 
+candidates made the image at the least distance of 
+distinct vision instead of at infinity. Most candidates 
+did not write α, β and could not derive magnifying 
+power correctly. Some candidates did not mark the 
+arrows on the rays in the drawn ray diagram. 
+(b) In part (i), several candidates marked angle of 
+incidence and angle of refraction incorrectly. Some 
+candidates used i/r instead of  
+sin 𝑚𝑚
+sin 𝑟𝑟 . Laws of reflection 
+were written by many candidates.  
+In part (ii), many candidates did not write that during 
+this experiment analyzer should be rotated and 
+instead wrote that polarizer and analyzer both should 
+be used which was incorrect.   
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Suggestions for teachers 
+− Train students to draw ray diagrams 
+on compound microscope/telescope 
+(refracting/reflecting) which are 
+based on lenses in combination.  
+− Give practice in deriving magnifying 
+power of optical instruments. 
+− Guide students to mark all the 
+relevant angles and distances in the 
+ray diagrams. 
+− Advise students to learn the 
+experiment to identify whether a 
+given beam of light is polarised or 
+unpolarised.   
+35 
+ 
+ 
+MARKING SCHEME 
+Question 21       
+(a)  
+ 
+Any two incident rays, parallel to each other, with an arrow on one of them, incident 
+on objective, labelled as O or L1                         
+  Two emergent rays, with an arrow, on at least one of them, emerging from the eye 
+piece labelled as E or L2.  
+  Final image, at fo and fe coinciding and α and β marked.     
+tan 𝛼𝛼 ≈  𝛼𝛼 =  
+ℎ
+𝑓𝑓𝑜𝑜
+    and                         
+tan 𝛽𝛽 ≈  𝛽𝛽 =  
+ℎ
+𝑁𝑁𝑒𝑒
+                          
+M = 
+𝑓𝑓𝑜𝑜
+ℎ  × 
+ℎ
+𝑓𝑓𝑒𝑒
+ = 
+𝑓𝑓𝑜𝑜
+𝑓𝑓𝑒𝑒
+                               
+Alternate: 
+M = mo × me                      
+M =  
+𝑓𝑓𝑜𝑜
+𝑓𝑓𝑒𝑒
+                               
+ OR 
+(b) 
+(i) 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+     
+       
+Sin i = BB1/AB1    and sin r = AA1/AB1       
+sin 𝑚𝑚
+sin 𝑟𝑟 =    
+𝑐𝑐𝑐𝑐
+𝑉𝑉𝑐𝑐 =
+𝑐𝑐
+𝑉𝑉 = 𝑛𝑛/µ /𝑐𝑐𝑜𝑜𝑛𝑛𝑐𝑐𝜋𝜋         
+ 
+36 
+ 
+(ii) Pass the light through a polaroid or tourmaline crystal or Nicol prism. The polaroid is rotated 
+about the incident light and the intensity of light emerging from the polaroid is noted. 
+(i) If there is no change in intensity of the emergent light, the given beam of light 
+is unpolarised.                          
+(ii) If the intensity of emergent light changes then the incident light is polarised. 
+OR If the intensity of emergent light changes but never becomes zero, the given beam of light 
+is partially polarised. 
+OR 
+If the intensity of emergent light changes and becomes zero twice in one complete revolution, 
+the given beam of light is completely plane-polarised.     
+ 
+ 
+Question 22 [5] 
+(a) (i) The forward characteristic curve of a junction diode is shown in Figure 4 below: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Calculate the resistance of the diode at: 
+ 
+  (1) V = 0·5 V  
+  (2) I = 60 mA  
+ (ii) Draw separate energy band diagrams for conductors, semi-conductors and 
+insulators and label each of them. 
+ 
+ OR  
+Figure 4 
+0 
+10 
+20 
+30 
+40 
+50 
+60 
+I 
+(mA) 
+0·4 0·5 0·6 
+V (Volt) 
+37 
+ 
+(b) 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+(i) The arrangement given below represents a logic gate: 
+ 
+ 
+Copy the following truth table in your answer booklet and complete it showing 
+outputs at C and D.  
+A B C D 
+0 0   
+1 0   
+0 1   
+1 1   
+ 
+ 
+ (ii) Draw a labelled diagram of a common emitter amplifier, showing    waveforms 
+of signal voltage and output voltage. 
+ 
+Comments of Examiners 
+(a) (i) Many candidates could not find resistance of the 
+diode correctly from the graph. Some of them did 
+not convert the current in SI units and got incorrect 
+value of the resistance. 
+(ii)Several candidates did not show the proper spacing 
+between the valance band, conduction band and 
+forbidden gap. A few candidates mixed up the 
+diagrams for insulators and semiconductors. 
+(b) (i)Correct output of C was not done by a few 
+candidates. Hence, complement of C was also 
+incorrect. 
+(ii)In this sub-part, common errors made by the 
+candidates were: 
+− Many candidates did not mark the input signal. 
+− In some answer scripts, biasing was either 
+missing or proper biasing was not done. 
+− In transistor symbol, arrow to differentiate 
+emitter from collector was not marked. 
+− Output wave form was not shown inverted and 
+amplified, by many candidates. 
+− Some candidates drew common emitter 
+characteristic circuit instead of common emitter amplifier. 
+ 
+ 
+ 
+ 
+ 
+ 
+Suggestions for teachers 
+− Give ample practice on graph based 
+numerical problems related to diodes 
+and transistors. Familiarise students 
+with the probable errors that may be 
+committed while answering questions 
+which are based on graphs. 
+− Teach students how to draw energy 
+band diagrams for conductors, semi-
+conductors and insulators correctly. 
+− Encourage students to copy the given 
+arrangement of the gates and solve for 
+the output, with intermediate values 
+clearly written. 
+− Instruct students to ensure that in 
+drawing a labelled diagram of a 
+common emitter amplifier they should 
+complete the requirements at least as 
+per the demand of the question. 
+ 
+A 
+B 
+D 
+C 
+• 
+38 
+ 
+MARKING SCHEME 
+Question 22        
+(a) (i) (1) R = 𝑉𝑉 𝐼𝐼 / 0·5 40×10−3     = 12·5 Ω     
+  (2) R = 𝑉𝑉 𝐼𝐼 / 0·6 60×10−3     = 10 Ω          
+  
+ 
+(ii) 
+Conductors,  
+                                  
+                                       CB 
+                                                                
+ 
+ 
+ 
+Semi-conductors and  
+ 
+ 
+                                                 
+ 
+ 
+ 
+Insulators  
+ 
+ 
+ 
+ 
+ 
+ 
+ OR 
+VB 
+VB 
+FB 
+CB 
+VB 
+FB 
+CB 
+39 
+ 
+(b) 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+(i)  
+A B C D 
+0 0 1 0 
+1 0 1 0 
+0 1 1 0 
+1 1 0 1 
+ 
+ (ii) 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Circuit requirements: Input circuit showing signal and battery biasing correctly  
+                                Output circuit load or RL, and collector battery with correct biasing                                    
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Correct wave forms with phase reversal 
+V-t marked in at least one graph 
+Correct diagram with P-N-P/N-P-N transistor is acceptable with proper polarities.  
+   
+Note: For questions having more than one correct answer/solution, alternate correct answers/solutions, 
+apart from those given in the marking scheme, have also been accepted. 
+V 
+t t 
+V 
+40 
+ 
+GENERAL COMMENTS 
+ 
+• Combination of capacitors  
+• Kirchhoff’s Law 
+• Motional emf 
+• Power Factor 
+• Numerical problem based on alternating current 
+• Sign convention in telescopes or in lenses 
+• Huygen’s wave theory 
+• Einstein’s photoelectric equation 
+• Binding energy 
+• Nuclear fusion and β-emission  
+• Modulation 
+• Zener diode 
+ 
+Topics 
+found 
+difficult by 
+candidates 
+• Curie’s Law 
+• Magnetic Flux (Either 00 or 900) 
+• Magnetic field in a coil 
+• A.C. circuits 
+• Polarizer and Analyzer 
+• Threshold Wavelength and threshold frequency 
+• Pair Production 
+ 
+ 
+Concepts in 
+which 
+candidates 
+got 
+confused 
+41 
+ 
+ 
+• Organize your study space and study regularly. 
+• Practise conversion of one system of unit to other system of unit. 
+• Take notes and summarize lectures or articles in your own words for better 
+comprehension of the key concepts. 
+• Prepare a list of formulae, definitions, laws, derivations, etc. from each chapter. 
+• Learn the laws, principles, definitions, etc. by heart. 
+• Focus on key words and terminology. Highlight key sentences, key words and a 
+few important phrases here and there in the unit.  
+• Prepare a Mind Map for each unit as a ready reference to revise the topics 
+quickly at the time of examination.  
+• Learn all the formulae with meaning of each term involved. 
+• Practise derivations and numerical problems regularly. 
+• Practise drawing diagrams, ray diagrams, circuit diagrams, etc. regularly. 
+• Solve past years’ question papers and sample papers of ISC. 
+• During examination read every question carefully and answer to the point. 
+• Draw labelled diagrams. In Ray optics, don’t forget to put arrows to the rays. 
+• While solving numerical, read the question carefully and write the given data. 
+Before substituting in a relevant formula, ensure that all the given quantities are in 
+the same system of units (preferably SI units). Make proper conversions (if 
+required). Be careful with units like mm, cm, nm, μC and μF, mA, electron volt etc. 
+These must be converted to SI units. 
+• Write complete answer with unit and direction (if it is a vector quantity). 
+• Do not spend too much time on any one question. 
+• Write only what is asked for. Write in brief and to the point. 
+ 
+Suggestions 
+for 
+candidates 

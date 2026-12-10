@@ -2,103 +2,103 @@
   "801:Unclassified / General": {
     "subject_code": "801",
     "unit": "Unclassified / General",
-    "question_count": 216,
-    "total_marks": 513
+    "question_count": 212,
+    "total_marks": 537
   },
   "860:Algebra & Matrices": {
     "subject_code": "860",
     "unit": "Algebra & Matrices",
-    "question_count": 2,
-    "total_marks": 7
+    "question_count": 3,
+    "total_marks": 13
   },
   "860:Calculus": {
     "subject_code": "860",
     "unit": "Calculus",
     "question_count": 36,
-    "total_marks": 142
+    "total_marks": 141
   },
   "860:Probability": {
     "subject_code": "860",
     "unit": "Probability",
-    "question_count": 2,
-    "total_marks": 10
+    "question_count": 5,
+    "total_marks": 24
   },
   "860:Relations & Functions": {
     "subject_code": "860",
     "unit": "Relations & Functions",
-    "question_count": 17,
-    "total_marks": 45
+    "question_count": 21,
+    "total_marks": 58
   },
   "860:Unclassified / General": {
     "subject_code": "860",
     "unit": "Unclassified / General",
-    "question_count": 178,
-    "total_marks": 379
+    "question_count": 181,
+    "total_marks": 398
   },
   "860:Vectors & 3D Geometry": {
     "subject_code": "860",
     "unit": "Vectors & 3D Geometry",
-    "question_count": 3,
-    "total_marks": 11
+    "question_count": 6,
+    "total_marks": 22
   },
   "861:Alternating Current": {
     "subject_code": "861",
     "unit": "Alternating Current",
     "question_count": 28,
-    "total_marks": 84
+    "total_marks": 86
   },
   "861:Current Electricity": {
     "subject_code": "861",
     "unit": "Current Electricity",
-    "question_count": 12,
-    "total_marks": 25
+    "question_count": 14,
+    "total_marks": 31
   },
   "861:Electrostatics": {
     "subject_code": "861",
     "unit": "Electrostatics",
-    "question_count": 2,
-    "total_marks": 3
+    "question_count": 14,
+    "total_marks": 36
   },
   "861:Magnetism & EMI": {
     "subject_code": "861",
     "unit": "Magnetism & EMI",
-    "question_count": 1,
-    "total_marks": 1
+    "question_count": 4,
+    "total_marks": 14
   },
   "861:Modern Physics": {
     "subject_code": "861",
     "unit": "Modern Physics",
-    "question_count": 1,
-    "total_marks": 5
+    "question_count": 7,
+    "total_marks": 21
   },
   "861:Optics": {
     "subject_code": "861",
     "unit": "Optics",
-    "question_count": 1,
-    "total_marks": 2
+    "question_count": 7,
+    "total_marks": 17
   },
   "861:Unclassified / General": {
     "subject_code": "861",
     "unit": "Unclassified / General",
-    "question_count": 179,
-    "total_marks": 412
+    "question_count": 187,
+    "total_marks": 429
   },
   "862:Unclassified / General": {
     "subject_code": "862",
     "unit": "Unclassified / General",
-    "question_count": 239,
-    "total_marks": 575
+    "question_count": 269,
+    "total_marks": 661
   },
   "863:Unclassified / General": {
     "subject_code": "863",
     "unit": "Unclassified / General",
-    "question_count": 234,
-    "total_marks": 564
+    "question_count": 245,
+    "total_marks": 598
   },
   "868:Unclassified / General": {
     "subject_code": "868",
     "unit": "Unclassified / General",
-    "question_count": 216,
-    "total_marks": 513
+    "question_count": 219,
+    "total_marks": 552
   }
 }

@@ -1,49 +1,1006 @@
-COUNCIL FOR THE INDIAN SCHOOL CERTIFICATE EXAMINATIONS
-ISC CLASS XII RESOURCE LIBRARY: Physics (861)
-Document Title: Official Specimen Paper 2025
-Document Type: specimen_paper
-Target Year: 2025
-Maximum Marks: 70
-Time Allowed: Three hours
+ 
+---------------------------------------------------------------------------------------------------------------- 
+ISC SPECIMEN QUESTION PAPER 2025 
+1 
+ 
+PHYSICS  
+PAPER 1 
+(THEORY) 
+ 
+Maximum Marks: 70 
+Time Allotted: Three Hours 
+Reading Time: Additional Fifteen Minutes 
+ 
+ 
+Instructions to Candidates 
+➢ You are allowed an additional 15 minutes for only reading the question 
+paper. 
+➢ You must NOT start writing during reading time. 
+➢ This question paper has 12 printed pages and 20 questions. 
+➢ There are four sections in the paper: A, B, C and D. Internal choices have 
+been provided in two questions each in Sections B, C and D. 
+➢ Section A consists of one question having fourteen sub-parts of one mark 
+each. 
+➢ Section B consists of seven questions of two marks each. 
+➢ Section C consists of nine questions of three marks each. 
+➢ Section D consists of three questions of five marks each. 
+➢ Answer all questions.  
+➢ The intended marks for questions are given in brackets [ ]. 
+➢ A list of useful constants and relations is given at the end of this paper. 
+➢ A simple scientific calculator without a programmable memory may be 
+used for calculations. 
+Instruction to Supervising Examiner 
+➢ Kindly read aloud the Instructions given above to all the candidates present 
+in the examination hall. 
+ 
+ 
 
-SECTION A (14 Marks)
-Question 1
-Identify the fundamental governing property in Physics under standard conditions. [1]
-(a) First fundamental principle
-(b) Second conservation condition
-(c) Equivalent boundary parameter
-(d) Invariant scalar quantity
+ 
+---------------------------------------------------------------------------------------------------------------- 
+ISC SPECIMEN QUESTION PAPER 2025 
+2 
+SECTION A– 14 MARKS 
+Question 1  
+(A) In questions (i) to (vii) below, choose the correct alternative (a), (b), (c) or (d) 
+for each of the questions given below: 
+ 
+(i) Figure 1 below shows a circuit containing an ammeter A, a galvanometer G 
+and a plug key K. When the key is closed: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+                                                                                                          (Analysis) 
+[1] 
+ (a) both G and A show deflections.  
+ (b) neither G nor A shows deflection.  
+ (c) G shows deflection but A does not.  
+ (d) A shows deflection but G does not.  
+(ii) A circular coil having N turns of radius R carrying a current I is used to 
+produce a magnetic field B at its centre O.  
+If this coil is opened and rewound such that the radius of the newly formed 
+coil is 2R, carrying the same current I, what will be the magnetic field at the 
+centre O?                                                                                              (Analysis) 
+[1] 
+ (a) 2B  
+ (b) B  
+ (c) B/2  
+ (d) B/4  
+(iii) Magnetic susceptibility of a diamagnetic substance:                            (Recall) [1] 
+ (a) decreases with the increase in its temperature.  
+ (b) is not affected by the change in its temperature.  
+ (c) increases with increase in its temperature.  
+ (d) first increases then decreases with increase in its with temperature.  
+Figure 1 
+G 
+5Ω  
+2Ω  
+4Ω  
+ 10Ω  
+P 
+ R 
+Q 
+A 
+2V  
+K  
+ 
+---------------------------------------------------------------------------------------------------------------- 
+ISC SPECIMEN QUESTION PAPER 2025 
+3 
+(iv) The de Broglie wavelength of an electron in the first Bohr’s orbit of hydrogen 
+atom is equal to:                                                                              (Understanding) 
+[1] 
+ (a) diameter of the first orbit.  
+ (b) circumference of the first orbit.  
+ (c) radius of the second orbit.  
+ (d) h/2π.  
+(v) An ideal PN junction diode offers:                                                        (Recall)  [1] 
+ (a) zero resistance in forward as well as reverse bias.  
+ (b) infinite resistance in forward as well as reverse bias.  
+ (c) zero resistance in forward, but infinite resistance in reverse bias.  
+ (d) infinite resistance in forward, but zero resistance in reverse bias.  
+(vi) Given below are two statements marked Assertion and Reason. Read the two 
+statements and choose the correct option. 
+Assertion: An astronomical telescope has an objective lens having large focal 
+length. 
+Reason: Magnifying power of an astronomical telescope varies directly with   
+focal length of the objective lens.                                     (Understanding) 
+[1] 
+ (a) Both Assertion and Reason are true and Reason is the correct 
+explanation for Assertion. 
+ 
+ (b) Both Assertion and Reason are true but Reason is not the correct 
+explanation for Assertion. 
+ 
+ (c) Assertion is false and Reason is true.  
+ (d) Both Assertion and Reason are false.  
+(vii) Given below are two statements marked, Assertion and Reason. Read the two 
+statements and choose the correct option. 
+Assertion:  If critical angle of glass-air pair (μg = 3/2) is θ1 and that of                
+water-air pair (μw = 4/3) is θ2, then the critical angle for the 
+water-glass pair will lie between θ1 and θ2. 
+Reason:  A medium is optically denser if its refractive index is greater. 
+(Analysis) 
+[1] 
+ (a) Both Assertion and Reason are true and Reason is the correct 
+explanation for Assertion. 
+ 
+ (b) Both Assertion and Reason are true but Reason is not the correct 
+explanation for Assertion. 
+ 
+ (c) Assertion is false and Reason is true.  
+ (d) Both Assertion and Reason are false.  
+ 
+ 
+ 
+ 
+ 
+---------------------------------------------------------------------------------------------------------------- 
+ISC SPECIMEN QUESTION PAPER 2025 
+4 
+(B) Answer the following questions briefly:  
+(i) Current I flowing through a metallic wire is gradually increased.                                
+Show graphically how heating power (P) developed in it varies with the 
+current (I).                                                                                    (Application) 
+[1] 
+(ii) Explain why core of a transformer is always laminated.                    (Recall) [1] 
+(iii) Why does a car driver use a convex mirror as a rear-view mirror?        (Recall)   [1] 
+(iv) Represent diagrammatically how the incident planar wavefronts of 
+wavelength λ pass through an aperture of size d, when d is approximately 
+equal to λ.                                                                                              (Understanding) 
+[1] 
+(v) What is meant by “Dual nature of matter”?                                      (Recall)   [1] 
+(vi) What happens when an electron collides with a positron?                     (Recall)   [1] 
+(vii) What energy conversion takes place in a solar cell?                            (Recall)    
+SECTION B – 14 MARKS 
+Question 2 [2] 
+(i) A dielectric slab of dielectric constant K and thickness t is introduced between 
+the two plates of a capacitor of plate-separation d (>t) and common area A. The 
+capacitance of this system is given as:  
+ 
+ 
+ 
+ 
+ How does the capacitance C modify in each of the following cases? 
+(Application) 
+ 
+ (a) The dielectric slab covers half the distance of separation between the two 
+plates.                                                                                  
+ 
+ (b) The whole space between the plates is filled with the dielectric.  
+ OR  
+(ii) In Figure 2 below, the current-voltage graphs for a conductor are given at two 
+different temperatures T1 and T2.                                                        (Analysis) 
+ 
+ 
+ 
+ 
+ 
+ (a) At which temperature T1 or T2 is the resistance higher?     
+ (b) Which temperature (T1 or T2) is higher?                              
+Figure 2 
+ 
+---------------------------------------------------------------------------------------------------------------- 
+ISC SPECIMEN QUESTION PAPER 2025 
+5 
+Question 3 [2] 
+Arrangement of an oxygen ion and two hydrogen ions in a water molecule is shown 
+in Figure 3 below. 
+Calculate electric dipole moment of water molecule. Express your answer in terms of 
+e (charge on hydrogen ion), l and θ.                                                        (Application) 
+ 
+ 
+ 
+ 
+ 
+ 
+   
+ 
+ 
+ 
+ 
+Question 4 [2] 
+(i) Figure 4 below shows a part of an electric circuit.                     (Application)  
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ (a) Apply Kirchhoff’s junction rule to the junction A to find current 
+flowing through the 5Ω resistor.                   
+ 
+ (b) Apply Kirchhoff’s loop rule to the loop ABDA to find current flowing 
+through the 7Ω resistor. 
+ 
+ OR  
+(ii) In a potentiometer, a cell is balanced against 110 cm when the circuit is open. 
+A cell is balanced at 100 cm when short-circuited through a resistance of 10 Ω. 
+Find the internal resistance of the cell.                                         (Application) 
+ 
+ 
+ 
+ 
+Figure 4 
+Figure 3 
+I 
+5A 
+A 
+I2  
+5Ω  
+I2  
+D 
+B 
+7Ω  
+I3  
+θ 
+l 
+l 
+H+ 
+H+ 
+- 
+- 
+ 
+---------------------------------------------------------------------------------------------------------------- 
+ISC SPECIMEN QUESTION PAPER 2025 
+6 
+Question 5 [2] 
+Figure 5 below are two long, parallel wires carrying current in the same direction 
+such that I1 < I2.                                                                                                 (Recall) 
+ 
+ 
+ 
+ 
+(i) In which direction will wire I1 move?   
+(ii) If the direction of the current I2 is reversed, in which direction will the wire I1 
+move now? 
+ 
+ 
+ 
+Question 6 [2] 
+(i) The focal length of a double convex lens is equal to the radius of curvature of 
+either surface. What is the refractive index of its material?         (Application) 
+ 
+(ii) What is meant by a thin prism?                                                            (Recall)  
+ 
+ 
+Question 7 [2] 
+(i) Name the electromagnetic radiation that has been used in obtaining the image 
+below.                                                                                                     (Recall) 
+ 
+ 
+ 
+ 
+(ii) What is the wavelength range of electromagnetic radiation used in radio 
+broadcast?                                                                                                (Recall) 
+ 
+ 
+ 
+Question 8 [2] 
+How does stopping potential in photoelectric emission vary if   
+(i) the intensity of the incident radiation increases?                                   (Recall)  
+(ii) the frequency of incident radiation decreases?                      (Understanding)  
+Figure 5 
+ 
+---------------------------------------------------------------------------------------------------------------- 
+ISC SPECIMEN QUESTION PAPER 2025 
+7 
+SECTION C – 27 MARKS 
+Question 9 [3] 
+“A uniformly charged conducting spherical shell for the points outside the shell 
+behaves as if the entire charge of the shell is concentrated at its centre”. Show this 
+with the help of a proper diagram and verify this statement.                           (Recall) 
+ 
+ 
+ 
+Question 10 [3] 
+(i) Study the two circuits shown in Figure 6 below. The cells in the two circuits 
+are identical to each other. The resistance of the load resistor R is the same in 
+both circuits.                               
+ 
+ 
+ 
+ 
+ If the same current flows through the resistor R in both circuits, calculate the 
+internal resistance of each cell in terms of the resistance of resistor R.                      
+Show your calculations.                                                               (Application) 
+ 
+ OR  
+(ii) The drift velocity of electrons in a conductor connected to a battery is given by 
+vd = −eEτ/m. Here, e is the charge of the electron, E is the electric field, τ is 
+the average time between collisions and m is the mass of the electron. 
+ 
+ Based on this, answer the following:                                                 (Analysis)                   
+ (a) How does the drift velocity change with a change in the potential 
+difference across the conductor? 
+ 
+ (b) A copper wire of length 'l' is connected to a source. If the copper wire is 
+replaced by another copper wire of the same area of cross-section but of 
+length '4l', how will the drift velocity change? Explain your answer. 
+ 
+ 
+ 
+Question 11 [3] 
+A galvanometer of resistance 100 Ω gives a full-scale deflection for a potential 
+difference of 200 mV.                                                                             (Application) 
+ 
+(i) What must be the resistance connected to convert the galvanometer into an 
+ammeter of the range 0-200 mA? 
+ 
+(ii) Determine resistance of the ammeter.  
+Figure 6 
+ 
+---------------------------------------------------------------------------------------------------------------- 
+ISC SPECIMEN QUESTION PAPER 2025 
+8 
+Question 12 [3] 
+(i) A student records the following data for the magnitudes (B) of the magnetic 
+field at axial points at different distances x (See Figure 7 given below) from 
+the centre O of a circular coil of radius a carrying a current I. Verify (for any 
+two) that these observations are in good agreement with the expected 
+theoretical values of B.                                                               (Application) 
+ 
+ x x = 0 x = a x = 2a x = 3a 
+B B0 B0
+2√2     
+B0
+5√5     
+B0
+10√10     
+ 
+ 
+ 
+ 
+ 
+ OR  
+(ii) An electron moving along positive X axis with a velocity of 8 ×107ms-1 enters 
+a region having uniform magnetic field B = 1·3 × 10-3T along positive Y axis. 
+(Application) 
+ 
+ (a) Explain why the electron describes a circular path.  
+ (b) Calculate the radius of the circular path described by the electron.  
+ 
+Question 13 [3] 
+With the help of a neatly drawn labelled diagram, prove the law of reflection on the 
+basis of Huygen’s wave theory.                                                                        (Recall) 
+ 
+ 
+Question 14 [3] 
+A lens of focal length f is divided into two equal parts and then these parts are put in 
+a combination as shown in Figure 8 below.                                           (Application) 
+ 
+(i) What is the focal length of L1?   
+(ii) What is the focal length of the final combination?  
+ 
+ 
+ 
+Figure 7 
+Figure 8 
+ 
+---------------------------------------------------------------------------------------------------------------- 
+ISC SPECIMEN QUESTION PAPER 2025 
+9 
+Question 15 [3] 
+In Young’s double slit experiment, how is interference pattern affected when the 
+following changes are made:                                                                        (Understanding) 
+ 
+(i) Slits are brought closer to each other.  
+(ii) Screen is moved away from the slits.  
+(iii) Red coloured light is replaced with blue coloured light.  
+ 
+Question 16 [3] 
+(i) A virologist studies details of a virus with the help of an instrument. Name the 
+instrument used by him.                                                                           (Recall) 
+ 
+(ii) Draw a labelled ray diagram of an image formed by this instrument, assuming  
+(Recall) 
+ 
+ (a) a small upright object.  
+ (b) image lies at least distance of distinct vision.   
+ 
+Question 17 [3] 
+The graphs below show the variation of the stopping potential VS with the frequency 
+(ν) of the incident radiations for two different photosensitive materials M1 and M2. 
+ 
+Vs
+⎯→
+⎯→
+
+0
+M1 M2
+01 02
+           
+ 
+Express work function for M1 and M2 in terms of Planck’s constant(h) and Threshold 
+frequency and charge of the electron (e).                
+ 
+If the values of stopping potential for M1 and M2 are 𝑽𝟏 and 𝑽𝟐 respectively then 
+show that the slope of the lines equals to  
+𝑽𝟏−𝑽𝟐
+𝝂𝟎𝟏−𝝂𝟎𝟐
+  for a frequency,  
+                                                𝝂 > 𝝂𝟎𝟐 𝒂𝒏𝒅 𝒂𝒍𝒔𝒐 𝝂 > 𝝂𝟎𝟏                          (Analysis) 
+ 
+ 
+ 
+ 
+ 
+ 
+---------------------------------------------------------------------------------------------------------------- 
+ISC SPECIMEN QUESTION PAPER 2025 
+10 
+SECTION D – 15 MARKS 
+Question 18 [5] 
+(i) The magnetic field through a single loop of wire, 12 cm in radius and 8·5 Ω resistance, 
+changes with time as shown in graph below (Figure 9). The magnetic field is 
+perpendicular to the plane of the loop.                                                   
+ 
+ (a) Find the induced emf for the time intervals 0 to 2·0 s, 2·0 to 4·0 s, and 
+4·0 to 6·0 s.                                                                                           (Application)  
+ 
+ (b) Hence, plot induced current as a function of time.            (Application)                                            
+  
+ 
+ 
+ OR  
+(ii) Three students, X, Y and Z performed an experiment for studying the variation 
+of a.c. with frequency in a series LCR circuit and obtained the graphs as shown 
+below. They all used  
+ 
+  an AC source of the same emf and                                           
+  inductance of the same value.                                                   
+ 
+ 
+ 
+ (a) Who used minimum resistance?                                               (Analysis)  
+ (b) In which case will the quality Q factor be maximum?            (Analysis)  
+ (c) What did the students conclude about the nature of impedance at 
+resonant frequency (f0)?                                                             (Analysis) 
+ 
+ (d) An ideal capacitor is connected across 220V, 50Hz, and 220V, 100Hz 
+supplies. Find the ratio of current flowing through it in the two cases.  
+(Application) 
+ 
+Figure 9 
+f f0 f 
+ 
+---------------------------------------------------------------------------------------------------------------- 
+ISC SPECIMEN QUESTION PAPER 2025 
+11 
+Question 19 [5] 
+(i)   
+ (a) Find the binding energy per nucleon of 235U based on the information 
+given below. 
+ Mass(u) 
+mass of neutral 23592U 235·0439 
+mass of a proton 1·0073 
+mass of a neutron 1·0087 
+ 
+ 
+ (b) Find the energy released during the following fission reaction. 
+23592U +10n → 23692U → 9036Kr + 14356Ba + 3 10n 
+ Mass(u) 
+235U 235·0439 
+ 90Kr 89·9195 
+143Ba 142·9206 
+    1n 1·0087 
+ 
+ 
+ (c) During Rutherford’s gold foil experiment, it was observed that most 
+of the α-particles did not deflect. However, some showed a deflection of 
+180°. 
+ 
+  What hypothesis was made to justify the deflection of α-particle by 
+180°?                                                                                                                (Recall) 
+ 
+ OR  
+(ii)   
+ (a) Define unified atomic mass unit.                                                  (Recall)  
+ (b) Calculate its energy equivalent.                                           (Application)  
+ (c) In an atom X, electrons absorb the energy from an external source. This 
+energy “excites” the electrons from a lower-energy level to a higher-
+energy level around the nucleus of the atom. When electrons return to 
+the ground state, they emit photons.   
+Figure 10 below is the energy level diagram of atom X with three 
+energy levels, E1 = 0·00eV, E2 = 1·78eV and E3 = 2·95eV. The ground 
+state is considered 0 eV for reference. The transition of electrons takes 
+place between levels E1 and E2.                                                               
+ 
+  
+ 
+ 
+  (1) What wavelength of radiation is needed to excite the atom to 
+energy level E2 from E1?                                          (Application)    
+ 
+  (2) Suppose the external source has a power of 100 W. What would 
+be the rate of photon emission?                                (Application) 
+ 
+Figure 10 
+   (Application) 
+(Application) 
+ 
+---------------------------------------------------------------------------------------------------------------- 
+ISC SPECIMEN QUESTION PAPER 2025 
+12 
+Question 20 [5] 
+Sanya performed an experiment of obtaining characteristic curves of a junction diode.  
+When she forward biased it, she found that beyond forward voltage V = Vk, the 
+conductivity is very high. When she reverse biased the diode she found that  a very 
+small current (of about a few microamperes) flows in the diode. It remained constant 
+even though she varied the voltage. 
+ 
+(i) In Figure 11, which one of the diodes is forward biased?                      (Recall)  
+ 
+ 
+ 
+(ii) What is meant by a saturation current?                                          (Application)  
+(iii) When applied voltage during forward bias is small, why does no current flow 
+in the diode?                                                                                             (Recall) 
+ 
+(iv) The circuit shown in the Figure 12 below contains two diodes, each with a 
+forward resistance of 50 Ω and with infinite resistance during reverse bias. If 
+the battery voltage is 6V, then calculate the current through the 100 Ω 
+resistance.                                                                                      (Application) 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+USEFUL CONSTANTS AND RELATIONS    
+1. Planck's constant h = 6·6 × 10-34 Js 
+2. Speed of light in vacuum c = 3 × 108 ms-1 
+3. Charge of a proton = Charge of an electron e = + 1·6 × 10-19 C 
+4. Mass of an electron m = 9·1 × 10-31 Kg 
+5. One electron volt 1 eV = 1·6 × 10-19 J 
+6. Unified atomic mass unit 1 u = 931·5 MeV 
+ 
+Figure 11 
+    Figure 12 
+ 
+---------------------------------------------------------------------------------------------------------------- 
+ISC SPECIMEN ANSWER KEY 2025 
+1 
+PHYSICS  
+PAPER 1 
+(THEORY) 
+ANSWER KEY 
+SECTION A– 14 MARKS 
+Question 1  
+(A) In answering Multiple Choice Questions, candidates have to write either 
+the correct option number or the explanation against it. Please note that 
+only ONE correct answer should be written. 
+ 
+(i) (d) A shows deflection but G does not. [1] 
+(ii) (d) B/4 [1] 
+(iii) (b) is not affected by the change in its temperature. [1] 
+(iv) (b) circumference of the first orbit. [1] 
+(v) (c) zero resistance in forward, but infinite resistance in reverse bias. [1] 
+(vi) (a) Both Assertion and Reason are true and Reason is the correct explanation 
+for Assertion. 
+[1] 
+(vii) (c) Assertion is false and Reason is true. [1] 
+ 
+ 
+(B) Answer the following questions briefly:  
+(i)  
+ 
+ 
+ 
+ 
+ 
+ 
+[1] 
+(ii) to reduce the loss of power/energy due to eddy currents [1] 
+(iii) since it forms diminished images of objects behind and hence provides a wide 
+field of view. 
+[1] 
+(iv) diagram showing diverging spherical wavefront  [1] 
+(v) Matter exhibits both particle and wave nature. [1] 
+(vi) They annihilate each other producing gamma ray photons. [1] 
+(vii) Solar/ light energy to electrical energy  
+P 
+O I X 
+ 
+---------------------------------------------------------------------------------------------------------------- 
+ISC SPECIMEN ANSWER KEY 2025 
+2 
+SECTION B – 14 MARKS 
+Question 2 [2] 
+(i) (a) Using t = d/2 
+Substituting in the given formula and calculating, 
+ C = 
+∈oA
+[(𝑑− 𝑑 2)+ 𝑑 2𝐾]  
+C = 
+2∈oAK
+[𝑑(𝐾+1] 
+[1] 
+ (b) The whole space between the plates is filled with the dielectric implies, 
+t = d, so, 
+C = 
+K∈oA
+𝑑  
+[1] 
+ OR  
+(ii) (a) For the I-V graph, the slope of the I-V graph gives the conductance 
+R = 
+𝑉
+𝐼 = 
+1
+tanθ 
+Since θ1 > θ2 
+tanθ1 > tanθ2 
+So Resistance at T1 < Resistance at T2. 
+ 
+[1] 
+ (b) Since the resistance of a conductor rises with temperature and ‘R’ at T2 is  
+higher than ‘R’ at T1, so T2 > T1.           
+[1] 
+ 
+Question 3 [2] 
+P1 = P2 = e × l                           
+P = 2p cos α = 2 e × l cos (θ/2)   
+ 
+ 
+Question 4 [2] 
+(i) (a) I1 + I2 = I 
+2 + I2  = 5 
+I2 = 5 − 2 = 3A 
+ 
+ (b) I1 × 4  + I3 × 7 = I2 × 5 
+2 × 4 + I3 × 7 = 3 × 5 
+7I3 = 15 – 8 = 7 
+ So, I3 = 1A 
+ 
+ OR  
+(ii) r = R (l1 / l2 – 1)           
+  = 10 (110 / 100 – 1) 
+  = 1 Ω                       
+ 
+ 
+ 
+ 
+---------------------------------------------------------------------------------------------------------------- 
+ISC SPECIMEN ANSWER KEY 2025 
+3 
+Question 5 [2] 
+(i) It will move towards I1. 
+(Two linear parallel conductors carrying currents in the same direction attract 
+each other.)                                                    
+ 
+(ii) It will move away from I1.  
+(Two linear parallel conductors carrying currents in the opposite direction repel 
+each other.)                                                             
+ 
+ 
+ 
+Question 6 [2] 
+(i) 1/f = (n-1) (1/r1 + 1/r2) 
+1/f = (n-1) (1/f + 1/f) 
+         (n-1) = ½  
+    So, n = 1·5  
+ 
+(ii) It is that prism whose refracting angle is small i.e., less than 4°  
+ 
+ 
+Question 7 [2] 
+(i) X rays                                                                
+(ii) Greater than 1m.    
+ 
+ 
+Question 8 [2] 
+(i) The stopping potential is independent of the intensity of the incident photon.   
+(ii) The stopping potential will change with the frequency of the incident photon.  
+SECTION C – 27 MARKS 
+Question 9 [3] 
+A shell of radius R is carrying uniformly distributed charge of charge density σ. 
+ 
+ 
+Electric field E at point P at a distance r from the centre of a uniformly charged 
+spherical shell: 
+ 
 
-Question 2
-Assertion (A): Core equilibrium is maintained across all boundary changes in Physics.
-Reason (R): The primary conservation laws are satisfied identically in an isolated frame. [1]
-(a) Both A and R are true and R is the correct explanation of A.
-(b) Both A and R are true but R is not the correct explanation of A.
-(c) A is true but R is false.
-(d) A is false but R is true.
+ 
+---------------------------------------------------------------------------------------------------------------- 
+ISC SPECIMEN ANSWER KEY 2025 
+4 
+Consider a Gaussian surface to be a sphere of radius r >R and with centre O, passing 
+through P. 
+Using the principles of spherical symmetry, E and area vector ΔS at every point are 
+parallel, flux through each of the area element. 
+ΔΦ = E·ΔS 
+ 
+Summing over all ΔS,  
+Φ = E × 4 π R2.      
+The charge enclosed is σ × 4 π R2. 
+ 
+By Gauss’ law, 
+          
+This formula is exactly similar to the field produced by a point charge q placed at 
+the centre O, that is, as per Coulomb’s law. 
+ 
+ 
+Question 10 [3] 
+(i) Current I in load resistance R is given by the formula I = E/(R+r); where E is 
+the emf of the cell, r is the internal resistance of the cell 
+ 
+In circuit 1, the cells are in series. 
+ 
+Therefore, Eeq = 2E and req = 2r 
+Current through R in circuit 1, I = 2E/ (R+2r) 
+ 
+In circuit 2, the cells are in parallel. 
+Therefore, Eeq = E and req = r/2 
+Current through R in circuit 2, I = E/(R+r/2) 
+Since the current is the same in both circuits, 
+2E/ (R+2r) = E/(R+r/2) 
+Solving, we get r = R                                           
+ 
+ OR  
+(ii)   
+ (a) As the potential difference across the conductor is increased, the electric field 
+set-up inside the conductor increases. Since vd∝ E, drift velocity also increases 
+with an increase in potential difference. 
+ 
+ (b) Given vd ∝ E 
+but E = V/l 
+Therefore vd ∝ (1/l) 
+As length increases to 4l, drift velocity becomes (1/4)th of the original value. 
+ 
+ 
+ 
 
-SECTION B (14 Marks)
-Question 3
-Formulate the governing definition and state the associated SI dimensions in Physics. [2]
+ 
+---------------------------------------------------------------------------------------------------------------- 
+ISC SPECIMEN ANSWER KEY 2025 
+5 
+Question 11 [3] 
+(i) Given G = 100 Ω; I = 200 mA; 
+Vg=200 mV; 
+Resistance to be connected to the galvanometer to convert to an ammeter: 
+S = IgG/(I−Ig) 
+Here Ig= Vg/G  = 200 mV/100 Ω= 2 mA 
+S = 2 × 10-3 × 100 /(0·2-0·002) 
+S = 1·01 Ω 
+ 
+(ii) 1/R =  1/100 + 1/1.01  
+R = 0.999Ω     
+ 
+ 
+Question 12 [3] 
+(i) The expression for B at an axial point of a circular coil carrying current is,  
+B = 
+0
+4 2NI(a2) r3    , for N turns 
+B = 
+0
+4 2I(a2) r3    , for N= 1 turn  
+At the center, x = 0:  = 
+0
+2  I a    
+At x = a: = 
+B0
+2√2                      
+At x = 2a : = 
+B0
+5√5      
+      At x = 3a : = 
+B0
+10√10     
+ 
+ OR  
+(ii)   
+ (a) Because force exerted by the magnetic field is always perpendicular to 
+its velocity. So, it provides the necessary centripetal force to the 
+electron. 
+ 
+ (b)  𝑒 𝑚 = 𝑣 𝐵𝑟         
+ 
+1·6 × 10−19
+9·1 × 10−31   = 
+8 × 10 × 7
+1·3 × 10−3× 𝑟    
+ So, r = 0·35m           
+ 
+ 
+ 
+ 
+ 
+ 
+---------------------------------------------------------------------------------------------------------------- 
+ISC SPECIMEN ANSWER KEY 2025 
+6 
+Question 13 [3] 
+ 
+ 
+ 
+ 
+ 
+Correct diagram [∠i and ∠r at one place, atleast one arrow marked  
+and wavefront nearly perpendicular or shown with arc drawn 
+In triangles AOO′ & BOO′  
+OO′ is common.       
+AO′= O′B = ct or vt 
+90OAO OBO==
+  
+Hence, the two triangles are equal/ congruent in all respects 
+AOO BO O=
+ 
+ (
+ir= ) only accepted if shown correctly in the diagram. 
+(Any other equivalent derivation may be accepted) 
+ 
+ 
+Question 14 [3] 
+(i) 1/f = ( η-1) ( 2/R)                                                         
+ 
+ 
+(ii) 1/f1 = (η-1) ( 1/R) 
+   F1 = 2f                                                                        
+1/f2 = ( η-1) (2/R) 
+   F2 = f                                                         
+ 
+ 
+ 
+Question 15 [3] 
+(i) Fringe width (separation) increases.  
+(ii) Fringe width (separation) decreases.  
+(iii) Fringe width (separation) decreases.  
+ 
+ 
+ 
+ 
+ 
+ 
+  
+A 
+B 
+Oʹ 
+O 
+i 
+i 
+r 
+r 
+ 
+---------------------------------------------------------------------------------------------------------------- 
+ISC SPECIMEN ANSWER KEY 2025 
+7 
+Question 16 [3] 
+(i) Compound microscope.  
+(ii) 
+ 
+ 
+ 
+Question 17 [3] 
+W01 =  
+hν01
+e   and W02 =  
+hν02
+e                         
+V1 =  [
+ℎ
+𝑒] 𝜐 - [
+ℎ
+𝑒] 𝑉01          
+ V2 =  [
+ℎ
+𝑒] 𝜐 - [
+ℎ
+𝑒] 𝑉02 
+ V1 – V2 = [
+ℎ
+𝑒] (𝑉01 −  𝑉02)       
+ [
+𝒉
+𝒆]= 
+𝑽𝟏−𝑽𝟐
+𝑽𝟎𝟏− 𝑽𝟎𝟐
+                                  
+ 
+SECTION D – 15 MARKS 
+Question 18 [5] 
+(i) (a) e = − d dt  = = − dNAB cos  dt  
+e = - 0.023 volt  
+i =  e R  = - 0.023 8.5  = - 2.7 x 10-3 A                 
+ t : 0 – 2.0 sec : i = - 2.7 x 10-3 A   
+t : 2.0 sec – 4.0 sec : i = 0   
+t : 4.0 sec – 6.0 sec : i = + 2.7 x 10-3 A                                       
+ 
 
-Question 4
-Explain the behavior of the system when external disturbance is applied slowly at steady state. [2]
-
-Question 5
-Compute the resultant magnitude when the primary variable is 150 units and coefficient factor is 0.75. [2]
-
-SECTION C (27 Marks)
-Question 6
-Derive the analytical relationship using first principles and state two experimental limitations. [3]
-
-Question 7
-A characteristic parameter in Physics exhibits resonant oscillations. Evaluate:
-(i) the resonance frequency,
-(ii) the total impedance factor,
-(iii) the power dissipation loss. [3]
-
-SECTION D (15 Marks)
-Question 8
-(a) With the aid of a neat labeled diagram, derive the comprehensive working equation and explain the efficiency limits. [5]
-OR
-(b) Establish the mathematical proof for the boundary transformation theorem and state the boundary conditions. [5]
+ 
+---------------------------------------------------------------------------------------------------------------- 
+ISC SPECIMEN ANSWER KEY 2025 
+8 
+ (b) 
+I(mA)
+1
+2
+3 2.7
+−1
+−2
+−3−2.7
+2 4 6 t (s)
+ 
+ 
+ OR  
+(ii) (a) Resistance used by X is the least and resistance used by Z is the 
+maximum. 
+ 
+ (b) Q maximum for X                                                                        
+ (c) at resonance impedance is equal to ohmic resistance.                       
+ (d) In a capacitor the current is dependent directly on frequency                 
+I1
+I2  = 1 2                                                                                                                                       
+ 
+ 
+ 
+Question 19 [5] 
+(i) (a) mass of protons (mp) =    92 × 1·0073 u  =  92·6716 u 
+mass of neutrons (mn) = 143 × 1·0087 u = 144·2441 u 
+Total mass (mp + mn ) = 236·9157 u 
+mass defect = Δm = 236·9157u – 235·0439u =1·8718 u          
+Binding energy = Δm × 931·5 MeV = 1·8718 × 931·5 MeV = 1743·6 
+MeV  
+Binding energy per nucleon = 1743·6 MeV / 235 = 7·42 MeV         
+ 
+ (b) Mass of reactants = 235·0439 + 1·0087 = 236·0526 u  
+Mass of products = 89·9195 + 142·9206 + 3 (1·0087) =235·8662 u 
+change in mass =  ∆𝑚 = 236·0526 − 235·8662 = 0·1864u                
+Q = ∆𝑚 × 931·5 MeV = 0·1864 × 931·5 MeV =173·63   
+ 
+ (c) entire +ve charge in the atom is concentrated at its centre, which he 
+called as nucleus                                                                               
+ 
+ OR  
+(ii) (a) 1/12th of the mass of an atom of 6C12 isotope.               
+ (b) The value of E to be calculated in MeV using 
+                      ∆𝑚 × 𝑐2 = 𝐸 = 931 · 5𝑀𝑒𝑉   
+ 
+ 
+ 
+---------------------------------------------------------------------------------------------------------------- 
+ISC SPECIMEN ANSWER KEY 2025 
+9 
+ (c) (1) To start the laser, the molecule will have to be excited from E1 to 
+E3. The wavelength required is 
+  
+λ=hc/ΔE 
+= 1·24 × 10-6/2·95 
+= 420·3 nm          
+Laser transition takes place between E1 and E2. So the 
+wavelength of the beam of laser-produced will be     
+ 
+λ = hc / ΔE 
+= 1·24 × 10-6/ 1·78 
+= 696·6 nm  
+ 
+  (2) energy of photon = 1·78 eV 
+= 1·78 × 1·602 × 10-19 J = 2·8516 × 10-19 J     
+photons emitted per second = power (energy emitted per 
+second) / energy of each photon = 100 W / 2·8516 × 10-19 J  
+                                                    = 3·506 × 1020 
+ 
+ 
+Question 20 [5] 
+(i) D2 is forward biased.  
+(ii) It is that current which remains constant even on increasing the p.d.  
+(iii) Due to potential barrier or barrier p.d.  
+(iv) Ignoring D2 as it is reverse biased and offers infinite resistance,    
+By Ohm’ law, 
+                         I = 
+𝐸
+(𝑅∗ +𝑅∗) = 6/(50+150+100)= 6/300 = 0·02 A    
+ 
+ 

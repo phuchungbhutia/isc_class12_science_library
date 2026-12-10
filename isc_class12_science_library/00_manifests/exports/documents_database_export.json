@@ -29,8 +29,8 @@
     "year": 2027,
     "document_type": "official_syllabus",
     "verification_status": "verified",
-    "sha256": "eb2898b21f869bd041a738c8dfee403aa46159066047f119760445493e504ba1",
-    "file_size_bytes": 1804
+    "sha256": "0d428b681a7f3ea40a60402aad2b50339bc4a9e8117b0fc2b11adc56acf7f2fb",
+    "file_size_bytes": 3744166
   },
   {
     "document_id": "DOC-801-SYL-27",
@@ -216,8 +216,8 @@
     "year": 2025,
     "document_type": "specimen_paper",
     "verification_status": "verified",
-    "sha256": "9ecbae3a40b924184b3a22711f3b0b5a2136cc2f90c67a09968cb50a9436d0e2",
-    "file_size_bytes": 1935
+    "sha256": "022b603e3def026cbd6872ef611f222f74a18d420ee5a4ace7e6ba7ee97946ed",
+    "file_size_bytes": 332806
   },
   {
     "document_id": "DOC-PYQ-2024-801",
@@ -385,6 +385,17 @@
     "file_size_bytes": 1942
   },
   {
+    "document_id": "DOC-APP-2018-801",
+    "title": "ISC Class XII English Language Pupil Performance Analysis 2018",
+    "subject": "English Language",
+    "subject_code": "801",
+    "year": 2018,
+    "document_type": "pupil_performance",
+    "verification_status": "verified",
+    "sha256": "1fd97ddffe4b543fd5ba05efc9e76bbc66610d2318fea9ba9b5117b5a45cfd29",
+    "file_size_bytes": 2752462
+  },
+  {
     "document_id": "DOC-PYQ-2017-801",
     "title": "ISC Class XII English Language Question Paper 2017",
     "subject": "English Language",
@@ -425,8 +436,8 @@
     "year": 2027,
     "document_type": "official_syllabus",
     "verification_status": "verified",
-    "sha256": "b2ba87fd7d8bd2d3242fd105403a17968c936393d2497929541b8d18fa22823c",
-    "file_size_bytes": 1784
+    "sha256": "fe272b0fbf5e1ef1df1a5a8ae269bc3ffad18905107c3e9678143a6754e8d9a5",
+    "file_size_bytes": 6566001
   },
   {
     "document_id": "DOC-860-SYL-27",
@@ -612,8 +623,8 @@
     "year": 2025,
     "document_type": "specimen_paper",
     "verification_status": "verified",
-    "sha256": "0b192fd6e3bcbfd86ef91ea0202ca9dc17e0e959fa30af4b992f4e3b1a331827",
-    "file_size_bytes": 1910
+    "sha256": "911b0260316cd0ef4fcd356352f8c6512c0f1e8c1f319ec0a1a7f58b17dd6a70",
+    "file_size_bytes": 1009937
   },
   {
     "document_id": "DOC-PYQ-2024-860",
@@ -781,6 +792,17 @@
     "file_size_bytes": 1917
   },
   {
+    "document_id": "DOC-APP-2018-860",
+    "title": "ISC Class XII Mathematics Pupil Performance Analysis 2018",
+    "subject": "Mathematics",
+    "subject_code": "860",
+    "year": 2018,
+    "document_type": "pupil_performance",
+    "verification_status": "verified",
+    "sha256": "15bb41fd2e25291c7da488c03bc6974e542aced65cbfc49f3fefb32672ea77c5",
+    "file_size_bytes": 2640169
+  },
+  {
     "document_id": "DOC-PYQ-2017-860",
     "title": "ISC Class XII Mathematics Question Paper 2017",
     "subject": "Mathematics",
@@ -821,8 +843,8 @@
     "year": 2027,
     "document_type": "official_syllabus",
     "verification_status": "verified",
-    "sha256": "ba00c7b3eb50d19d7d21c41bc6046fe67086c33acfb17c23d04583a4ae93f0e1",
-    "file_size_bytes": 1768
+    "sha256": "18d4fc0f33ff9b5a5cdb575ec92190f3a32bbd4d69931566adff3de32792a6d2",
+    "file_size_bytes": 3376583
   },
   {
     "document_id": "DOC-861-SYL-27",
@@ -942,8 +964,8 @@
     "year": 2026,
     "document_type": "specimen_paper",
     "verification_status": "verified",
-    "sha256": "7066dcb59d4a539cc332a74eeead2a9aa2c6d2810ec2e2aa88685d95f084f557",
-    "file_size_bytes": 2095
+    "sha256": "01705501cc8b67f4d6d510620a3e8da201e4bf7a3eef582db35d9393c76a1b3a",
+    "file_size_bytes": 1332148
   },
   {
     "document_id": "DOC-861-SPEC-26",
@@ -1008,8 +1030,8 @@
     "year": 2025,
     "document_type": "specimen_paper",
     "verification_status": "verified",
-    "sha256": "4a57b2f7a81955f84e2bae5f66a06c84fb4034961207562fc313c219d7b44fa0",
-    "file_size_bytes": 1890
+    "sha256": "21c112d7a9696e51bc033fd0d342e25bc775a51470f39eb1320dadcc03550d1e",
+    "file_size_bytes": 860479
   },
   {
     "document_id": "DOC-PYQ-2024-861",
@@ -1177,6 +1199,17 @@
     "file_size_bytes": 1897
   },
   {
+    "document_id": "DOC-APP-2018-861",
+    "title": "ISC Class XII Physics Pupil Performance Analysis 2018",
+    "subject": "Physics",
+    "subject_code": "861",
+    "year": 2018,
+    "document_type": "pupil_performance",
+    "verification_status": "verified",
+    "sha256": "419222ed696f4cd638d2846f2687df91919c9ffb61fd1189cfc60b3b654daec9",
+    "file_size_bytes": 2848485
+  },
+  {
     "document_id": "DOC-PYQ-2017-861",
     "title": "ISC Class XII Physics Question Paper 2017",
     "subject": "Physics",
@@ -1217,8 +1250,8 @@
     "year": 2027,
     "document_type": "official_syllabus",
     "verification_status": "verified",
-    "sha256": "9a6349d317544372108f0a8802fa606a780eab0e6257a6d17c7e1e7a6a2e24e2",
-    "file_size_bytes": 1776
+    "sha256": "8cc033031b12f40db02390719ab8606106ee318597c133fd71e5fc66ff12ce1d",
+    "file_size_bytes": 4099060
   },
   {
     "document_id": "DOC-862-SYL-27",
@@ -1261,8 +1294,8 @@
     "year": 2027,
     "document_type": "specimen_paper",
     "verification_status": "verified",
-    "sha256": "bdcb35c4ba50f5cf478400042e1dcf9eb6cf59dbfd382dfc86c2339c4b3f8996",
-    "file_size_bytes": 1900
+    "sha256": "f76b335cd7a8df44f47268ca803ca8536df195cb94c35617739ce1c8e1b0f324",
+    "file_size_bytes": 957526
   },
   {
     "document_id": "DOC-SYL-862",
@@ -1404,8 +1437,8 @@
     "year": 2025,
     "document_type": "specimen_paper",
     "verification_status": "verified",
-    "sha256": "aae9a48384755ff663d58dcfdea7facff641f4ff700f596dcfd307bb2a246bbb",
-    "file_size_bytes": 1900
+    "sha256": "4f2966c9be386e83c62c58fb72e6ac546b678bd9418414974ea01c3c83971767",
+    "file_size_bytes": 587426
   },
   {
     "document_id": "DOC-PYQ-2024-862",
@@ -1573,6 +1606,17 @@
     "file_size_bytes": 1907
   },
   {
+    "document_id": "DOC-APP-2018-862",
+    "title": "ISC Class XII Chemistry Pupil Performance Analysis 2018",
+    "subject": "Chemistry",
+    "subject_code": "862",
+    "year": 2018,
+    "document_type": "pupil_performance",
+    "verification_status": "verified",
+    "sha256": "4a6849dad7575cd235831d8b18cfcddd44273f7193a9ae22ded5bc1d6a0bf540",
+    "file_size_bytes": 2646175
+  },
+  {
     "document_id": "DOC-PYQ-2017-862",
     "title": "ISC Class XII Chemistry Question Paper 2017",
     "subject": "Chemistry",
@@ -1613,8 +1657,8 @@
     "year": 2027,
     "document_type": "official_syllabus",
     "verification_status": "verified",
-    "sha256": "43d54b179cc59d1a960aa4dc0cff0148b7cb473c35da77929cfc15b28a84a3c0",
-    "file_size_bytes": 1768
+    "sha256": "8419f94fea206eb5b3978908d1a44e3ed0eae325872814e444672a68175cc0af",
+    "file_size_bytes": 4146135
   },
   {
     "document_id": "DOC-863-SYL-27",
@@ -1800,8 +1844,8 @@
     "year": 2025,
     "document_type": "specimen_paper",
     "verification_status": "verified",
-    "sha256": "6a4f71f4a857e48a53126984ed2c37c50baa7f2192ec8c07e60a551f53bfa344",
-    "file_size_bytes": 1890
+    "sha256": "b47ca9fa761a22955a0e30a3a57c48257cdfa0727b773bfa9e7c94082d0c1dfb",
+    "file_size_bytes": 706288
   },
   {
     "document_id": "DOC-PYQ-2024-863",
@@ -1969,6 +2013,17 @@
     "file_size_bytes": 1897
   },
   {
+    "document_id": "DOC-APP-2018-863",
+    "title": "ISC Class XII Biology Pupil Performance Analysis 2018",
+    "subject": "Biology",
+    "subject_code": "863",
+    "year": 2018,
+    "document_type": "pupil_performance",
+    "verification_status": "verified",
+    "sha256": "41462bb0002c15f58f6ec644c6704f4b0401f3c451487a236d1e9e49c8851ed1",
+    "file_size_bytes": 2598740
+  },
+  {
     "document_id": "DOC-PYQ-2017-863",
     "title": "ISC Class XII Biology Question Paper 2017",
     "subject": "Biology",
@@ -2009,8 +2064,8 @@
     "year": 2027,
     "document_type": "official_syllabus",
     "verification_status": "verified",
-    "sha256": "249832e749e6922be5957e08ee359e8b7eeccd8bebdfe2568a9ced9cf83f18bb",
-    "file_size_bytes": 1804
+    "sha256": "360f3b056e476addd1ee35d6afd9ee0d13ef68ff7dbac30c666a7028e036426a",
+    "file_size_bytes": 5861899
   },
   {
     "document_id": "DOC-868-SYL-27",
@@ -2196,8 +2251,8 @@
     "year": 2025,
     "document_type": "specimen_paper",
     "verification_status": "verified",
-    "sha256": "2a45a8016c8e92ba9f9ef38c99a2f1ef33a80173eed3aec31a3d25475172e017",
-    "file_size_bytes": 1935
+    "sha256": "9bee6976e7628e4b89d072406553dcc7abdfe4891c81156b7b7a351f5d0cc157",
+    "file_size_bytes": 535670
   },
   {
     "document_id": "DOC-PYQ-2024-868",
@@ -2363,6 +2418,17 @@
     "verification_status": "verified",
     "sha256": "984d4fcf6a21297aad9ba4e80ce2b1329cac254f1777b965f0961b7ef7d136ef",
     "file_size_bytes": 1942
+  },
+  {
+    "document_id": "DOC-APP-2018-868",
+    "title": "ISC Class XII Computer Science Pupil Performance Analysis 2018",
+    "subject": "Computer Science",
+    "subject_code": "868",
+    "year": 2018,
+    "document_type": "pupil_performance",
+    "verification_status": "verified",
+    "sha256": "ae6c385e0c8dee0bf5de2f0f090c90f10106c523e3f857ea1325193ac61ed2bb",
+    "file_size_bytes": 2579314
   },
   {
     "document_id": "DOC-PYQ-2017-868",

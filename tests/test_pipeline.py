@@ -74,6 +74,34 @@ class TestPdfHeader(unittest.TestCase):
         self.assertFalse(audit.check_pdf_header(bad[0]))
 
 
+class TestOfficialPdfSlots(unittest.TestCase):
+    def test_official_slots_hold_real_pdfs_not_benchmarks(self):
+        # Slots replaced with verified CISCE downloads (troubleshoot.md
+        # 5.1) must stay real: %PDF- header and far larger than the ~2 KB
+        # benchmark fixtures / HTML error templates they replaced.
+        if not os.path.exists(DB_PATH):
+            self.skipTest("committed library_database.sqlite not present")
+        import audit_phase3_integrity as audit
+
+        doc_ids = (
+            [f"DOC-SYL-27-{c}" for c in ("801", "860", "861", "862", "863", "868")]
+            + [f"DOC-{c}-SPEC-25" for c in ("801", "860", "861", "862", "863", "868")]
+            + ["DOC-SPEC-26-861", "DOC-862-SPEC-27"]
+            + [f"DOC-APP-2018-{c}" for c in ("801", "860", "861", "862", "863", "868")]
+        )
+        con = sqlite3.connect(f"file:{DB_PATH}?mode=ro", uri=True)
+        for doc_id in doc_ids:
+            row = con.execute(
+                "SELECT file_path, year FROM documents WHERE document_id = ?", (doc_id,)
+            ).fetchone()
+            self.assertIsNotNone(row, f"missing document row {doc_id}")
+            path = audit.resolve_doc_path(row[0])
+            self.assertTrue(os.path.exists(path), f"{doc_id}: {path} missing")
+            self.assertGreater(os.path.getsize(path), 100_000, f"{doc_id}: still a placeholder/benchmark")
+            self.assertTrue(audit.check_pdf_header(path), f"{doc_id}: not a real PDF")
+        con.close()
+
+
 class TestParseQuestions(unittest.TestCase):
     def test_section_and_marks_parsing(self):
         import extract_phase4_questions as extract

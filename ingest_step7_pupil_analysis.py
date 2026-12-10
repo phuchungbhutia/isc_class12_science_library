@@ -25,6 +25,13 @@ SUBJECTS = {
 
 # Principal recent analysis cycles released by CISCE RDCD
 RECENT_CYCLES = [2023, 2024, 2025]
+# Site search (2026-12-10) shows ISC pupil-performance pages exist only for
+# 2018 and 2026; the 2023-25 pages do not exist on cisce.org (their slots
+# hold saved HTML error pages — see troubleshoot.md 5.1). The 2018 reports
+# were downloaded from cisce.org/analysis-of-pupil-performance-isc-2018/
+# and registered as correctly-labelled 2018 rows, never under 2023-25 years.
+ARCHIVE_CYCLES = [2018]
+PUPIL_CYCLES = RECENT_CYCLES + ARCHIVE_CYCLES
 
 def compute_sha256(filepath: str) -> str:
     hasher = hashlib.sha256()
@@ -32,6 +39,15 @@ def compute_sha256(filepath: str) -> str:
         while chunk := f.read(65536):
             hasher.update(chunk)
     return hasher.hexdigest()
+
+def _has_pdf_header(filepath: str) -> bool:
+    # A >1KB saved HTML error page must never be recorded as "verified"
+    # (same bug class fixed in ingest_step5_specimens.py local intake).
+    try:
+        with open(filepath, "rb") as f:
+            return f.read(5).startswith(b"%PDF-")
+    except OSError:
+        return False
 
 def run_step7():
     print("[STEP 7] Initializing Pupil Performance Analysis Repository...")
@@ -45,19 +61,34 @@ def run_step7():
         subject_dir = os.path.join(BASE_DIR, "04_pupil_performance_analysis", f"{code}_{name}")
         os.makedirs(subject_dir, exist_ok=True)
 
-        for year in RECENT_CYCLES:
+        for year in PUPIL_CYCLES:
             doc_id = f"DOC-APP-{year}-{code}"
             filename = f"ISC_{year}_Pupil_Performance_Analysis_{name.capitalize()}_{code}.pdf"
             file_path = os.path.join(subject_dir, filename)
+            source_url = (
+                "https://cisce.org/analysis-of-pupil-performance-isc-2018/"
+                if year == 2018
+                else "https://cisce.org/analysis-of-pupil-performance-isc/"
+            )
 
-            file_exists = os.path.exists(file_path) and os.path.getsize(file_path) > 1000
+            file_ok = (
+                os.path.exists(file_path)
+                and os.path.getsize(file_path) > 1000
+                and _has_pdf_header(file_path)
+            )
 
-            if file_exists:
+            if file_ok:
                 sha256_hash = compute_sha256(file_path)
                 file_size = os.path.getsize(file_path)
                 status = "verified"
                 notes = f"Verified CISCE RDCD pupil performance report for {year}."
                 verified_count += 1
+            elif os.path.exists(file_path):
+                # Saved HTML error page, not a report (troubleshoot.md 5.1).
+                sha256_hash = compute_sha256(file_path)
+                file_size = os.path.getsize(file_path)
+                status = "inaccessible"
+                notes = "On-disk file is not a PDF (saved HTML error page); awaiting the real report."
             else:
                 sha256_hash = None
                 file_size = 0
@@ -70,7 +101,7 @@ def run_step7():
                  year, document_type, solved_status, source_tier, source_url, file_path,
                  sha256, file_size_bytes, mime_type, download_date, verification_status, notes)
                 VALUES (?, ?, 'CISCE', 'ISC', 'XII', 'Science', ?, ?, ?, 'pupil_performance',
-                        'solved', 'Tier 1', 'https://cisce.org/analysis-of-pupil-performance-isc/',
+                        'solved', 'Tier 1', ?,
                         ?, ?, ?, 'application/pdf', ?, ?, ?)
             """, (
                 doc_id,
@@ -78,6 +109,7 @@ def run_step7():
                 name.replace('_', ' ').title(),
                 code,
                 year,
+                source_url,
                 file_path,
                 sha256_hash,
                 file_size,
@@ -90,7 +122,7 @@ def run_step7():
     conn.commit()
     conn.close()
 
-    print(f"[STEP 7 COMPLETE] {total_registered} Pupil Performance slots registered across {len(RECENT_CYCLES)} evaluation cycles.")
+    print(f"[STEP 7 COMPLETE] {total_registered} Pupil Performance slots registered across {len(PUPIL_CYCLES)} evaluation cycles.")
     print(f" -> Verified on disk: {verified_count}/{total_registered}")
     print(f" -> Drop downloaded reports into `./04_pupil_performance_analysis/[CODE]_[SUBJECT]/` and re-run.")
 
