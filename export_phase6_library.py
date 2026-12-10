@@ -10,7 +10,8 @@ import os
 import sqlite3
 import time
 
-BASE_DIR = "./isc_class12_science_library"
+BASE_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "isc_class12_science_library")
+# ^ absolute (was CWD-relative "./...": every stage crashed when launched outside the repo root)
 DB_PATH = os.path.join(BASE_DIR, "00_manifests", "library_database.sqlite")
 EXPORT_DIR = os.path.join(BASE_DIR, "00_manifests", "exports")
 
@@ -35,6 +36,17 @@ def export_all():
             for row in docs:
                 writer.writerow(tuple(row))
         print(f" -> [CSV] Exported {len(docs)} document records to: {csv_path}")
+
+    # 1b. Export Documents Table to JSON (static fallback for the viewer on
+    # GitHub Pages, where the /api/documents endpoint does not exist)
+    docs_json_path = os.path.join(EXPORT_DIR, "documents_database_export.json")
+    doc_fields = ("document_id", "title", "subject", "subject_code", "year",
+                  "document_type", "verification_status", "sha256", "file_size_bytes")
+    cur.execute(f"SELECT {', '.join(doc_fields)} FROM documents ORDER BY subject_code, year DESC;")
+    docs_list = [dict(r) for r in cur.fetchall()]
+    with open(docs_json_path, "w", encoding="utf-8") as f:
+        json.dump(docs_list, f, indent=2)
+    print(f" -> [JSON] Exported {len(docs_list)} document records to: {docs_json_path}")
 
     # 2. Export Questions Table to JSON
     json_path = os.path.join(EXPORT_DIR, "questions_database_export.json")

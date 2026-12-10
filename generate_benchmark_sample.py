@@ -6,7 +6,8 @@ to test Phase 3 auditing, hashing, and Phase 4 question extraction.
 
 import os
 
-BASE_DIR = "./isc_class12_science_library"
+BASE_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "isc_class12_science_library")
+# ^ absolute (was CWD-relative "./...": every stage crashed when launched outside the repo root)
 
 # 1. Physics Benchmark Document Text (CISCE Pattern)
 PHYSICS_2026_TEXT = """%PDF-1.4 Benchmark Simulated Document

@@ -31,7 +31,7 @@ def inspect_links():
     print(f"Connecting to {url}...")
     req = urllib.request.Request(url, headers=BROWSER_HEADERS)
     try:
-        with urllib.request.urlopen(req) as resp:
+        with urllib.request.urlopen(req, timeout=30) as resp:
             content = resp.read().decode('utf-8', errors='ignore')
         
         parser = LinkParser()

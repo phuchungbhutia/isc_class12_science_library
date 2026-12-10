@@ -13,7 +13,8 @@ import sqlite3
 import time
 from collections import defaultdict
 
-BASE_DIR = "./isc_class12_science_library"
+BASE_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "isc_class12_science_library")
+# ^ absolute (was CWD-relative "./...": every stage crashed when launched outside the repo root)
 DB_PATH = os.path.join(BASE_DIR, "00_manifests", "library_database.sqlite")
 AUDIT_LOG_PATH = os.path.join(BASE_DIR, "00_manifests", "integrity_audit_report.json")
 
@@ -26,6 +27,20 @@ def compute_sha256(filepath: str) -> str:
         while chunk := f.read(65536):
             hasher.update(chunk)
     return hasher.hexdigest()
+
+REPO_ROOT = os.path.dirname(BASE_DIR)
+
+def resolve_doc_path(stored_path: str) -> str:
+    """Resolve a DB file_path to a real filesystem path.
+
+    Legacy rows store CWD-relative paths ('./isc_class12_science_library\\...'),
+    which only resolve when the CWD is the repo root. Absolute paths (new
+    ingests) pass through; relative ones are anchored at REPO_ROOT.
+    """
+    if os.path.isabs(stored_path):
+        return stored_path
+    anchored = os.path.join(REPO_ROOT, stored_path)
+    return anchored if os.path.exists(anchored) or not os.path.exists(stored_path) else stored_path
 
 def check_pdf_header(filepath: str) -> bool:
     try:
@@ -51,7 +66,8 @@ def run_phase3_audit():
     print(f" -> Auditing {len(registered_docs)} registered document entries in database...")
 
     for doc_id, title, code, year, doc_type, file_path in registered_docs:
-        if not os.path.exists(file_path):
+        fs_path = resolve_doc_path(file_path)
+        if not os.path.exists(fs_path):
             missing_files.append({"document_id": doc_id, "expected_path": file_path})
             cur.execute("""
                 UPDATE documents 
@@ -60,9 +76,9 @@ def run_phase3_audit():
             """, (doc_id,))
             continue
 
-        file_size = os.path.getsize(file_path)
+        file_size = os.path.getsize(fs_path)
 
-        if file_size < MIN_VALID_PDF_BYTES or not check_pdf_header(file_path):
+        if file_size < MIN_VALID_PDF_BYTES or not check_pdf_header(fs_path):
             corrupted_files.append({
                 "document_id": doc_id,
                 "path": file_path,
@@ -76,7 +92,7 @@ def run_phase3_audit():
             """, (doc_id,))
             continue
 
-        sha_hash = compute_sha256(file_path)
+        sha_hash = compute_sha256(fs_path)
         hash_registry[sha_hash].append({
             "document_id": doc_id,
             "title": title,

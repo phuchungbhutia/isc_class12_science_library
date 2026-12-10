@@ -13,7 +13,8 @@ import time
 import urllib.request
 import urllib.error
 
-BASE_DIR = "./isc_class12_science_library"
+BASE_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "isc_class12_science_library")
+# ^ absolute (was CWD-relative "./...": every stage crashed when launched outside the repo root)
 DB_PATH = os.path.join(BASE_DIR, "00_manifests", "library_database.sqlite")
 
 SPECIMEN_TARGETS = {
@@ -65,7 +66,7 @@ def run_step5():
     html_content = ""
     req = urllib.request.Request(parent_url, headers=BROWSER_HEADERS)
     try:
-        with urllib.request.urlopen(req) as resp:
+        with urllib.request.urlopen(req, timeout=30) as resp:
             html_content = resp.read().decode('utf-8', errors='ignore')
         print(" -> Connected to CISCE Specimen Paper index.")
     except Exception as e:
@@ -110,7 +111,7 @@ def run_step5():
             try:
                 time.sleep(2.0)
                 dl_req = urllib.request.Request(matched_url, headers=BROWSER_HEADERS)
-                with urllib.request.urlopen(dl_req) as resp, open(local_path, "wb") as f:
+                with urllib.request.urlopen(dl_req, timeout=30) as resp, open(local_path, "wb") as f:
                     f.write(resp.read())
 
                 file_hash = compute_sha256(local_path)

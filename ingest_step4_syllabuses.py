@@ -83,7 +83,7 @@ def harvest_step4():
         try:
             print(f" -> Fetching {item['subject']} ({item['code']})...")
             time.sleep(2.0)  # Rate limiting compliance
-            with urllib.request.urlopen(req) as resp, open(full_dest, "wb") as out_file:
+            with urllib.request.urlopen(req, timeout=30) as resp, open(full_dest, "wb") as out_file:
                 out_file.write(resp.read())
             
             sha256_hash = compute_sha256(full_dest)

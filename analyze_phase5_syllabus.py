@@ -13,7 +13,8 @@ import sqlite3
 from collections import defaultdict
 from typing import Dict, List, Tuple
 
-BASE_DIR = "./isc_class12_science_library"
+BASE_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "isc_class12_science_library")
+# ^ absolute (was CWD-relative "./...": every stage crashed when launched outside the repo root)
 DB_PATH = os.path.join(BASE_DIR, "00_manifests", "library_database.sqlite")
 REPORT_PATH = os.path.join(BASE_DIR, "00_manifests", "phase5_topic_analysis.json")
 

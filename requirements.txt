@@ -1,0 +1,4 @@
+# The pipeline is standard-library only except for optional PDF parsing.
+# extract_phase4_questions.py uses pypdf when available and falls back to
+# reading the benchmark documents as UTF-8 text when it is not.
+pypdf>=4.0

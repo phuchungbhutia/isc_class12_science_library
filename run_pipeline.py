@@ -4,9 +4,12 @@ Master Workflow Orchestrator for ISC Class XII Science Library
 Chains all operational steps: Setup -> Ingestion -> Audit -> Extraction -> Analysis -> Export.
 """
 
+import os
 import subprocess
 import sys
 import time
+
+ROOT_DIR = os.path.dirname(os.path.abspath(__file__))
 
 PIPELINE_STEPS = [
     ("Step 1-3: Repository & DB Setup", "initialize_repository.py"),
@@ -30,7 +33,10 @@ def run_all():
     for idx, (label, script) in enumerate(PIPELINE_STEPS, 1):
         print(f"\n[{idx}/{len(PIPELINE_STEPS)}] EXECUTING: {label} ({script})")
         start_step = time.time()
-        result = subprocess.run([sys.executable, script], capture_output=False)
+        result = subprocess.run(
+            [sys.executable, os.path.join(ROOT_DIR, script)],
+            cwd=ROOT_DIR, capture_output=False,
+        )
         if result.returncode != 0:
             print(f"[ERROR] Pipeline interrupted at {script}. Return code: {result.returncode}")
             sys.exit(result.returncode)

@@ -18,7 +18,8 @@ import urllib.request
 import urllib.error
 
 # Root configuration
-BASE_DIR = "./isc_class12_science_library"
+BASE_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "isc_class12_science_library")
+# ^ absolute (was CWD-relative "./...": every stage crashed when launched outside the repo root)
 DB_PATH = os.path.join(BASE_DIR, "00_manifests", "library_database.sqlite")
 CATALOG_JSON_PATH = os.path.join(BASE_DIR, "00_manifests", "document_catalog.json")
 
@@ -170,7 +171,7 @@ def step_3_ingest_file(
     try:
         # Respectful rate limiting: 2.0s delay between calls
         time.sleep(2.0)
-        with urllib.request.urlopen(req) as response, open(target_path, "wb") as out_file:
+        with urllib.request.urlopen(req, timeout=30) as response, open(target_path, "wb") as out_file:
             content = response.read()
             out_file.write(content)
 

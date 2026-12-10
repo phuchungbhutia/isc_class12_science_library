@@ -5,12 +5,19 @@ Supports native binary PDFs and plain-text benchmark mockups.
 """
 
 import json
+import logging
 import os
 import re
 import sqlite3
 from typing import Dict, List, Any
 
-BASE_DIR = "./isc_class12_science_library"
+# Benchmark documents are text with a %PDF- header: pypdf logs
+# "EOF marker not found" for each one. The UTF-8 fallback below handles
+# them, so keep pypdf's expected-failure noise out of the output.
+logging.getLogger("pypdf").setLevel(logging.CRITICAL)
+
+BASE_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "isc_class12_science_library")
+# ^ absolute (was CWD-relative "./...": every stage crashed when launched outside the repo root)
 DB_PATH = os.path.join(BASE_DIR, "00_manifests", "library_database.sqlite")
 NATIVE_DIR = os.path.join(BASE_DIR, "05_extracted_question_bank", "native_text")
 OCR_DIR = os.path.join(BASE_DIR, "05_extracted_question_bank", "ocr_processed")
@@ -21,6 +28,15 @@ QUESTION_START_PATTERN = re.compile(
 )
 MARKS_PATTERN = re.compile(r'\[(\d{1,2})\]|\((\d{1,2})\s*marks?\)', re.IGNORECASE)
 SECTION_PATTERN = re.compile(r'^\s*SECTION\s+([A-D])', re.IGNORECASE)
+
+REPO_ROOT = os.path.dirname(BASE_DIR)
+
+def resolve_doc_path(stored_path: str) -> str:
+    """Anchor legacy CWD-relative DB file_paths at the repo root (see audit_phase3_integrity.py)."""
+    if os.path.isabs(stored_path):
+        return stored_path
+    anchored = os.path.join(REPO_ROOT, stored_path)
+    return anchored if os.path.exists(anchored) or not os.path.exists(stored_path) else stored_path
 
 def extract_text_from_pdf(filepath: str) -> Dict[str, Any]:
     text_content = ""
@@ -138,7 +154,7 @@ def run_phase4_extraction():
     os.makedirs(OCR_DIR, exist_ok=True)
 
     for doc_id, code, year, path, doc_type in verified_docs:
-        ext_result = extract_text_from_pdf(path)
+        ext_result = extract_text_from_pdf(resolve_doc_path(path))
         
         target_dir = OCR_DIR if ext_result["ocr_required"] else NATIVE_DIR
         txt_path = os.path.join(target_dir, f"{doc_id}_extracted.txt")

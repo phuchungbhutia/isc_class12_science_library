@@ -140,24 +140,42 @@
     let documentsData = [];
     let topicsData = {};
 
+    function escapeHtml(value) {
+      return String(value ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+    }
+
+    async function fetchFirstJson(paths) {
+      for (const p of paths) {
+        try {
+          const res = await fetch(p);
+          if (res.ok) return await res.json();
+        } catch (e) { /* try next candidate */ }
+      }
+      return null;
+    }
+
     async function loadData() {
-      try {
-        const qRes = await fetch('/00_manifests/exports/questions_database_export.json');
-        questionsData = await qRes.json();
-      } catch (e) { questionsData = []; }
+      // Candidates cover both serve_viewer.py (nested library dir = web root)
+      // and GitHub Pages (repo root = web root, data nested one level down).
+      // Root-absolute paths ('/00_manifests/...') 404 on Pages project sites.
+      questionsData = (await fetchFirstJson([
+        '00_manifests/exports/questions_database_export.json',
+        'isc_class12_science_library/00_manifests/exports/questions_database_export.json',
+      ])) || [];
 
-      try {
-        const tRes = await fetch('/00_manifests/phase5_topic_analysis.json');
-        topicsData = await tRes.json();
-      } catch (e) { topicsData = {}; }
+      topicsData = (await fetchFirstJson([
+        '00_manifests/phase5_topic_analysis.json',
+        'isc_class12_science_library/00_manifests/phase5_topic_analysis.json',
+      ])) || {};
 
-      try {
-        const dRes = await fetch('/api/documents');
-        documentsData = await dRes.json();
-      } catch (e) { documentsData = []; }
+      documentsData = (await fetchFirstJson([
+        '/api/documents',
+        '00_manifests/exports/documents_database_export.json',
+        'isc_class12_science_library/00_manifests/exports/documents_database_export.json',
+      ])) || [];
 
       // Update Top Stats
-      document.getElementById('totalDocs').textContent = documentsData.length || 96;
+      document.getElementById('totalDocs').textContent = documentsData.length;
       document.getElementById('totalQuestions').textContent = questionsData.length;
       document.getElementById('totalMarks').textContent = questionsData.reduce((sum, q) => sum + (q.marks || 0), 0);
 
@@ -176,15 +194,15 @@
         <div class="question-card">
           <div class="q-meta">
             <div>
-              <strong style="color:var(--primary); font-size:1rem;">${q.question_id}</strong>
-              <span style="color:var(--text-muted); margin-left: 8px;">(${q.chapter || 'Unit Unassigned'})</span>
+              <strong style="color:var(--primary); font-size:1rem;">${escapeHtml(q.question_id)}</strong>
+              <span style="color:var(--text-muted); margin-left: 8px;">(${escapeHtml(q.chapter || 'Unit Unassigned')})</span>
             </div>
             <div>
-              <span class="badge badge-skill">${q.question_type || 'Standard'}</span>
+              <span class="badge badge-skill">${escapeHtml(q.question_type || 'Standard')}</span>
               <span class="badge badge-marks">${q.marks || 0} Marks</span>
             </div>
           </div>
-          <div class="q-text">${q.question_text}</div>
+          <div class="q-text">${escapeHtml(q.question_text)}</div>
         </div>
       `).join('');
     }
@@ -197,11 +215,11 @@
       }
       tbody.innerHTML = docs.map(d => `
         <tr>
-          <td><strong>${d.document_id}</strong></td>
-          <td>${d.subject} (${d.subject_code})</td>
-          <td>${d.year || '2026'}</td>
-          <td>${d.document_type}</td>
-          <td><span class="badge badge-verified">${d.verification_status}</span></td>
+          <td><strong>${escapeHtml(d.document_id)}</strong></td>
+          <td>${escapeHtml(d.subject)} (${escapeHtml(d.subject_code)})</td>
+          <td>${escapeHtml(d.year || '2026')}</td>
+          <td>${escapeHtml(d.document_type)}</td>
+          <td><span class="badge badge-verified">${escapeHtml(d.verification_status)}</span></td>
           <td style="font-family:monospace; font-size:0.8rem; color:var(--text-muted);">${d.sha256 ? d.sha256.substring(0, 16) + '...' : 'Pending'}</td>
         </tr>
       `).join('');

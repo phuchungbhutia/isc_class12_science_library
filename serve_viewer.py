@@ -10,7 +10,7 @@ import socketserver
 import sqlite3
 import sys
 
-PORT = 8080
+PORT = int(sys.argv[1]) if len(sys.argv) > 1 else int(os.environ.get("PORT", "8080"))
 
 # Determine absolute paths
 SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
@@ -72,8 +72,8 @@ class LibraryHTTPRequestHandler(http.server.SimpleHTTPRequestHandler):
         return super().do_GET()
 
 def start_server():
-    socketserver.TCPServer.allow_reuse_address = True
-    with socketserver.TCPServer(("", PORT), LibraryHTTPRequestHandler) as httpd:
+    socketserver.ThreadingTCPServer.allow_reuse_address = True
+    with socketserver.ThreadingTCPServer(("", PORT), LibraryHTTPRequestHandler) as httpd:
         print("=" * 65)
         print("ISC SCIENCE RESOURCE LIBRARY VIEWER READY")
         print(f"Serving directory: {BASE_DIR}")
