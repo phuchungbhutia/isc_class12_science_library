@@ -10,7 +10,14 @@ import socketserver
 import sqlite3
 import sys
 
-PORT = int(sys.argv[1]) if len(sys.argv) > 1 else int(os.environ.get("PORT", "8080"))
+def _resolve_port() -> int:
+    # CLI arg wins, then $PORT, then 8080. Digit-guarded so importing this
+    # module under another entrypoint (e.g. unittest) cannot crash.
+    if len(sys.argv) > 1 and sys.argv[1].isdigit():
+        return int(sys.argv[1])
+    return int(os.environ.get("PORT", "8080"))
+
+PORT = _resolve_port()
 
 # Determine absolute paths
 SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))

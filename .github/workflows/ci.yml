@@ -1,0 +1,51 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Compile every script
+        run: python -m py_compile *.py tests/test_pipeline.py
+
+      - name: Unit / smoke tests
+        run: python -m unittest discover -s tests -v
+
+      # Deliberately run from /tmp: stages must not depend on the CWD
+      # (troubleshoot.md 1.1). Ingest/download stages are excluded —
+      # they need network access to cisce.org (see README).
+      - name: Regenerate audit/extraction/exports from committed data (foreign CWD)
+        run: |
+          cd /tmp
+          python "$GITHUB_WORKSPACE/audit_phase3_integrity.py"
+          python "$GITHUB_WORKSPACE/extract_phase4_questions.py"
+          python "$GITHUB_WORKSPACE/analyze_phase5_syllabus.py"
+          python "$GITHUB_WORKSPACE/export_phase6_library.py"
+
+      - name: Verify regenerated outputs
+        run: |
+          cd "$GITHUB_WORKSPACE"
+          test -s isc_class12_science_library/00_manifests/integrity_audit_report.json
+          test -s isc_class12_science_library/00_manifests/exports/questions_database_export.json
+          test -s isc_class12_science_library/00_manifests/exports/documents_database_export.json
+          test -s isc_class12_science_library/00_manifests/exports/document_catalog_export.csv
+          cmp viewer.html index.html
+          cmp viewer.html isc_class12_science_library/viewer.html
+          python -c "import json; d=json.load(open('isc_class12_science_library/00_manifests/exports/documents_database_export.json')); assert len(d) > 0, 'no documents exported'; print(len(d), 'documents exported')"
