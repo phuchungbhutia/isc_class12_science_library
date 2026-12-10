@@ -63,6 +63,12 @@ Migrated and extended 2026-12-10 from the original `TROUBLESHOOTING.md` (now a r
 - **Cause:** A previous `serve_viewer.py` instance is still running.
 - **Fix:** Pick another port without editing code: `python serve_viewer.py 8085` or `$env:PORT = "8085"`. To kill strays (PowerShell): `Get-Process python* | Stop-Process -Force` — only if no other Python work matters.
 
+### 1.6 Full-pipeline rerun would poison the DB with absolute Windows paths (and clobber official URLs)
+
+- **Problem:** `run_pipeline.py` had never been re-run end-to-end since the §5.1 official-PDF installs (only audit→extract→analyze→export were regenerated). Inspecting the ingest stages before a full rerun showed four regressions waiting to happen: step4/step5/step6/step7, `auto_download_or_provision.py` and `initialize_repository.step_3_ingest_file` stored **absolute Windows `file_path`s** (`C:\Users\…`) — unresolvable by the Linux CI path anchor (§1.2); step5's local-intake branch and the provisioner overwrote verified official `source_url`s with `local_manual_intake`/`local_repository_archive`; step4 marked any downloaded bytes `verified` with no `%PDF-` check; the provisioner hard-coded `verified` for every blueprint file.
+- **Cause:** Ingest stages were written for a single Windows workstation; the committed DB's portable relative paths came from the original 2026-09-26 generation, and no stage re-ran after §§5.1/5.4 changed what "verified" means.
+- **Fix (2026-12-10, then full `run_pipeline.py` executed — all 10 stages OK in 38s, counts unchanged 222/203/19/1,458):** every ingest stage now stores repo-relative `/` paths (`./isc_class12_science_library/…`); step5 local intake and the provisioner preserve an existing `http(s)` `source_url`; step4 checks the `%PDF-` header before marking `verified`; provisioner status comes from the header check; step7's 2018 rows use the exact per-subject upload URLs. Post-run probe: 0 absolute paths, 0 unresolvable rows, official URLs intact, step4 re-downloaded SYL-2027 byte-identical, step7 verified exactly 7/24 (6 real 2018 reports + the 2023-860 benchmark). One-off scripts deliberately **not** run: `generate_benchmark_sample.py` (overwrites files with benchmarks), `harvest_syllabuses_resilient.py` (superseded duplicate harvester), `inspect_and_crawl_specimens.py` (diagnostic; still points at the wrong-class/Class-XI URL from §5.1).
+
 ---
 
 ## 2. Dependencies
@@ -246,4 +252,4 @@ Migrated and extended 2026-12-10 from the original `TROUBLESHOOTING.md` (now a r
 
 ---
 
-*Last updated 2026-12-10 alongside the CWD-independence + viewer-Pages repair and the official-PDF replacement passes (§5.1/§5.4: 29 official PDFs, 222 documents / 203 verified / 1,458 questions). Add an entry whenever a problem costs more than 15 minutes to diagnose.*
+*Last updated 2026-12-10 alongside the CWD-independence + viewer-Pages repair, the official-PDF replacement passes (§5.1/§5.4: 29 official PDFs, 222 documents / 203 verified / 1,458 questions), and the first full `run_pipeline.py` rerun (§1.6). Add an entry whenever a problem costs more than 15 minutes to diagnose.*
