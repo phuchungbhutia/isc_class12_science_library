@@ -125,7 +125,7 @@ Migrated and extended 2026-12-10 from the original `TROUBLESHOOTING.md` (now a r
   // documents: '/api/documents' → '…/documents_database_export.json' fallbacks
   ```
 
-  `export_phase6_library.py` now also exports `documents_database_export.json` (216 rows) as the static fallback. Pinned by `TestViewerStatic` (no `fetch('/00_manifests…` may return).
+  `export_phase6_library.py` now also exports `documents_database_export.json` (222 rows) as the static fallback. Pinned by `TestViewerStatic` (no `fetch('/00_manifests…` may return).
 
 ### 4.3 Three viewer copies drift apart
 
@@ -157,7 +157,7 @@ Migrated and extended 2026-12-10 from the original `TROUBLESHOOTING.md` (now a r
   - 6 syllabuses (`DOC-SYL-*`) from `/regulations-and-syllabus-isc-2026/`: English XI-XII, Mathematics-XII-Revised, Physics XI-XII-Revised, Chemistry-XII-Revised, Biology-XII-Revised, Computer-Science XI-XII.
   - 3 specimen papers (`DOC-SPEC-26-860/862/863`) from `/specimen-question-papers-isc-class-xii-2026/`: `860-MATHEMATICS-SQP-AK.pdf`, `862A-CHEMISTRY-PAPER-1-SQP-AK.pdf`, `863A-BIOLOGY-PAPER-1-SQP-AK.pdf`.
   - `ingest_step4_syllabuses.py` URLs updated to the live 2027-page files + browser UA; `ingest_step5_specimens.py` parent URL fixed to the Class XII 2026 page and its local-intake branch now requires a real `%PDF-` header.
-- **Remaining 19 flagged (honest):** specimen 2026 for 801/868 (the XII-2026 page lists only 13 subjects — 801/868 not published there as of 2026-12-10) and 17 pupil-performance slots for 2023–2025. Site search shows ISC pupil-performance pages exist only for **2018** and **2026**; the 2018 page's PDFs were downloaded and content-verified as *Year 2018* analyses for all six subjects — real, but a different year than the 2023–25 slots, so they were **not** slotted in under false years. They stay flagged `inaccessible` until correct-year PDFs are placed. `TestPdfHeader` pins both behaviours: benchmark text-PDF passes, remaining HTML placeholder fails.
+- **Second pass (2026-12-10, later — 20 more official PDFs, 216 → 222 documents):** Re-checked the XII-2026 specimen page (still no 801/868) and swept the remaining benchmark slots that have genuine counterparts, verifying each download (`%PDF-` + pypdf subject/year + parser probe, 0 instruction junk) before installing:\n  - 6× **2027 syllabuses** (`DOC-SYL-27-*`) from the `ingest_step4_syllabuses.py` registry URLs (page 1: `YEAR 2027` + subject code) — replaced ~1.8 KB benchmarks that carried dead 2024/05 `source_url`s.\n  - `DOC-SPEC-26-861` ← `861A-PHYSICS-PAPER-1-SQP-AK.pdf` (the 2026 page's Physics file the first pass missed).\n  - 6× **2025 specimen papers** (`DOC-<code>-SPEC-25`) from `/specimen-question-papers-isc-class-xii-2025/` (`ENGLISH-PAPER-1-LANGUAGE`, `860-MATHEMATICS-SQP-AK`, `861-PHYSICS-SQP-AK`, `862-CHEMISTRY-SQP-AK`, `BIOLOGY-PAPER-1-2`, `868-COMPUTER-SCIENCE-PAPER-1-SQP-AK`).\n  - `DOC-862-SPEC-27` ← `862A-CHEMISTRY-PAPER-1-THEORY-SQP-AK.pdf` — the only one of our six subjects on the XII-2027 page (6 PDFs total: 850/854/855/856/862/891); 2027 specimen slots for the other five subjects stay benchmark until CISCE publishes them.\n  - 6× **2018 pupil-performance analyses** as NEW rows `DOC-APP-2018-<code>` (`ISC_2018_Pupil_Performance_Analysis_<Subject>_<code>.pdf`, source `/wp-content/uploads/2025/03/<Subject>.pdf` from `/analysis-of-pupil-performance-isc-2018/`; page-2 `Year 2018` foreword verified, URL→subject mapping confirmed byte-identical). Correctly labelled 2018 — never slotted under the false 2023–25 years. `ingest_step7_pupil_analysis.py` now registers the 2018 cycle (`ARCHIVE_CYCLES`, per-year `source_url`) and, like step 5, refuses to mark a non-`%PDF-` file `verified` (it previously would have marked the 357 KB HTML placeholders verified on rerun).\n  - `TestOfficialPdfSlots` pins all 20 slots/rows as real PDFs (>100 KB + `%PDF-` header), so a future benchmark re-provision fails tests instead of silently regressing. Official total is now **29 PDFs**; verified 197 → **203**.\n- **Remaining 19 flagged (honest):** specimen 2026 for 801/868 (the XII-2026 page lists only 13 subjects — 801/868 not published there as of 2026-12-10; the XII-2027 page also has neither subject) and 17 pupil-performance slots for 2023–2025 (those year pages do not exist on cisce.org; only 2018 + 2026 pages were found). They stay flagged `inaccessible` until correct-year PDFs are placed. `TestPdfHeader` pins both behaviours: benchmark text-PDF passes, remaining HTML placeholder fails.
 
 ### 5.2 Benchmark text-PDFs vs real PDFs
 
@@ -180,7 +180,7 @@ Migrated and extended 2026-12-10 from the original `TROUBLESHOOTING.md` (now a r
   2. **Instruction guard** — bare numbered-list matches (`3. …`) count as question starts only after a SECTION heading or explicit `Question N` has been seen (`anchored` flag).
   3. **Answer-key stop** — parsing breaks at an `ANSWER KEY` line (combined SQP+AK files).
   4. **Full rebuild** — `DELETE FROM questions` at extraction start, so documents that stop being parsed can't linger via `INSERT OR REPLACE`.
-  Result on the real specimen PDFs: 22/23/18 clean questions (was 58/62/48), 0 questions from syllabus/pupil docs, bank = 1,367 rows (console counts parsed appends, 1,368 — one REPLACE collision; DB/export row count is the contract).
+  Result on the first-pass real specimen PDFs: 22/23/18 clean questions (was 58/62/48), 0 questions from syllabus/pupil docs. The §5.1 second-pass specimen PDFs parsed just as cleanly (2025: 4/22/26/25/19/11 per subject, 2026-861: 27, 2027-862: 21; 0 instruction junk in every probe). Current bank = **1,458 rows** (console counts parsed appends, 1,460 — two REPLACE collisions; DB/export row count is the contract).
 
 ### 5.5 Rebuild the database from scratch
 
@@ -193,7 +193,7 @@ Migrated and extended 2026-12-10 from the original `TROUBLESHOOTING.md` (now a r
   python run_pipeline.py
   ```
 
-  Warning: ingest stages re-download from `cisce.org` (see §5.1), and `auto_download_or_provision.py` re-provisions benchmarks. Back up the committed DB first if you value the 1,367-question mixed corpus (197 verified incl. 9 official PDFs) over a fresh crawl.
+  Warning: ingest stages re-download from `cisce.org` (see §5.1), and `auto_download_or_provision.py` re-provisions benchmarks. Back up the committed DB first if you value the 1,458-question mixed corpus (203 verified incl. 29 official PDFs) over a fresh crawl.
 
 ---
 
@@ -202,7 +202,7 @@ Migrated and extended 2026-12-10 from the original `TROUBLESHOOTING.md` (now a r
 ### 6.1 Regenerated counts are the QA contract
 
 - **Problem:** Hand-edited exports/report drift from the DB with no alarm.
-- **Fix:** The numbers **216 documents / 197 verified / 19 inaccessible / 0 duplicates / 1,367 questions / 17 topic buckets** are the regression contract (updated 2026-12-10 after the official-PDF pass, §5.1/§5.4). `extract_phase4_questions.py` deletes and rebuilds the `questions` table each run, so re-running must reproduce exactly 1,367 rows with 0 questions from syllabus/pupil-performance documents. CI asserts non-empty outputs + viewer `cmp` equality; `TestServeViewerApi` asserts `/api/documents` returns rows with `verification_status`.
+- **Fix:** The numbers **222 documents / 203 verified / 19 inaccessible / 0 duplicates / 1,458 questions / 17 topic buckets** are the regression contract (updated 2026-12-10 after the official-PDF passes, §5.1/§5.4). `extract_phase4_questions.py` deletes and rebuilds the `questions` table each run, so re-running must reproduce exactly 1,458 rows with 0 questions from syllabus/pupil-performance documents. CI asserts non-empty outputs + viewer `cmp` equality; `TestServeViewerApi` asserts `/api/documents` returns rows with `verification_status`; `TestOfficialPdfSlots` asserts the §5.1 official slots still hold real PDFs.
 
 ### 6.2 No `fps`/`blackdetect`-style tooling needed here
 
@@ -246,4 +246,4 @@ Migrated and extended 2026-12-10 from the original `TROUBLESHOOTING.md` (now a r
 
 ---
 
-*Last updated 2026-12-10 alongside the CWD-independence + viewer-Pages repair and the official-PDF replacement pass (§5.1/§5.4). Add an entry whenever a problem costs more than 15 minutes to diagnose.*
+*Last updated 2026-12-10 alongside the CWD-independence + viewer-Pages repair and the official-PDF replacement passes (§5.1/§5.4: 29 official PDFs, 222 documents / 203 verified / 1,458 questions). Add an entry whenever a problem costs more than 15 minutes to diagnose.*
