@@ -28,13 +28,14 @@ Migrated and extended 2026-12-10 from the original `TROUBLESHOOTING.md` (now a r
 
   ```python
   def resolve_doc_path(stored_path: str) -> str:
-      if os.path.isabs(stored_path):
-          return stored_path
-      anchored = os.path.join(REPO_ROOT, stored_path)
-      return anchored if os.path.exists(anchored) or not os.path.exists(stored_path) else stored_path
+      normalized = stored_path.replace("\\", "/")  # legacy rows: Windows separators
+      if os.path.isabs(normalized):
+          return normalized
+      anchored = os.path.join(REPO_ROOT, normalized)
+      return anchored if os.path.exists(anchored) or not os.path.exists(normalized) else normalized
   ```
 
-  New ingests now store absolute paths, so the legacy branch only matters for old rows. Pinned by `TestResolveDocPath`.
+  The separator normalization matters: the first CI run (48589585234) failed `TestResolveDocPath` on Linux with `…/isc_class12_science_library\01_syllabus_and_regulations\…pdf` not existing, because on Linux `\` is a literal character. New ingests store absolute paths, so the legacy branch only matters for old rows. Pinned by `TestResolveDocPath`.
 
 ### 1.3 `.gitignore` was a literal PowerShell heredoc
 

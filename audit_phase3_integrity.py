@@ -36,11 +36,15 @@ def resolve_doc_path(stored_path: str) -> str:
     Legacy rows store CWD-relative paths ('./isc_class12_science_library\\...'),
     which only resolve when the CWD is the repo root. Absolute paths (new
     ingests) pass through; relative ones are anchored at REPO_ROOT.
+    Backslashes are normalized first: legacy rows were written on Windows,
+    and on Linux '\\' is a literal character, not a separator (CI failure
+    48589585234 — see troubleshoot.md 1.2).
     """
-    if os.path.isabs(stored_path):
-        return stored_path
-    anchored = os.path.join(REPO_ROOT, stored_path)
-    return anchored if os.path.exists(anchored) or not os.path.exists(stored_path) else stored_path
+    normalized = stored_path.replace("\\", "/")
+    if os.path.isabs(normalized):
+        return normalized
+    anchored = os.path.join(REPO_ROOT, normalized)
+    return anchored if os.path.exists(anchored) or not os.path.exists(normalized) else normalized
 
 def check_pdf_header(filepath: str) -> bool:
     try:

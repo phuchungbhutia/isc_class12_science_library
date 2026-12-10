@@ -32,11 +32,15 @@ SECTION_PATTERN = re.compile(r'^\s*SECTION\s+([A-D])', re.IGNORECASE)
 REPO_ROOT = os.path.dirname(BASE_DIR)
 
 def resolve_doc_path(stored_path: str) -> str:
-    """Anchor legacy CWD-relative DB file_paths at the repo root (see audit_phase3_integrity.py)."""
-    if os.path.isabs(stored_path):
-        return stored_path
-    anchored = os.path.join(REPO_ROOT, stored_path)
-    return anchored if os.path.exists(anchored) or not os.path.exists(stored_path) else stored_path
+    """Anchor legacy CWD-relative DB file_paths at the repo root (see audit_phase3_integrity.py).
+
+    Separators are normalized ('\\' -> '/') so Windows-written rows resolve on Linux too.
+    """
+    normalized = stored_path.replace("\\", "/")
+    if os.path.isabs(normalized):
+        return normalized
+    anchored = os.path.join(REPO_ROOT, normalized)
+    return anchored if os.path.exists(anchored) or not os.path.exists(normalized) else normalized
 
 def extract_text_from_pdf(filepath: str) -> Dict[str, Any]:
     text_content = ""
