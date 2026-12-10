@@ -156,7 +156,9 @@ def step_3_ingest_file(
         "solved_status": solved_status,
         "source_tier": source_tier,
         "source_url": source_url,
-        "file_path": target_path,
+        # Store repo-relative with '/' separators: absolute Windows paths
+        # break the Linux CI resolver (troubleshoot.md 1.2).
+        "file_path": "./isc_class12_science_library/" + relative_save_path.replace("\\", "/"),
         "sha256": None,
         "file_size_bytes": 0,
         "mime_type": "application/pdf",

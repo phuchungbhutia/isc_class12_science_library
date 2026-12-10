@@ -24,6 +24,13 @@ SUBJECTS = {
     "801": "english_language"
 }
 
+def _has_pdf_header(filepath: str) -> bool:
+    try:
+        with open(filepath, "rb") as f:
+            return f.read(5).startswith(b"%PDF-")
+    except OSError:
+        return False
+
 def compute_sha256(filepath: str) -> str:
     hasher = hashlib.sha256()
     with open(filepath, "rb") as f:
@@ -48,7 +55,11 @@ def run_step6():
             file_path = os.path.join(year_folder, filename)
             doc_id = f"DOC-PYQ-{year}-{code}"
 
-            file_exists = os.path.exists(file_path) and os.path.getsize(file_path) > 1000
+            file_exists = (
+                os.path.exists(file_path)
+                and os.path.getsize(file_path) > 1000
+                and _has_pdf_header(file_path)
+            )
             
             if file_exists:
                 sha256_hash = compute_sha256(file_path)
@@ -76,7 +87,8 @@ def run_step6():
                 name.replace('_', ' ').title(),
                 code,
                 year,
-                file_path,
+                # Repo-relative '/' path (absolute Windows paths break Linux CI).
+                f"./isc_class12_science_library/03_previous_year_papers/{year}/{code}_{name}/{filename}",
                 sha256_hash,
                 file_size,
                 time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),

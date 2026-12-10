@@ -97,8 +97,16 @@ def harvest_step4():
             
             sha256_hash = compute_sha256(full_dest)
             file_size = os.path.getsize(full_dest)
-            status = "verified"
-            notes = "Official Tier 1 syllabus document acquired."
+            # A saved HTML error page must not be recorded as verified
+            # (same bug class as step5 local intake / step7 pupil).
+            with open(full_dest, "rb") as fh:
+                is_pdf = fh.read(5).startswith(b"%PDF-")
+            if is_pdf:
+                status = "verified"
+                notes = "Official Tier 1 syllabus document acquired."
+            else:
+                status = "inaccessible"
+                notes = "Downloaded content is not a PDF (HTML error page); see troubleshoot.md 5.1."
         except urllib.error.HTTPError as he:
             status = "inaccessible"
             notes = f"HTTP Error {he.code}: {he.reason}. Verify live endpoint under cisce.org/regulations-and-syllabuses-isc/"
@@ -121,7 +129,8 @@ def harvest_step4():
             item["code"],
             item["year"],
             item["url"],
-            full_dest,
+            # Repo-relative '/' path (absolute Windows paths break Linux CI).
+            "./isc_class12_science_library/" + item["rel_path"],
             sha256_hash,
             file_size,
             time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),

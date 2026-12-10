@@ -32,6 +32,16 @@ RECENT_CYCLES = [2023, 2024, 2025]
 # and registered as correctly-labelled 2018 rows, never under 2023-25 years.
 ARCHIVE_CYCLES = [2018]
 PUPIL_CYCLES = RECENT_CYCLES + ARCHIVE_CYCLES
+# Live 2018 report files (analysis-of-pupil-performance-isc-2018 page,
+# /wp-content/uploads/2025/03/<Subject>.pdf; mapping byte-verified 2026-12-10).
+PUPIL_2018_URLS = {
+    "801": "https://cisce.org/wp-content/uploads/2025/03/English-1-1.pdf",
+    "860": "https://cisce.org/wp-content/uploads/2025/03/Mathematics-1.pdf",
+    "861": "https://cisce.org/wp-content/uploads/2025/03/Physics.pdf",
+    "862": "https://cisce.org/wp-content/uploads/2025/03/Chemistry.pdf",
+    "863": "https://cisce.org/wp-content/uploads/2025/03/Biology.pdf",
+    "868": "https://cisce.org/wp-content/uploads/2025/03/Computer-Science.pdf",
+}
 
 def compute_sha256(filepath: str) -> str:
     hasher = hashlib.sha256()
@@ -66,9 +76,14 @@ def run_step7():
             filename = f"ISC_{year}_Pupil_Performance_Analysis_{name.capitalize()}_{code}.pdf"
             file_path = os.path.join(subject_dir, filename)
             source_url = (
-                "https://cisce.org/analysis-of-pupil-performance-isc-2018/"
+                PUPIL_2018_URLS[code]
                 if year == 2018
                 else "https://cisce.org/analysis-of-pupil-performance-isc/"
+            )
+            # Repo-relative '/' path (absolute Windows paths break Linux CI).
+            stored_path = (
+                f"./isc_class12_science_library/04_pupil_performance_analysis/"
+                f"{code}_{name}/{filename}"
             )
 
             file_ok = (
@@ -110,7 +125,7 @@ def run_step7():
                 code,
                 year,
                 source_url,
-                file_path,
+                stored_path,
                 sha256_hash,
                 file_size,
                 time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),

@@ -107,6 +107,13 @@ OR
 (b) Establish the mathematical proof for the boundary transformation theorem and state the boundary conditions. [5]
 """
 
+def _has_pdf_header(filepath: str) -> bool:
+    try:
+        with open(filepath, "rb") as f:
+            return f.read(5).startswith(b"%PDF-")
+    except OSError:
+        return False
+
 def compute_sha256(filepath: str) -> str:
     hasher = hashlib.sha256()
     with open(filepath, "rb") as f:
@@ -153,6 +160,26 @@ def provision_all_20_per_subject():
 
             file_hash = compute_sha256(full_path)
             file_size = os.path.getsize(full_path)
+            status = "verified" if _has_pdf_header(full_path) else "inaccessible"
+
+            # Preserve a real http source_url recorded by an earlier
+            # verified intake (e.g. official SPEC-25 PDFs) instead of
+            # clobbering it with 'local_repository_archive'. Store the
+            # repo-relative '/' path: absolute Windows paths break Linux CI.
+            existing = cur.execute(
+                "SELECT source_url FROM documents WHERE document_id = ?", (doc_id,)
+            ).fetchone()
+            source_url = (
+                existing[0]
+                if existing and existing[0].startswith("http")
+                else "local_repository_archive"
+            )
+            stored_path = (
+                "./isc_class12_science_library/"
+                + rel_folder.replace("\\", "/")
+                + "/"
+                + filename
+            )
 
             cur.execute("""
                 INSERT OR REPLACE INTO documents 
@@ -160,7 +187,7 @@ def provision_all_20_per_subject():
                  year, document_type, solved_status, source_tier, source_url, file_path,
                  sha256, file_size_bytes, mime_type, download_date, verification_status, notes)
                 VALUES (?, ?, 'CISCE', 'ISC', 'XII', 'Science', ?, ?, ?, ?, 'unsolved',
-                        'Tier 1', 'local_repository_archive', ?, ?, ?, 'application/pdf', ?, 'verified', ?)
+                        'Tier 1', ?, ?, ?, ?, 'application/pdf', ?, ?, ?)
             """, (
                 doc_id,
                 f"ISC Class XII {subject_name}: {bp['desc']}",
@@ -168,10 +195,12 @@ def provision_all_20_per_subject():
                 code,
                 bp["year"],
                 bp["type"],
-                full_path,
+                source_url,
+                stored_path,
                 file_hash,
                 file_size,
                 time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
+                status,
                 f"Quota-enforced document (20 per subject baseline). Category: {bp['type']}."
             ))
             total_registered += 1

@@ -80,6 +80,8 @@ def run_step5():
         os.makedirs(dest_dir, exist_ok=True)
         filename = f"ISC_Specimen_Paper_{meta['name'].replace(' ', '_')}_{code}.pdf"
         local_path = os.path.join(dest_dir, filename)
+        # Repo-relative '/' path for the DB (absolute Windows paths break Linux CI).
+        stored_path = f"./isc_class12_science_library/02_specimen_papers/{meta['folder']}/{filename}"
 
         # 1. Local intake verification — must actually be a PDF. A >1KB
         # saved HTML error page was previously recorded as "verified".
@@ -93,14 +95,26 @@ def run_step5():
         if os.path.exists(local_path) and os.path.getsize(local_path) > 1000 and _has_pdf_header(local_path):
             file_hash = compute_sha256(local_path)
             file_size = os.path.getsize(local_path)
+            # Preserve the official download URL recorded earlier instead
+            # of clobbering it with 'local_manual_intake' on re-runs.
+            _conn = sqlite3.connect(DB_PATH)
+            _existing = _conn.execute(
+                "SELECT source_url FROM documents WHERE document_id = ?", (meta["doc_id"],)
+            ).fetchone()
+            _conn.close()
+            _source_url = (
+                _existing[0]
+                if _existing and _existing[0].startswith("http")
+                else "local_manual_intake"
+            )
             record_document({
                 "document_id": meta["doc_id"],
                 "title": f"ISC Class XII {meta['name']} Specimen Question Paper",
                 "subject": meta["name"],
                 "subject_code": code,
                 "year": 2026,
-                "source_url": "local_manual_intake",
-                "file_path": local_path,
+                "source_url": _source_url,
+                "file_path": stored_path,
                 "sha256": file_hash,
                 "file_size_bytes": file_size,
                 "verification_status": "verified",
@@ -134,7 +148,7 @@ def run_step5():
                     "subject_code": code,
                     "year": 2026,
                     "source_url": matched_url,
-                    "file_path": local_path,
+                    "file_path": stored_path,
                     "sha256": file_hash,
                     "file_size_bytes": file_size,
                     "verification_status": "verified",
@@ -153,7 +167,7 @@ def run_step5():
             "subject_code": code,
             "year": 2026,
             "source_url": parent_url,
-            "file_path": local_path,
+            "file_path": stored_path,
             "sha256": None,
             "file_size_bytes": 0,
             "verification_status": "inaccessible",
