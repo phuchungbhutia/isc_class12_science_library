@@ -2,7 +2,7 @@
 
 **An auditable SQLite library and question-extraction pipeline for CISCE ISC Class XII examinations, with a static dashboard you can run locally or browse on GitHub Pages.**
 
-The repository catalogues syllabuses, specimen papers, previous-year papers (2017–2026), pupil-performance analyses, expected-question sets, model sample papers and question banks for six Class XII science subjects. Every document is checksum-audited (SHA-256, `%PDF-` header), text-extracted, split into individual questions with section/marks metadata, mapped to syllabus units, and exported to CSV/JSON/Markdown for the browser viewer. The committed library holds **216 documents (36 per subject)** and **1,504 extracted questions** — numbers you can reproduce from the committed database in under a minute (Quick Start).
+The repository catalogues syllabuses, specimen papers, previous-year papers (2017–2026), pupil-performance analyses, expected-question sets, model sample papers and question banks for six Class XII science subjects. Every document is checksum-audited (SHA-256, `%PDF-` header), text-extracted, split into individual questions with section/marks metadata, mapped to syllabus units, and exported to CSV/JSON/Markdown for the browser viewer. The committed library holds **216 documents (36 per subject)** and **1,367 extracted questions** — numbers you can reproduce from the committed database in under a minute (Quick Start). Since 2026-12-10 the six syllabus slots and three 2026 specimen slots hold genuine CISCE PDFs downloaded from cisce.org (197 verified documents); the rest of the verified corpus is benchmark fixtures generated when CISCE blocked automated downloads.
 
 > **Live dashboard:** <https://phuchungbhutia.github.io/isc_class12_science_library/> (GitHub Pages, served from `main` `/`)
 > **Repository:** <https://github.com/phuchungbhutia/isc_class12_science_library>
@@ -40,11 +40,11 @@ ISC Class XII preparation means tracking syllabuses, specimen papers, a decade o
 | Metric | Value |
 |---|---|
 | Documents catalogued | 216 (36 each for 801, 860, 861, 862, 863, 868) |
-| Verified intact | 188 |
-| Flagged `inaccessible` | 28 — saved HTML error pages, not PDFs (see [troubleshoot.md](troubleshoot.md) §5.1) |
-| Extracted questions | 1,504 (248–256 per subject) |
+| Verified intact | 197 (incl. 9 official CISCE PDFs: 6 syllabuses + 3 specimen papers) |
+| Flagged `inaccessible` | 19 — saved HTML error pages, not PDFs (17 pupil-performance + 2 specimen slots; see [troubleshoot.md](troubleshoot.md) §5.1) |
+| Extracted questions | 1,367 (216–239 per subject; parsed only from question-bearing types) |
 | Document years | 2017–2027 |
-| Syllabus topic buckets | 14 (`phase5_topic_analysis.json`) |
+| Syllabus topic buckets | 17 (`phase5_topic_analysis.json`) |
 
 | Subject code | Subject |
 |---|---|
@@ -60,12 +60,12 @@ The code's subject registry (`SCIENCE_SUBJECTS` in `initialize_repository.py`) a
 ## Features
 
 - **Checksum integrity audit** — `%PDF-` header check, 300-byte floor, SHA-256 recomputation and duplicate detection in `audit_phase3_integrity.py`; writes `integrity_audit_report.json`.
-- **Question extraction** — `pypdf` for binary PDFs with a UTF-8 fallback for benchmark text documents; section (`SECTION A`…), question-number and marks (`[1]`, `(2 marks)`) parsing in `extract_phase4_questions.py`.
+- **Question extraction** — `pypdf` for binary PDFs with a UTF-8 fallback for benchmark text documents; section (`SECTION A`…), question-number and marks (`[1]`, `(2 marks)`) parsing in `extract_phase4_questions.py`. Parsing is scoped to question-bearing types (specimen/PYQ/sample/question-bank/expected); syllabuses and pupil analyses are text-archived only, and specimen instruction lists + answer-key halves are skipped.
 - **Syllabus taxonomy mapping** — keyword-signature mapping to CISCE units (Electrostatics, Optics, Calculus…) plus cognitive-skill/difficulty heuristics in `analyze_phase5_syllabus.py`.
 - **Multi-format export** — document catalog CSV, questions JSON, documents JSON, and a Markdown summary from `export_phase6_library.py`.
 - **CWD-independent execution** — every stage anchors paths at its own `__file__`, so scripts run from any working directory (regression-tested in CI from `/tmp`).
 - **Zero-dependency viewer** — `serve_viewer.py` (threaded, `PORT` env/CLI-configurable) serves the dashboard with `/api/documents`; on GitHub Pages the same `viewer.html` falls back to the static JSON exports.
-- **Test suite + CI** — 8 unit/smoke tests (`tests/test_pipeline.py`) pin CWD-independence, DB path resolution, header checks and viewer-copy sync; CI regenerates all outputs from committed data.
+- **Test suite + CI** — 10 unit/smoke tests (`tests/test_pipeline.py`) pin CWD-independence, DB path resolution, header checks, parser guards (instructions/answer-key/type-scope) and viewer-copy sync; CI regenerates all outputs from committed data.
 
 ## Tech Stack
 
@@ -83,7 +83,7 @@ The code's subject registry (`SCIENCE_SUBJECTS` in `initialize_repository.py`) a
 ```text
 isc_class12_science_library/                 # repo root
 ├── .github/workflows/ci.yml                 # compile + tests + regeneration smoke
-├── tests/test_pipeline.py                   # 8 unit/smoke tests
+├── tests/test_pipeline.py                   # 10 unit/smoke tests
 ├── requirements.txt                         # pypdf>=4.0 (only non-stdlib dep)
 ├── LICENSE                                  # MIT
 ├── README.md  troubleshoot.md               # docs (TROUBLESHOOTING.md redirects here)
@@ -106,16 +106,16 @@ isc_class12_science_library/                 # repo root
 └── isc_class12_science_library/             # data workspace (tracked intentionally)
     ├── viewer.html                          # third viewer copy — must stay identical
     ├── 00_manifests/
-    │   ├── library_database.sqlite          # 216 documents, 1,504 questions
-    │   ├── integrity_audit_report.json      # 188 verified / 28 flagged / 0 duplicates
-    │   ├── phase5_topic_analysis.json       # 14 subject+unit buckets
+    │   ├── library_database.sqlite          # 216 documents, 1,367 questions
+    │   ├── integrity_audit_report.json      # 197 verified / 19 flagged / 0 duplicates
+    │   ├── phase5_topic_analysis.json       # 17 subject+unit buckets
     │   └── exports/                         # catalog CSV, questions+documents JSON, summary MD
     ├── 01_syllabus_and_regulations/         # 18 files
     ├── 02_specimen_papers/                  # 24 files
     ├── 03_previous_year_papers/             # 102 files (2017–2026)
     ├── 04_pupil_performance_analysis/       # 30 files
     ├── 05_expected_papers/                  # 12 files
-    ├── 05_extracted_question_bank/native_text/  # 188 extracted texts (ocr_processed/ empty)
+    ├── 05_extracted_question_bank/native_text/  # 197 extracted texts (ocr_processed/ empty)
     ├── 06_sample_papers/                    # 18 files
     └── 07_question_banks/                   # 12 files
 ```
@@ -154,7 +154,7 @@ python serve_viewer.py 8080
 # → http://localhost:8080
 ```
 
-Expected smoke output: `Ran 8 tests … OK`, audit summary `216 entries / 188 verified / 28 corrupted-flagged / 0 duplicates`, extraction `1504 questions`.
+Expected smoke output: `Ran 10 tests … OK`, audit summary `216 entries / 197 verified / 19 corrupted-flagged / 0 duplicates`, extraction rebuilding the questions table to 1,367 rows.
 
 ## Deployment Workflow
 
@@ -220,9 +220,9 @@ Convention: Conventional Commits (`feat:`, `fix:`, `docs:`, `chore:`), imperativ
 
 ## Tutorials & Use Cases
 
-1. **Reproduce the published numbers** — run Quick Start; `audit_phase3_integrity.py` should report 188 verified / 28 flagged / 0 duplicates over 216 entries, and extraction should re-register exactly 1,504 questions.
+1. **Reproduce the published numbers** — run Quick Start; `audit_phase3_integrity.py` should report 197 verified / 19 flagged / 0 duplicates over 216 entries, and extraction should rebuild exactly 1,367 question rows (0 from syllabus/pupil-performance documents).
 2. **Add a new official paper manually** — download it from `cisce.org` in your browser (automated fetches usually get Cloudflare HTML), drop it into the matching folder under `isc_class12_science_library/` (e.g. `03_previous_year_papers/861_physics/…`), then run `python run_pipeline.py` (or just the audit+extract+analyze+export stages) and commit the regenerated manifests.
-3. **Topic weightage for revision** — open `isc_class12_science_library/00_manifests/phase5_topic_analysis.json` (14 buckets) or the dashboard's Topics tab; buckets include `860:Calculus`, `861:Optics`, etc.
+3. **Topic weightage for revision** — open `isc_class12_science_library/00_manifests/phase5_topic_analysis.json` (17 buckets) or the dashboard's Topics tab; buckets include `860:Calculus`, `861:Optics`, etc.
 4. **Query the catalog in a spreadsheet** — `00_manifests/exports/document_catalog_export.csv` is spreadsheet-ready; `questions_database_export.json` feeds any custom analysis (filter by `subject_code`, `chapter`, `marks`).
 
 ## Resources
@@ -253,7 +253,7 @@ Live charts: [commit activity](https://github.com/phuchungbhutia/isc_class12_sci
 
 4. Generated files (`00_manifests/**`, exports, audit report) are regenerated by their scripts, never hand-edited. Keep `viewer.html`, `index.html` and `isc_class12_science_library/viewer.html` byte-identical.
 5. Issues: check [troubleshoot.md](troubleshoot.md) first; include the exact error text, the script you ran, and your CWD.
-6. PRs: small, one concern, CI green, and mention whether regenerated data changed the 216/188/28/1504 counts (and why).
+6. PRs: small, one concern, CI green, and mention whether regenerated data changed the 216/197/19/1367 counts (and why).
 
 ## License
 
@@ -279,5 +279,5 @@ Live charts: [commit activity](https://github.com/phuchungbhutia/isc_class12_sci
 - [x] Badges resolve: CI badge ⇔ `.github/workflows/ci.yml` committed; license ⇔ `LICENSE`; stars/forks/issues are live repo shields
 - [x] Commands copied from real scripts (`serve_viewer.py` PORT handling, `run_pipeline.py` step list, test command)
 - [x] Tree matches the committed tree at `f7658e3`-plus-docs; counts verified against `library_database.sqlite` on 2026-12-10
-- [x] Assumptions stated: MIT license (replaces an unlicensed "Academic Use Only" badge), Python 3.12 CI-tested (3.10+ untested), committed library covers 6 of the 9 registered subjects, 28 flagged files are HTML placeholders kept for honesty, no vendored `skills/` (this pipeline wasn't built with agent skills)
+- [x] Assumptions stated: MIT license (replaces an unlicensed "Academic Use Only" badge), Python 3.12 CI-tested (3.10+ untested), committed library covers 6 of the 9 registered subjects, 19 flagged files remain HTML placeholders kept for honesty (9 slots replaced with official PDFs 2026-12-10; pupil-performance 2023–25 pages do not exist on cisce.org — only 2018 + 2026 pages), no vendored `skills/` (this pipeline wasn't built with agent skills)
 </details>

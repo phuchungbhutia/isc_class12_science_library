@@ -149,16 +149,20 @@ Migrated and extended 2026-12-10 from the original `TROUBLESHOOTING.md` (now a r
 
 ## 5. Data pipeline
 
-### 5.1 CISCE serves HTML, not PDFs, to automated clients — 28 files are placeholders
+### 5.1 CISCE serves HTML, not PDFs, to automated clients — placeholders (28 → 19)
 
-- **Problem:** Audit flags 28 of 216 documents `inaccessible` / "Corrupted or truncated PDF", including all six `ISC_Syllabus_<Subject>.pdf` files (~302,804 bytes each — suspiciously identical sizes).
-- **Cause:** `cisce.org` answers automated downloads with Cloudflare HTML pages. Those bytes were saved with `.pdf` names. The audit is *correct*: the files start with `<!DOCTYPE html>`, not `%PDF-`.
-- **Fix:** None applied to the data — deliberately. Deleting or "fixing" them by hand would falsify the audit trail. The 28 slots (6 syllabuses, 5 specimen papers, 17 pupil-performance analyses) stay flagged `inaccessible` until real PDFs are placed by a human browser download (§Tutorials in README). `TestPdfHeader` pins both behaviours: benchmark text-PDF passes, HTML placeholder fails.
+- **Problem:** Audit flagged 28 of 216 documents `inaccessible` / "Corrupted or truncated PDF", including all six `ISC_Syllabus_<Subject>.pdf` files (~302,804 bytes each — suspiciously identical sizes).
+- **Cause:** The old direct URLs (`/wp-content/uploads/2024/05/<code>-<Subject>.pdf`) now return CISCE's 404 HTML template, and those bytes had been saved with `.pdf` names. The audit was *correct*: the files start with `<!DOCTYPE html>`, not `%PDF-`. The site was restructured — current files live under `/wp-content/uploads/2025/04/…` etc., linked from year pages such as `/regulations-and-syllabus-isc-2027/` and `/specimen-question-papers-isc-class-xii-2026/`. (Bonus bug found: `/specimen-question-papers-isc/` redirects to the Class **XI** 2019 page, so step 5 was harvesting the wrong class.)
+- **Fix (2026-12-10):** With a browser User-Agent the current index pages return 200. Downloaded, verified (`%PDF-` + pypdf text shows the right subject/year), and installed **9 official PDFs** into their slots (DB `source_url` updated; audit recomputed SHA/size/status):
+  - 6 syllabuses (`DOC-SYL-*`) from `/regulations-and-syllabus-isc-2026/`: English XI-XII, Mathematics-XII-Revised, Physics XI-XII-Revised, Chemistry-XII-Revised, Biology-XII-Revised, Computer-Science XI-XII.
+  - 3 specimen papers (`DOC-SPEC-26-860/862/863`) from `/specimen-question-papers-isc-class-xii-2026/`: `860-MATHEMATICS-SQP-AK.pdf`, `862A-CHEMISTRY-PAPER-1-SQP-AK.pdf`, `863A-BIOLOGY-PAPER-1-SQP-AK.pdf`.
+  - `ingest_step4_syllabuses.py` URLs updated to the live 2027-page files + browser UA; `ingest_step5_specimens.py` parent URL fixed to the Class XII 2026 page and its local-intake branch now requires a real `%PDF-` header.
+- **Remaining 19 flagged (honest):** specimen 2026 for 801/868 (the XII-2026 page lists only 13 subjects — 801/868 not published there as of 2026-12-10) and 17 pupil-performance slots for 2023–2025. Site search shows ISC pupil-performance pages exist only for **2018** and **2026**; the 2018 page's PDFs were downloaded and content-verified as *Year 2018* analyses for all six subjects — real, but a different year than the 2023–25 slots, so they were **not** slotted in under false years. They stay flagged `inaccessible` until correct-year PDFs are placed. `TestPdfHeader` pins both behaviours: benchmark text-PDF passes, remaining HTML placeholder fails.
 
 ### 5.2 Benchmark text-PDFs vs real PDFs
 
 - **Problem:** Most committed "PDFs" are plain text starting with `%PDF-1.4 Benchmark Simulated Document…`. `pypdf` chokes (see §2.2), and newcomers assume the extraction is broken.
-- **Cause:** When CISCE blocked downloads, `auto_download_or_provision.py`/`generate_benchmark_sample.py` provisioned syllabus-shaped text fixtures so indent/extract/analyze stages could be developed and tested end-to-end (1,504 questions).
+- **Cause:** When CISCE blocked downloads, `auto_download_or_provision.py`/`generate_benchmark_sample.py` provisioned syllabus-shaped text fixtures so indent/extract/analyze stages could be developed and tested end-to-end (1,504 questions at the time; current contract in §6.1).
 - **Fix:** Working as intended. Phase 4 tries `pypdf` first, then UTF-8 text. Real binary PDFs dropped into the folders take the pypdf path automatically. Fixtures are fixtures — don't present their questions as official CISCE content.
 
 ### 5.3 Audit threshold and the misleading reason string
@@ -167,7 +171,18 @@ Migrated and extended 2026-12-10 from the original `TROUBLESHOOTING.md` (now a r
 - **Cause:** One combined reason string for two checks.
 - **Fix:** Threshold is 300 bytes (kept); read the reason as "below threshold **or** missing header" — check the file's first bytes (`%PDF-`?) before debugging further.
 
-### 5.4 Rebuild the database from scratch
+### 5.4 Real PDFs pollute the question bank unless parsing is scoped/guarded
+
+- **Problem:** Installing the §5.1 official PDFs and re-running extraction naively would have grown the bank from 1,504 to ~2,000 rows, mostly junk: each real syllabus yielded 41–79 fake "questions" (`1. To enable candidates to acquire knowledge…`, unit tables), and combined specimen papers (SQP+AK) yielded instruction items (`1. You are allowed… reading time`) plus a full duplicate answer-key half.
+- **Cause:** The parser treated every anchored-numbered line as a question start and parsed *every* verified document type, including syllabuses and pupil analyses.
+- **Fix (in `extract_phase4_questions.py`, pinned by `TestParseQuestions`):**
+  1. **Type scope** — only `QUESTION_BEARING_TYPES` (specimen/PYQ/sample/question-bank/expected) are parsed; syllabuses + pupil-performance analyses are still text-extracted to `native_text/` as references. (Side effect: ~200 benchmark syllabus/pupil junk questions left the bank — intended.)
+  2. **Instruction guard** — bare numbered-list matches (`3. …`) count as question starts only after a SECTION heading or explicit `Question N` has been seen (`anchored` flag).
+  3. **Answer-key stop** — parsing breaks at an `ANSWER KEY` line (combined SQP+AK files).
+  4. **Full rebuild** — `DELETE FROM questions` at extraction start, so documents that stop being parsed can't linger via `INSERT OR REPLACE`.
+  Result on the real specimen PDFs: 22/23/18 clean questions (was 58/62/48), 0 questions from syllabus/pupil docs, bank = 1,367 rows (console counts parsed appends, 1,368 — one REPLACE collision; DB/export row count is the contract).
+
+### 5.5 Rebuild the database from scratch
 
 - **Problem:** DB desync / duplicate questions after manual file moves.
 - **Fix:**
@@ -178,7 +193,7 @@ Migrated and extended 2026-12-10 from the original `TROUBLESHOOTING.md` (now a r
   python run_pipeline.py
   ```
 
-  Warning: ingest stages re-download from `cisce.org` (see §5.1 — expect HTML placeholders), and `auto_download_or_provision.py` re-provisions benchmarks. Back up the committed DB first if you value the 1,504-question state over a fresh crawl.
+  Warning: ingest stages re-download from `cisce.org` (see §5.1), and `auto_download_or_provision.py` re-provisions benchmarks. Back up the committed DB first if you value the 1,367-question mixed corpus (197 verified incl. 9 official PDFs) over a fresh crawl.
 
 ---
 
@@ -187,7 +202,7 @@ Migrated and extended 2026-12-10 from the original `TROUBLESHOOTING.md` (now a r
 ### 6.1 Regenerated counts are the QA contract
 
 - **Problem:** Hand-edited exports/report drift from the DB with no alarm.
-- **Fix:** The numbers **216 documents / 188 verified / 28 inaccessible / 0 duplicates / 1,504 questions / 14 topic buckets** are the regression contract. `extract_phase4_questions.py` deletes and re-inserts the `questions` table each run, so re-running must reproduce exactly 1,504. CI asserts non-empty outputs + viewer `cmp` equality; `TestServeViewerApi` asserts `/api/documents` returns rows with `verification_status`.
+- **Fix:** The numbers **216 documents / 197 verified / 19 inaccessible / 0 duplicates / 1,367 questions / 17 topic buckets** are the regression contract (updated 2026-12-10 after the official-PDF pass, §5.1/§5.4). `extract_phase4_questions.py` deletes and rebuilds the `questions` table each run, so re-running must reproduce exactly 1,367 rows with 0 questions from syllabus/pupil-performance documents. CI asserts non-empty outputs + viewer `cmp` equality; `TestServeViewerApi` asserts `/api/documents` returns rows with `verification_status`.
 
 ### 6.2 No `fps`/`blackdetect`-style tooling needed here
 
@@ -231,4 +246,4 @@ Migrated and extended 2026-12-10 from the original `TROUBLESHOOTING.md` (now a r
 
 ---
 
-*Last updated 2026-12-10 alongside the CWD-independence + viewer-Pages repair (`cbda6b3`, `f7658e3`). Add an entry whenever a problem costs more than 15 minutes to diagnose.*
+*Last updated 2026-12-10 alongside the CWD-independence + viewer-Pages repair and the official-PDF replacement pass (§5.1/§5.4). Add an entry whenever a problem costs more than 15 minutes to diagnose.*
