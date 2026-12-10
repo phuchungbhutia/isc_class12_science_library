@@ -61,7 +61,10 @@ def record_document(record: dict) -> None:
 
 def run_step5():
     print("[STEP 5] Discovering & Ingesting ISC Class XII Science Specimen Papers...")
-    parent_url = "https://cisce.org/specimen-question-papers-isc/"
+    # NOTE: /specimen-question-papers-isc/ now redirects to the Class XI 2019
+    # page (wrong class!). The Class XII 2026 page is the live index,
+    # found via site search 2026-12-10 (troubleshoot.md 5.1).
+    parent_url = "https://cisce.org/specimen-question-papers-isc-class-xii-2026/"
     
     html_content = ""
     req = urllib.request.Request(parent_url, headers=BROWSER_HEADERS)
@@ -78,8 +81,16 @@ def run_step5():
         filename = f"ISC_Specimen_Paper_{meta['name'].replace(' ', '_')}_{code}.pdf"
         local_path = os.path.join(dest_dir, filename)
 
-        # 1. Local intake verification
-        if os.path.exists(local_path) and os.path.getsize(local_path) > 1000:
+        # 1. Local intake verification — must actually be a PDF. A >1KB
+        # saved HTML error page was previously recorded as "verified".
+        def _has_pdf_header(p):
+            try:
+                with open(p, "rb") as fh:
+                    return fh.read(5).startswith(b"%PDF-")
+            except OSError:
+                return False
+
+        if os.path.exists(local_path) and os.path.getsize(local_path) > 1000 and _has_pdf_header(local_path):
             file_hash = compute_sha256(local_path)
             file_size = os.path.getsize(local_path)
             record_document({

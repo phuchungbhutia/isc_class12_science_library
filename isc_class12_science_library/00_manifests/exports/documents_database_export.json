@@ -83,9 +83,9 @@
     "subject_code": "801",
     "year": 2026,
     "document_type": "official_syllabus",
-    "verification_status": "inaccessible",
-    "sha256": "23a2615e362dd99e96cef31f95ad6a6104660ea0c170c6b8ccbdcdf326a69d79",
-    "file_size_bytes": 300722
+    "verification_status": "verified",
+    "sha256": "83afdba5e36a42155321a745ada4d19a9020d0c12d491403d0bfe3b6f63cfc39",
+    "file_size_bytes": 277550
   },
   {
     "document_id": "DOC-PYQ-2026-801",
@@ -479,9 +479,9 @@
     "subject_code": "860",
     "year": 2026,
     "document_type": "official_syllabus",
-    "verification_status": "inaccessible",
-    "sha256": "8df8bed3d8530f3ea369f9059265b450945324f5fe9fab7a1035288e4b584e44",
-    "file_size_bytes": 300722
+    "verification_status": "verified",
+    "sha256": "086522418c3e5c60f2a976fb5adf09d6caea934c61c65ab265c5351dcc2540f4",
+    "file_size_bytes": 313955
   },
   {
     "document_id": "DOC-PYQ-2026-860",
@@ -545,9 +545,9 @@
     "subject_code": "860",
     "year": 2026,
     "document_type": "specimen_paper",
-    "verification_status": "inaccessible",
-    "sha256": "65e1ec086af2c7e3f2f37c5af8279661cc088ba65a7d8576c497ed6a74fdcd4b",
-    "file_size_bytes": 309384
+    "verification_status": "verified",
+    "sha256": "81ebc25e4dde85e5e2d668b2d0d6bed845a9b899044edd70a9027ce69730a2dc",
+    "file_size_bytes": 1234122
   },
   {
     "document_id": "DOC-860-SPEC-26",
@@ -875,9 +875,9 @@
     "subject_code": "861",
     "year": 2026,
     "document_type": "official_syllabus",
-    "verification_status": "inaccessible",
-    "sha256": "80f2a302f25c2c8b767b3f11bb57d522b463e1d8ac613d8c7bdfddd9764c236b",
-    "file_size_bytes": 300722
+    "verification_status": "verified",
+    "sha256": "e9e898777f360da71605da8a04b299902e7c7fd9e9efe8343f436e6c77a95589",
+    "file_size_bytes": 531416
   },
   {
     "document_id": "DOC-PYQ-2026-861",
@@ -1271,9 +1271,9 @@
     "subject_code": "862",
     "year": 2026,
     "document_type": "official_syllabus",
-    "verification_status": "inaccessible",
-    "sha256": "372ef9e5f7fe1ebc7e797ce9b197adad7556eb7b44d7ef6f99852ff0e520ab55",
-    "file_size_bytes": 300722
+    "verification_status": "verified",
+    "sha256": "c4d28cc455d7e49d2f4a1d90831f3e4e206b3f66e2247649deb477ecf5e5a448",
+    "file_size_bytes": 959655
   },
   {
     "document_id": "DOC-PYQ-2026-862",
@@ -1337,9 +1337,9 @@
     "subject_code": "862",
     "year": 2026,
     "document_type": "specimen_paper",
-    "verification_status": "inaccessible",
-    "sha256": "783f5155771b5513ae48e25c4deaaa0897ffd12c46e3988ebbe23f7da6b2c32b",
-    "file_size_bytes": 309384
+    "verification_status": "verified",
+    "sha256": "847d266c5ef98e1611679067a01163eb66a3b97040013305c8527a5a78dd1e81",
+    "file_size_bytes": 792783
   },
   {
     "document_id": "DOC-862-SPEC-26",
@@ -1667,9 +1667,9 @@
     "subject_code": "863",
     "year": 2026,
     "document_type": "official_syllabus",
-    "verification_status": "inaccessible",
-    "sha256": "8b474a56873b845506fe868822e4c5ac93f328526475af949526b33dc17549c1",
-    "file_size_bytes": 300722
+    "verification_status": "verified",
+    "sha256": "39f72107406ff19da0e6ab3a802f7e88b76ccfd683b2cd13de46c4e81f43948b",
+    "file_size_bytes": 1115547
   },
   {
     "document_id": "DOC-PYQ-2026-863",
@@ -1733,9 +1733,9 @@
     "subject_code": "863",
     "year": 2026,
     "document_type": "specimen_paper",
-    "verification_status": "inaccessible",
-    "sha256": "de2e779e881be7dee2e869a7e7189c1277972ccc599526afc5583e9d54a3075f",
-    "file_size_bytes": 309384
+    "verification_status": "verified",
+    "sha256": "cd0fa227e485bef6092c5ae1e1443c4e789c79620c0d9526482e7d70e63b5608",
+    "file_size_bytes": 1049469
   },
   {
     "document_id": "DOC-863-SPEC-26",
@@ -2063,9 +2063,9 @@
     "subject_code": "868",
     "year": 2026,
     "document_type": "official_syllabus",
-    "verification_status": "inaccessible",
-    "sha256": "36ad63427fec9540f495fb375b7a710ff6854f718a1d51d8e0e7bded53bf7b7f",
-    "file_size_bytes": 300722
+    "verification_status": "verified",
+    "sha256": "a52b0eec59f52760e8a8aa0e8b47a2f2fa1f2da847949deb75f5a791306c793b",
+    "file_size_bytes": 378457
   },
   {
     "document_id": "DOC-PYQ-2026-868",

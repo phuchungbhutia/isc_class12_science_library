@@ -29,6 +29,19 @@ QUESTION_START_PATTERN = re.compile(
 MARKS_PATTERN = re.compile(r'\[(\d{1,2})\]|\((\d{1,2})\s*marks?\)', re.IGNORECASE)
 SECTION_PATTERN = re.compile(r'^\s*SECTION\s+([A-D])', re.IGNORECASE)
 
+# Only question-bearing document types are parsed for questions. Syllabuses
+# and pupil-performance analyses are still text-extracted (native_text/) as
+# references, but their numbered lists ("1. To enable candidates…", unit
+# tables) are not questions — parsing them yielded 41-79 junk rows per real
+# syllabus PDF (see troubleshoot.md 5.4).
+QUESTION_BEARING_TYPES = {
+    "specimen_paper",
+    "previous_year_paper",
+    "sample_paper",
+    "question_bank",
+    "expected_questions",
+}
+
 REPO_ROOT = os.path.dirname(BASE_DIR)
 
 def resolve_doc_path(stored_path: str) -> str:
@@ -80,6 +93,11 @@ def parse_questions_from_text(raw_text: str, doc_id: str, code: str, year: int) 
     current_q_num = None
     current_q_text = []
     current_marks = None
+    # Numbered-list matches ("3. …") only count as question starts after a
+    # SECTION heading or an explicit "Question N" has been seen. Before
+    # that they are instructions ("1. You are allowed… reading time") on
+    # real specimen/PYQ papers (troubleshoot.md 5.4).
+    anchored = False
 
     def flush_question():
         nonlocal current_q_num, current_q_text, current_marks
@@ -111,13 +129,25 @@ def parse_questions_from_text(raw_text: str, doc_id: str, code: str, year: int) 
         if not clean_line:
             continue
 
+        # Combined specimen papers (SQP+AK) append an answer key after the
+        # paper; everything from there is solutions, not questions.
+        if len(clean_line) < 80 and re.search(r"ANSWER KEY", clean_line, re.IGNORECASE):
+            break
+
         sec_match = SECTION_PATTERN.match(clean_line)
         if sec_match:
             flush_question()
+            anchored = True
             current_section = f"Section {sec_match.group(1).upper()}"
             continue
 
         q_match = QUESTION_START_PATTERN.match(clean_line)
+        if q_match and q_match.group(3) is not None and not anchored:
+            # Bare numbered list before any SECTION/Question heading:
+            # instructions block, not a question.
+            continue
+        if q_match and q_match.group(3) is None:
+            anchored = True
         if q_match:
             flush_question()
             current_q_num = next(g for g in q_match.groups() if g is not None)
@@ -157,6 +187,12 @@ def run_phase4_extraction():
     os.makedirs(NATIVE_DIR, exist_ok=True)
     os.makedirs(OCR_DIR, exist_ok=True)
 
+    # Full rebuild: extraction is the source of truth for the questions
+    # table. Without this, rows from documents that stop being parsed
+    # (e.g. type-scope change below) would linger via INSERT OR REPLACE.
+    cur.execute("DELETE FROM questions;")
+    conn.commit()
+
     for doc_id, code, year, path, doc_type in verified_docs:
         ext_result = extract_text_from_pdf(resolve_doc_path(path))
         
@@ -164,6 +200,11 @@ def run_phase4_extraction():
         txt_path = os.path.join(target_dir, f"{doc_id}_extracted.txt")
         with open(txt_path, "w", encoding="utf-8") as f:
             f.write(ext_result["combined_text"])
+
+        if doc_type not in QUESTION_BEARING_TYPES:
+            # Reference material (syllabuses, pupil-performance analyses):
+            # text is archived above, but no questions are parsed from it.
+            continue
 
         extracted_questions = parse_questions_from_text(
             ext_result["combined_text"], doc_id, code, year or 2026

@@ -2,38 +2,56 @@
   "801:Unclassified / General": {
     "subject_code": "801",
     "unit": "Unclassified / General",
-    "question_count": 248,
-    "total_marks": 589
+    "question_count": 216,
+    "total_marks": 513
+  },
+  "860:Algebra & Matrices": {
+    "subject_code": "860",
+    "unit": "Algebra & Matrices",
+    "question_count": 2,
+    "total_marks": 7
   },
   "860:Calculus": {
     "subject_code": "860",
     "unit": "Calculus",
-    "question_count": 40,
-    "total_marks": 160
+    "question_count": 36,
+    "total_marks": 142
+  },
+  "860:Probability": {
+    "subject_code": "860",
+    "unit": "Probability",
+    "question_count": 2,
+    "total_marks": 10
   },
   "860:Relations & Functions": {
     "subject_code": "860",
     "unit": "Relations & Functions",
-    "question_count": 12,
-    "total_marks": 24
+    "question_count": 17,
+    "total_marks": 45
   },
   "860:Unclassified / General": {
     "subject_code": "860",
     "unit": "Unclassified / General",
-    "question_count": 204,
-    "total_marks": 424
+    "question_count": 178,
+    "total_marks": 379
+  },
+  "860:Vectors & 3D Geometry": {
+    "subject_code": "860",
+    "unit": "Vectors & 3D Geometry",
+    "question_count": 3,
+    "total_marks": 11
   },
   "861:Alternating Current": {
     "subject_code": "861",
     "unit": "Alternating Current",
-    "question_count": 32,
-    "total_marks": 96
+    "question_count": 28,
+    "total_marks": 84
   },
   "861:Current Electricity": {
     "subject_code": "861",
     "unit": "Current Electricity",
-    "question_count": 13,
-    "total_marks": 27
+    "question_count": 12,
+    "total_marks": 25
   },
   "861:Electrostatics": {
     "subject_code": "861",
@@ -62,25 +80,25 @@
   "861:Unclassified / General": {
     "subject_code": "861",
     "unit": "Unclassified / General",
-    "question_count": 206,
-    "total_marks": 474
+    "question_count": 179,
+    "total_marks": 412
   },
   "862:Unclassified / General": {
     "subject_code": "862",
     "unit": "Unclassified / General",
-    "question_count": 248,
-    "total_marks": 589
+    "question_count": 239,
+    "total_marks": 575
   },
   "863:Unclassified / General": {
     "subject_code": "863",
     "unit": "Unclassified / General",
-    "question_count": 248,
-    "total_marks": 589
+    "question_count": 234,
+    "total_marks": 564
   },
   "868:Unclassified / General": {
     "subject_code": "868",
     "unit": "Unclassified / General",
-    "question_count": 248,
-    "total_marks": 589
+    "question_count": 216,
+    "total_marks": 513
   }
 }

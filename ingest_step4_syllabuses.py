@@ -11,14 +11,18 @@ import urllib.request
 import urllib.error
 from initialize_repository import BASE_DIR, DB_PATH, compute_sha256
 
-# Official CISCE publication registry for Class XII Science Syllabuses
+# Official CISCE publication registry for Class XII Science Syllabuses.
+# URLs updated 2026-12-10: the old /wp-content/uploads/2024/05/<code>-<Subject>.pdf
+# pattern returns 404 HTML pages (the 28 "corrupt" placeholders in the DB).
+# These are the live files linked from
+# https://cisce.org/regulations-and-syllabus-isc-2027/ (verified %PDF-).
 SYLLABUS_TARGETS = [
     {
         "doc_id": "DOC-SYL-27-860",
         "subject": "Mathematics",
         "code": "860",
         "year": 2027,
-        "url": "https://cisce.org/wp-content/uploads/2024/05/860-Mathematics.pdf",
+        "url": "https://cisce.org/wp-content/uploads/2025/04/17.-ISC-Mathematics.pdf",
         "rel_path": "01_syllabus_and_regulations/860_mathematics/ISC_2027_Syllabus_Mathematics_860.pdf"
     },
     {
@@ -26,7 +30,7 @@ SYLLABUS_TARGETS = [
         "subject": "Physics",
         "code": "861",
         "year": 2027,
-        "url": "https://cisce.org/wp-content/uploads/2024/05/861-Physics.pdf",
+        "url": "https://cisce.org/wp-content/uploads/2026/02/ISC-2027-Physics.pdf",
         "rel_path": "01_syllabus_and_regulations/861_physics/ISC_2027_Syllabus_Physics_861.pdf"
     },
     {
@@ -34,7 +38,7 @@ SYLLABUS_TARGETS = [
         "subject": "Chemistry",
         "code": "862",
         "year": 2027,
-        "url": "https://cisce.org/wp-content/uploads/2024/05/862-Chemistry.pdf",
+        "url": "https://cisce.org/wp-content/uploads/2025/04/19.-ISC-Chemistry-1.pdf",
         "rel_path": "01_syllabus_and_regulations/862_chemistry/ISC_2027_Syllabus_Chemistry_862.pdf"
     },
     {
@@ -42,7 +46,7 @@ SYLLABUS_TARGETS = [
         "subject": "Biology",
         "code": "863",
         "year": 2027,
-        "url": "https://cisce.org/wp-content/uploads/2024/05/863-Biology.pdf",
+        "url": "https://cisce.org/wp-content/uploads/2025/04/20.-ISC-Biology.pdf",
         "rel_path": "01_syllabus_and_regulations/863_biology/ISC_2027_Syllabus_Biology_863.pdf"
     },
     {
@@ -50,7 +54,7 @@ SYLLABUS_TARGETS = [
         "subject": "Computer Science",
         "code": "868",
         "year": 2027,
-        "url": "https://cisce.org/wp-content/uploads/2024/05/868-Computer-Science.pdf",
+        "url": "https://cisce.org/wp-content/uploads/2025/04/25.-ISC-Computer-Science.doc.pdf",
         "rel_path": "01_syllabus_and_regulations/868_computer_science/ISC_2027_Syllabus_ComputerScience_868.pdf"
     },
     {
@@ -58,7 +62,7 @@ SYLLABUS_TARGETS = [
         "subject": "English Language",
         "code": "801",
         "year": 2027,
-        "url": "https://cisce.org/wp-content/uploads/2024/05/801-English-Language.pdf",
+        "url": "https://cisce.org/wp-content/uploads/2025/04/2.-ISC-English.pdf",
         "rel_path": "01_syllabus_and_regulations/801_english_language/ISC_2027_Syllabus_English_Language_801.pdf"
     }
 ]
@@ -68,7 +72,12 @@ def harvest_step4():
     conn = sqlite3.connect(DB_PATH)
     cur = conn.cursor()
 
-    headers = {"User-Agent": "ISC-Academic-Researcher/1.0 (Polite Local Academic Retrieval)"}
+    # Browser-like UA: CISCE serves its 404/HTML template to non-browser UAs.
+    headers = {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
+        "Accept": "application/pdf,*/*;q=0.8",
+        "Referer": "https://cisce.org/",
+    }
 
     for item in SYLLABUS_TARGETS:
         full_dest = os.path.join(BASE_DIR, item["rel_path"])

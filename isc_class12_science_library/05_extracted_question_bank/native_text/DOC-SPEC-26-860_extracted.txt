@@ -1,0 +1,1575 @@
+ 
+---------------------------------------------------------------------------------------------------------------------- 
+ISC (CLASS XII) SPECIMEN QUESTION PAPER 2026 
+1 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+MATHEMATICS 
+ 
+Maximum Marks: 80 
+Time Allotted: Three Hours 
+Reading Time: Additional Fifteen minutes 
+ 
+Instructions to Candidates 
+1. You are allowed an additional fifteen minutes for only reading the paper. 
+2. You must NOT start writing during reading time. 
+3. The question paper has 14 printed pages. 
+4. The Question Paper is divided into three sections and has 22 questions in all. 
+5. Section A is compulsory and has fourteen questions. 
+6. You are required to attempt all questions either from Section B or Section C. 
+7. Section B and Section C have four questions each. 
+8. Internal choices have been provided in two questions of 2 marks, two 
+questions of 4 marks and two questions of 6 marks in Section A.  
+9. Internal choices have been provided in one question of 2 marks and one 
+question of 4 marks each in Section B and Section C. 
+10. While attempting Multiple Choice Questions in Section A, B and C, you 
+are required to write only ONE option as the answer. 
+11. The intended marks for questions or parts of questions are given in the 
+brackets []. 
+12. All workings, including rough work, should be done on the same page as, and 
+adjacent to, the rest of the answer. 
+13. Mathematical tables and graph papers are provided. 
+Instruction to Supervising Examiner  
+1. Kindly read aloud the instructions given above to all the candidates present in 
+the examination hall. 
+ 
+
+ 
+---------------------------------------------------------------------------------------------------------------------- 
+    ISC (CLASS XII) SPECIMEN QUESTION PAPER 2026 
+2 
+Note: The Specimen Question Paper in the subject provides a realistic format of the                
+Board Examination Question Paper and should be used as a practice tool. The questions for the 
+Board Examination can be set from any part of the syllabus, though the format of the Board 
+Examination Question Paper will remain the same as that of the Specimen Question Paper.      
+The weightage allocated to various topics, as given in the syllabus, will be strictly adhered to. 
+SECTION A - 65 MARKS 
+Question 1  
+In subparts (i) to (xi) choose the correct options and in subparts (xii) to (xv), answer the 
+questions as instructed. 
+ 
+(i) If A and B are square matrices of order 3, A is non-singular matrix and AB = O, 
+then the matrix B is:                                                                        (Understanding) 
+[1]    
+ (a) unit matrix  
+ (b) Scalar matrix  
+ (c) non-singular matrix  
+ (d) null matrix  
+(ii) If 𝑚 and 𝑛 are respectively the order and degree of the differential equation  
+𝑑
+𝑑𝑥 (
+𝑑𝑦
+𝑑𝑥)
+3
+= 0  then the value of (𝑚 − 𝑛) is:                                                (Recall)                                                    
+[1] 
+ (a) 0                                                                                           
+ (b) 1     
+ (c) 2       
+ (d) 3  
+(iii) The derivative of 𝑥𝑦 =  𝑐2 with respect to 𝑥 is:                            (Understanding) [1] 
+ (a) 𝑑𝑦
+𝑑𝑥 = 2𝑐 − 𝑦 𝑥   
+ (b) 𝑑𝑦
+𝑑𝑥 = 𝑐2 𝑥2  
+ (c) 𝑑𝑦
+𝑑𝑥 = −𝑦 𝑥   
+ (d) 𝑑𝑦
+𝑑𝑥 = 𝑦 𝑥 
+ 
+ 
+ 
+ 
+ 
+ 
+---------------------------------------------------------------------------------------------------------------------- 
+ ISC (CLASS XII) SPECIMEN QUESTION PAPER 2026 
+3 
+ 
+(iv) Consider ∆= |
+2𝑎 2𝑏 2𝑐
+2𝑒 𝑓 𝑔
+2𝑖 𝑗 𝑘
+| 
+Assertion: The value of ∆ = 4 × |
+𝑎 𝑏 𝑐
+𝑒 𝑓 𝑔
+𝑖 𝑗 𝑘
+| 
+Reason:  If all elements of one row or one column of a determinant are multiplied 
+by a scalar, 𝑘 then the value of the determinant is multiplied by 𝑘.         (Analysis)       
+[1] 
+ Which of the following is correct?  
+ (a) Both Assertion and Reason are true, and Reason is the correct explanation for 
+Assertion. 
+ 
+ (b) Both Assertion and Reason are true, but Reason is not the correct explanation 
+for Assertion. 
+ 
+ (c) Assertion is true and Reason is false.  
+ (d) Assertion is false and Reason is true.   
+(v) Five numbers 𝑥1,  𝑥2, 𝑥3, 𝑥4, 𝑥5 are randomly selected from the numbers 1, 2, 3, 
+……., 18 and are arranged in the increasing order such that 𝑥1 < 𝑥2 < 𝑥3 < 𝑥4 < 𝑥5.  
+What is the probability that    𝑥2= 7 and 𝑥4 = 11?                          (Application) 
+[1] 
+ (a) 26
+51   
+ (b) 3
+104   
+ (c) 1
+68   
+ (d) 1
+34   
+(vi) 
+If 𝐴 = (
+𝑎 0 0
+0 𝑎 0
+0 0 𝑎
+), then 𝐴𝑛  equals to                                           (Understanding)    [1] 
+ (a) 
+(
+𝑎𝑛 0 0
+0 𝑎𝑛 0
+0 0 𝑎𝑛
+) 
+ 
+ (b) 
+(
+𝑎 0 0
+0 𝑎𝑛 0
+0 0 𝑎
+) 
+ 
+ (c) 
+(
+𝑎𝑛 0 0
+0 𝑎 0
+0 0 𝑎𝑛
+) 
+ 
+ (d) 
+(
+𝑛𝑎 0 0
+0 𝑛𝑎 0
+0 0 𝑎𝑛
+) 
+ 
+ 
+ 
+---------------------------------------------------------------------------------------------------------------------- 
+    ISC (CLASS XII) SPECIMEN QUESTION PAPER 2026 
+4 
+(vii) Observe the following graphs (a), (b), (c), and (d), each representing different types 
+of functions. 
+ 
+ 
+[1] 
+ Statement 1: A function which is continuous at a point may not be differentiable at 
+that point. 
+ 
+ Statement 2: Graph (c) is an example of a function that is continuous but not 
+differentiable at the origin.                                                                   (Application) 
+ 
+ Which of the following is correct?  
+ (a) Statement 1 is true and Statement 2 is false.  
+ (b) Statement 2 is true and Statement 1 is false.  
+ (c) Both the statements are true.  
+ (d) Both the statements are false.  
+(viii) If 𝑓(𝑥) =  𝑘𝑥2 + 7𝑥 − 4  and  𝑓 ′ (5) =  97 then what is the value of 𝑘?  
+(Understanding) 
+[1] 
+ (a) −4   
+ (b) 0  
+ (c) 4  
+ (d) 9  
+(ix) Statement 1:  If a relation 𝑅 on a set 𝐴 satisfies 𝑅 = 𝑅−1,  then 𝑅 is symmetric. 
+Statement 2: For a relation 𝑅 to be symmetric, it is necessary that 𝑅 = 𝑅−1 
+[1] 
+ Which one of the following is correct?                                          (Understanding)  
+ (a) Statement 1 is true and Statement 2 is false.  
+ (b) Statement 2 is true and Statement 1 is false.  
+ (c) Both the statements are true.  
+ (d) Both the statements are false. 
+ 
+ 
+ 
+
+ 
+---------------------------------------------------------------------------------------------------------------------- 
+ ISC (CLASS XII) SPECIMEN QUESTION PAPER 2026 
+5 
+(x) Assertion: The equality  tan(cot−1 𝑥) = cot(tan−1 𝑥),  is true for all 𝑥 ∈ 𝑅 [1] 
+ Reason: The identity  tan−1 𝑥 + cot−1 𝑥 = 𝜋 2 , is true for all 𝑥 ∈ 𝑅  
+ Which of the following is correct?                                                      (Application)  
+ (a) Both Assertion and Reason are true and Reason is the correct explanation for 
+Assertion. 
+ 
+ (b) Both Assertion and Reason are true but Reason is not the correct explanation 
+for Assertion. 
+ 
+ (c) Assertion is true and Reason is false.  
+ (d) Assertion is false and Reason is true.   
+(xi) Given two events A and B such that P ( 𝐴 𝐵)= 0.25 and 𝑃 (𝐴 ∩ 𝐵) = 0∙12.   
+      The value 𝑃 (𝐴’ ∩ 𝐵) is:                                                                  (Understanding) 
+[1] 
+ (a) 0·36  
+ (b) 0·48  
+ (c) 0·88  
+ (d) 0·036  
+(xii) The value of the determinant of a matrix A of order 3 is 3. If C is the matrix of 
+cofactors of the matrix A, then what is the value of determinant of C2?    (Analysis) 
+[1] 
+(xiii) If a relation R on the set {𝑎, 𝑏, 𝑐} defined by R = {(𝑏, 𝑏)}, then classify the relation. 
+(Understanding) 
+[1] 
+(xiv)  
+ 
+ 
+ 
+ 
+ 
+The given function 𝑓: 𝑅 → 𝑅 is many to one function. Give reason. 
+(Understanding) 
+[1] 
+(xv) There are three machines and 2 of them are faulty. They are tested one by one in a 
+random order till both the faulty machines are identified. What is the probability 
+that only two tests are needed to identify the faulty machines?            (Application) 
+[1] 
+ 
+ 
+Question 2 [2] 
+ (i) If 𝑥 = 𝑒
+𝑥
+𝑦, then prove that  𝑑𝑦 𝑑𝑥  = 𝑥−𝑦 𝑥 𝑙𝑜𝑔 𝑥                                            (Understanding)                            
+OR  
+
+ 
+---------------------------------------------------------------------------------------------------------------------- 
+    ISC (CLASS XII) SPECIMEN QUESTION PAPER 2026 
+6 
+(ii) Find the values of ′𝑎′ for which the function 𝑓(𝑥) = 𝑏 − 𝑎𝑥 + 𝑠𝑖𝑛 𝑥 is increasing on 
+R.                                                                                                     (Understanding) 
+ 
+ 
+ 
+Question 3 [2] 
+Find the point on the curve 𝑦 = (𝑥 − 2)2 at w h i c h  t h e  tangent is parallel to the chord joining the 
+end points (2,0) and (4,4).                                                                                                                                        (Analysis) 
+ 
+ 
+ 
+Question 4 [2] 
+Show that the general solution of the differential equation:   
+𝑑𝑦
+𝑑𝑥 = 𝑦𝑐𝑜𝑡2𝑥 is                            
+log 𝑦 =
+1
+2 log|𝑠𝑖𝑛2𝑥| + 𝐶                                                                                       (Evaluate) 
+ 
+ 
+ 
+Question 5 [2] 
+(i) If ∫ 𝑥5 cos( 𝑥6) 𝑑𝑥 = 𝑘 sin(𝑥6) + 𝐶, find the value of ‘𝑘’.                          (Evaluate)                                                     
+OR  
+(ii) Evaluate:    ∫ √𝑥 √5−𝑥 +√𝑥 5 0 𝑑𝑥                                                                           (Evaluate)                                                     
+ 
+ 
+Question 6 [2] 
+A music streaming app uses the function:  𝑓(𝑥) = tan−1 ( 𝑥 10) to assign a mood score based 
+on the number of hours a user listens to music per week. 
+Let the listening times (in hours/week) of two users, User A and User B, be 6 and 8 
+respectively.  
+Compute the combined mood score of user A and user B, that is, 𝑓(6) + 𝑓(8).   
+                                                                                                                          (Application) 
+  
+ 
+ 
+Question 7 [4] 
+Solve: sin−1(𝑥) + sin−1(1 − 𝑥) = cos−1 𝑥.                                                       (Application)  
+ 
+ 
+Question 8 [4] 
+  If 𝑦 = (𝐴 + 𝐵𝑥)𝑒−2𝑥, prove that:  𝑑2𝑦 𝑑𝑥2 + 4 𝑑𝑦 𝑑𝑥 + 4𝑦 = 0                                  (Application)  
+ 
+ 
+ 
+---------------------------------------------------------------------------------------------------------------------- 
+ ISC (CLASS XII) SPECIMEN QUESTION PAPER 2026 
+7 
+Question 9 [4] 
+(i) Solve the following differential equation: 
+       
+       𝑥 
+𝑑𝑦
+ 𝑑𝑥 = 𝑦 − 𝑥 𝑡𝑎𝑛 ( 
+𝑦
+𝑥 )                                                                            (Application) 
+ 
+ OR  
+(ii) Solve the following differential equation:                                                                                                                                          
+               (1 + 𝑥2) 𝑑𝑦 𝑑𝑥 + 2𝑥𝑦 = 4𝑥2                                                       (Application)                                   
+ 
+ 
+ 
+Question 10 [4] 
+(i) Three friends go to a restaurant to have pizza. They decide who will pay for the pizza 
+by tossing a coin. It is decided that each one of them will toss a coin and if one person 
+gets a different result (heads or tails) than the other two, that person would pay. If all 
+three get the same result (all heads or all tails), they will toss again until they get a 
+different result.                                                                                                (Analysis) 
+ 
+ (a) What is the probability that all three friends will get the same result (all heads 
+or all tails) in one round of tossing? 
+ 
+ (b) What is the probability that they will get a different result in one round of 
+tossing? 
+ 
+ (c) What is the probability that they will need exactly four rounds of tossing to 
+determine who would pay?      
+ 
+OR  
+(ii) A school offers students the choice of three modes for attending classes: 
+• Mode A: Offline (in-person) – 40% of students 
+• Mode B: Online (live virtual classes) – 35% of students 
+• Mode C: Recorded lectures – 25% of students 
+After a feedback survey: 
+• 20% of students from Mode A reported the class as “Excellent” 
+• 30% from Mode B rated it as “Excellent” 
+• 50% from Mode C rated it as “Excellent” 
+A student is selected at random from the entire group, and it is found that they rated 
+the class as “Excellent.”                                                                               (Analysis) 
+ 
+ (a) Represent the data in terms of probability. Define the events clearly.  
+ (b) Using Bayes’ Theorem, find the probability that the student attended the 
+Recorded lectures (Mode C), given that they rated the class as “Excellent.”  
+ 
+ (c) Interpret your result. Which mode has the highest likelihood of being chosen 
+if a student says “Excellent”? 
+ 
+ 
+ 
+ 
+ 
+---------------------------------------------------------------------------------------------------------------------- 
+    ISC (CLASS XII) SPECIMEN QUESTION PAPER 2026 
+8 
+Question 11 [6] 
+To raise money for an orphanage, students of three schools A, B and C organised an 
+exhibition in their residential colony, where they sold paper bags, scrap books and pastel 
+sheets made by using recycled paper. Student of school A sold 30 paper bags, 20 scrap books 
+and 10 pastel sheets and raised ₹ 410. Student of school B sold 20 paper bags, 10 scrap books 
+and 20 pastel sheets and raised ₹ 290. Student of school C sold 20 paper bags, 20 scrap books 
+and 20 pastel sheets and raised ₹ 440.                                                              
+ 
+Answer the following question:  
+(i) Translate the problem into a system of equations.                               
+(ii) Solve the system of equation by using matrix method.   
+(iii) Hence, find the cost of one paper bag, one scrap book and one pastel sheet. 
+(Application) 
+ 
+ 
+ 
+Question 12 [6] 
+(i) Evaluate: ∫ 𝑥2+𝑥+1 (𝑥+2 )(𝑥2+1) 𝑑𝑥                                                                             (Evaluate)                                                                                                
+ OR  
+(ii) Evaluate: ∫ 𝑥 𝑑𝑥 1+ sin 𝑥 𝑑𝑥 3𝜋 4𝜋 4                                                                                  (Evaluate)                                                                                                
+ 
+ 
+ Question 13 [6] 
+(i) A person has manufactured a water tank in the shape of a closed right circular 
+cylinder. The volume of the cylinder is 
+539
+2 cubic units. If the height and radius of the 
+cylinder be h and r.                                                                                 (Application) 
+ 
+ 
+ 
+ 
+ 
+ (a) Express h in terms of radius r and given volume.  
+ (b) Let the total surface area of the closed cylinder tank be S, express S in term of 
+radius r. 
+ 
+ (c) If the total surface area of the tank is minimum, then prove that radius r = 7 2 
+units.  
+ 
+ (d) Find the height of the tank.  
+ OR  
+
+ 
+---------------------------------------------------------------------------------------------------------------------- 
+ ISC (CLASS XII) SPECIMEN QUESTION PAPER 2026 
+9 
+(ii) A Dolphin jumps and taken a path given by the equation  
+ℎ(𝑡) = 1 2 (−7𝑡2 + 3𝑡 + 2),  (𝑡 ≥ 0) , ℎ(𝑡) is the height of the Dolphin at any point of 
+time.                                                                                                         (Application) 
+ 
+ 
+ 
+ 
+(a) Is the function differentiable for 𝑡 ≥ 0? Justify.  
+(b) Find the instantaneous rate of change of height at 𝑡 = 1 14 .  
+(c) ℎ(𝑡) is increasing in (−∞, 3 14). Is this true or false? Justify.  
+(d) Find the time at which the Dolphin will attains the maximum height. Also find the 
+maximum height.                                                               
+ 
+ 
+ 
+Question 14  [6] 
+In a school, three subject teachers English, Math, and Science sometimes give surprise tests 
+on the same day. Based on past records: 
+ 
+• The English teacher gives a test 90% of the time 
+• The Math teacher gives a test 80% of the time 
+• The Science teacher gives a test 70% of the time 
+Each teacher decides independently. If the average number of surprise tests is less than 2.3 
+then the teachers should coordinate better to increase the performance of the students. 
+Otherwise, no action is needed. 
+Let 𝑋 be the number of surprise tests a student gets on a given day. 
+So, 𝑋 ∈ {0,1,2,3}.                                                                                         (Application)                                                                                               
+     
+(i) Find the probability for each possible number of surprise tests.  
+(ii) Use the probabilities to build a distribution table.  
+(iii) Calculate the average number of surprise tests per day.  
+(iv) Based on your calculations, decide: Should the teachers coordinate better? Or is the 
+current plan acceptable? 
+ 
+
+ 
+---------------------------------------------------------------------------------------------------------------------- 
+    ISC (CLASS XII) SPECIMEN QUESTION PAPER 2026 
+10 
+SECTION B - 15 MARKS 
+Question 15 [5] 
+In subparts (i) and (ii) choose the correct options and in subparts (iii) to (v), answer the 
+questions as instructed. 
+ 
+(i) Consider the following statements and choose the correct option:  
+Statement 1: If 𝑎⃗ and 𝑏⃗⃗ represents two adjacent sides of a parallelogram then the 
+diagonals are represented by 𝑎⃗ + 𝑏⃗⃗  and 𝑎⃗ − 𝑏⃗⃗ . 
+Statement 2: If 𝑎⃗ and 𝑏⃗⃗ represents two diagonals of a parallelogram then the adjacent 
+sides are represented by 2(𝑎⃗ + 𝑏⃗⃗ ) and  2(𝑎⃗ − 𝑏⃗⃗). 
+ 
+ Which of the following is correct?                                                                    (Recall)  
+ (a) Statement 1 is true and Statement 2 is false.  
+ (b) Statement 2 is true and Statement 1 is false.  
+ (c) Both the statements are true.  
+ (d) Both the statements are false.  
+(ii) A plane passes through three points A, B and C with position vectors 𝑖̂ + 𝑗̂, 𝑗̂ + 𝑘̂  and 
+𝑘̂ + 𝑖̂   respectively. The equation of the line passing through the point P with position 
+vector 𝑖̂ + 2𝑗̂ + 2𝑘̂  and normal to the plane is                                      (Application)                                           
+ 
+ (a) 𝑟⃗ = (𝑖̂ + 2𝑗̂ + 2𝑘̂) + 𝜆(𝑖̂ + 𝑗̂ + 𝑘̂), 𝜆 ∈ 𝑅  
+ (b) 𝑟⃗ = (𝑖̂ + 𝑗̂ + 𝑘̂) + 𝜆(𝑖̂ + 2𝑗̂ + 2𝑘̂), 𝜆 ∈ 𝑅   
+ (c) 𝑟⃗ ⋅ (𝑖̂ − 𝑗̂ − 𝑘̂) = 𝑖̂ + 2𝑗̂ + 2𝑘̂  
+ (d) 𝑥 − 1 = 𝑦 = 𝑧  
+(iii) If the direction cosines of a line are < 1 𝑐 , 1 𝑐 , 1 𝑐 > then                        (Understanding)  
+ (a) c > 0  
+ (b) 0 < c < 1  
+ (c) c = ±√3  
+ (d) 𝑐 > 2  
+(iv) If 𝑎⃗  and 𝑏⃗⃗ are unit vectors enclosing an angle 𝜃 and |𝑎⃗ + 𝑏⃗⃗| < 1, then find the values 
+between which 𝜃 lies.                                                                         (Understanding) 
+ 
+ 
+---------------------------------------------------------------------------------------------------------------------- 
+ ISC (CLASS XII) SPECIMEN QUESTION PAPER 2026 
+11 
+(v) 
+ 
+ 
+Shown below is a cuboid. Find 𝐵𝐴⃗⃗⃗⃗⃗⃗ . 𝐵𝐶⃗⃗⃗⃗⃗⃗ 
+ 
+ 
+ 
+ 
+ 
+(Analysis) 
+ 
+ 
+ 
+Question 16 [2] 
+(i) 
+ 
+A building is to be constructed in the form of a triangular pyramid ABCD as shown 
+in the figure. Let the angular points be 𝐴 (0, 1, 2), 𝐵 (3, 0, 1), 𝐶 (4, 3, 6) and 
+𝐷 (2, 3, 2) and let G be the point of intersection of the medians of ∆BCD.  
+ 
+ Using the above information, answer the following                               (Application)  
+ (a) What will be the length of vector 𝐴𝐺⃗⃗⃗⃗⃗⃗ ?  
+ (b) Find the area of ∆ABC.  
+OR  
+(ii) What are the values of 𝑥 for which the angle between the vectors? 
+2𝑥2𝑖̂ + 3𝑥𝑗̂ + 𝑘̂ and 𝑖̂ − 2𝑗̂ + 𝑥2𝑘̂ is obtuse?                                             (Application) 
+ 
+ 
+ 
+Question 17 [4] 
+(i)  
+ 
+ 
+ Given, B and C lie on the line 𝑥+3 5 = 𝑦−1 2 = 𝑧+4 3  and BC = 5 units find the area of 
+𝛥𝐴𝐵𝐶.                                                                                                      (Application) 
+ 
+OR  
+
+ 
+---------------------------------------------------------------------------------------------------------------------- 
+    ISC (CLASS XII) SPECIMEN QUESTION PAPER 2026 
+12 
+(ii) Find the equation of the plane containing the line 𝑥 −2 = 𝑦−1 3 = 1−𝑧 1  and the 
+point (−1, 0, 2).                                                                                        (Application) 
+ 
+ 
+ 
+Question 18 [4] 
+ 
+ 
+ 
+Find the area bounded by the curve, 𝑦 = 𝑥(4 − 𝑥) and the 𝑥-axis from 𝑥 = 0 to 𝑥 = 5 as 
+shown in the figure given above.                                                                        (Application) 
+ 
+SECTION C - 15 MARKS 
+Question 19 [5] 
+In subparts (i) and (ii) choose the correct options and in subparts (iii) to (v), answer the 
+questions as instructed. 
+ 
+(i) Which condition is true if Average Cost (AC) is constant at all levels of output? 
+(Recall) 
+ 
+ (a) MC > AC   
+ (b) MC = AC  
+ (c) MC < AC      
+ (d) MC = 1 2 AC  
+(ii) Which of the following statement(s) is/are correct with respect to regression 
+coefficients? 
+Statement 1: It measures the degree of linear relationship between two variables. 
+Statement 2: It gives the value by which one variable changes for a unit change in the 
+other variable. 
+ 
+ Which of the following is correct?                                                                    (Recall)  
+ (a) Statement 1 is true and Statement 2 is false.  
+ (b) Statement 2 is true and Statement 1 is false.  
+ (c) Both the statements are true.  
+  (d) Both the statements are false.  
+
+ 
+---------------------------------------------------------------------------------------------------------------------- 
+ ISC (CLASS XII) SPECIMEN QUESTION PAPER 2026 
+13 
+(iii) Mean of 𝑥 = 53, mean of 𝑦 = 28 regression co-efficient 𝑦 𝑜𝑛 𝑥  = −1 · 2, regression 
+co-efficient 𝑥 𝑜𝑛 𝑦 = −0 · 3. Find coefficient of correlation (r).        (Understanding) 
+ 
+(iv) The total revenue received from the sale of 𝑥 unit of a product is given by                          
+𝑅(𝑥) =  3𝑥2 + 36𝑥 + 5.  Find the marginal revenue when 𝑥 = 5.  (Understanding) 
+ 
+(v) A manufacturing company finds that the daily cost of producing 𝑥 item of product is 
+given by 𝐶(𝑥) =  210𝑥 + 7000. Find the minimum number that must be produced 
+and sold daily for break even, if each item is sold for ₹280.             (Understanding) 
+ 
+ 
+ 
+Question 20 [2] 
+(i)  
+ 
+A real estate company is going to build a new residential complex. The land they have 
+purchased can hold at the most 500 apartments. Also, if they make 𝑥 apartments,               
+then the monthly maintenance cost for the whole complex would be as follows: 
+Fixed cost = ₹ 4000  
+Variable cost = ₹ (14𝑥 − 0 ∙ 04𝑥2)                                        
+ 
+ How many apartments should the complex have in order to minimize the maintenance 
+costs?                                                                                                       (Application) 
+ 
+OR  
+(ii) The demand function of a monopoly is given by 𝑥 = 100 − 4𝑝. Find the quantity at 
+which the Marginal Revenue will be zero.                                              (Application) 
+  
+ 
+ 
+Question 21 [4] 
+A survey of 50 families to study the relationships between expenditure on accommodation 
+in (₹ x) and expenditure on food and entertainment (₹ y) gave the following results: 
+∑ 𝑥 = 8500, ∑ 𝑦 = 9600, 𝜎𝑥 = 60, 𝜎𝑦 = 20, 𝑟 = 0.6  
+Estimate the expenditure on food and entertainment when expenditure on accommodation 
+is ₹200.                                                                                                               (Application) 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+---------------------------------------------------------------------------------------------------------------------- 
+    ISC (CLASS XII) SPECIMEN QUESTION PAPER 2026 
+14 
+Question 22 [4] 
+(i) A linear programming problem is given by 𝑍 = 𝑝𝑥 + 𝑞𝑦 where 𝑝, 𝑞 > 0 subject to 
+the constraints:  
+ 𝑥 + 𝑦 ≤ 60, 5𝑥 + 𝑦 ≤ 100, 𝑥 ≥ 0 𝑎𝑛𝑑 𝑦 ≥ 0                                      (Analysis)   
+ 
+ (a) Solve graphically to find the corner points of the feasible region.  
+ (b) If Z = 𝑝𝑥 + 𝑞𝑦  is maximum at (0,60) and (10, 50), find the relation of 
+𝑝 𝑎𝑛𝑑 𝑞. Also mention the number of optimal solution(s) in this case.  
+ 
+ OR  
+(ii) The feasible region for an L.P.P. is shown in the adjoining figure: 
+                                                 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+(Analysis) 
+ 
+ Based on the given graph, answer the following questions.                    
+ (a) Write the constraints for the L.P.P.  
+ (b) Find the co-ordinates of the point B.  
+ (c) Find the maximum value of the objective function 𝑍 =  𝑥 + 𝑦.          
+ 
+ 
+
+ 
+---------------------------------------------------------------------------------------------------------------------- 
+ISC (CLASS XII) SPECIMEN ANSWER KEY 2026 
+1 
+MATHEMATICS 
+ANSWER KEY 
+SECTION A - 65 MARKS 
+Question 1 
+In answering Multiple Choice Questions, candidates have to write either the correct 
+option number or the explanation against it. Please note that only ONE correct answer 
+should be written. 
+ 
+(i) (d) or a null matrix [1] 
+(ii) (b) or 1   [1] 
+(iii) (c) or 𝑑𝑦 𝑑𝑥 = −𝑦 𝑥  [1] 
+(iv) (d) or Assertion is false, and Reason is true. [1] 
+(v) (c) or  1 68 [1] 
+(vi) 
+(a) or (
+𝑎𝑛 0 0
+0 𝑎𝑛 0
+0 0 𝑎𝑛
+)  
+[1] 
+(vii) (a) or Statement 1 is true and Statement 2 is false. [1] 
+(viii) (d) or 9   [1] 
+(ix) (c) or Both the statements are true. [1] 
+(x) (a) or Both Assertion and Reason are true and Reason is the correct explanation for 
+Assertion. 
+[1] 
+(xi) (a) or 0·36 [1] 
+(xii)               n = 3 
+    |𝐴| = 3. 
+𝐴𝑠 per question, C=(𝑎𝑑𝑗 𝐴)𝑇 
+∴|𝐶| = |(𝑎𝑑𝑗 𝐴)𝑇| = |𝑎𝑑𝑗 𝐴| 
+ ∴ |𝐶| = |𝐴|𝑛−1 = 33−1 = 32 = 9 
+    |𝐶2| = |𝐶| ⋅ |𝐶| = 9 × 9 = 81 
+Ans: 81 
+[1] 
+(xiii) The relation is symmetric, transitive but not reflexive. [1] 
+(xiv) The curve crosses 𝑥 -axis at three different points. That shows, for different value 
+of 𝑥, the value of 𝑦 is zero. That is more than one domain, mapped to the same point 
+“zero”  
+[1] 
+
+ 
+---------------------------------------------------------------------------------------------------------------------- 
+ISC (CLASS XII) SPECIMEN ANSWER KEY 2026 
+2 
+(xv) Two tests will be required if first machine is faulty and second is good OR both 
+machines are faulty. 
+Probability that only two tests are needed = 
+2
+3 ×
+1
+2 +
+2
+3 ×
+1
+2 =
+2
+3 
+Ans: 
+2
+3 
+[1] 
+ 
+ 
+Question 2 [2] 
+ (i) 𝑥 = 𝑒
+𝑥
+𝑦 
+log 𝑥 = 𝑥 𝑦 log 𝑒 = 𝑥 𝑦 
+𝑦log 𝑥 = 𝑥 
+By differentiating on both sides, 
+𝑦 ⋅ 1 𝑥 + log 𝑥 𝑑𝑦 𝑑𝑥 = 1 
+log𝑥 𝑑𝑦 𝑑𝑥 = 1 − 𝑦 𝑥 
+𝑑𝑦
+𝑑𝑥 = 𝑥 − 𝑦 𝑥 log 𝑥 
+ 
+  
+(ii) The values of ′𝑎′ for which the function 𝑓(𝑥) = 𝑏 − 𝑎𝑥 + 𝑠𝑖𝑛 𝑥 is increasing on R.                                                                                         
+𝑓՚(𝑥) = −𝑎 + 𝑐𝑜𝑠 𝑥 ≥ 0 
+It implies 𝑎 ≤ 𝑐𝑜𝑠𝑥. But  −1 ≤ 𝑐𝑜𝑠𝑥 ≤ 1  
+so  𝑎 ≤ −1.    
+ 
+ 
+ 
+Question 3 
+𝑦 = (𝑥 − 2)2 
+𝑑𝑦
+𝑑𝑥 = 2(𝑥 − 2) 
+Slope of the chord = 
+4−0
+4−2 = 2 
+Let 𝑃(𝑥1, 𝑦1) be the point on the curve. 
+Since the tangent is parallel to the chord. Therefore, their slopes are equal. 
+∴  2(𝑥1 − 2) = 2 ⟹ 𝑥1=3 and 𝑦1=1 
+So, the point 𝑃 is  (3,1). 
+[2] 
+ 
+---------------------------------------------------------------------------------------------------------------------- 
+ISC (CLASS XII) SPECIMEN ANSWER KEY 2026 
+3 
+Question 4 [2] 
+𝑑𝑦
+𝑑𝑥 = 𝑦𝑐𝑜𝑡2𝑥 , by separation of variable 
+𝑑𝑦
+𝑦 = 𝑐𝑜𝑡2𝑥 𝑑𝑥   
+𝐼ntegrating both sides 
+∫ 𝑑𝑦 𝑦 = ∫ 𝑐𝑜𝑡2𝑥  𝑑𝑥 
+⟹ log 𝑦 =
+1
+2 log|𝑠𝑖𝑛2𝑥| + 𝐶       
+ 
+ 
+Question 5 [2] 
+(i)      ∫ 𝑥5 cos( 𝑥6) 𝑑𝑥  
+Let 𝑥6 = 𝑡 
+6𝑥5𝑑𝑥 = 𝑑𝑡 
+∫ cos( 𝑡) 𝑑𝑡 6 = 1 6 sin 𝑡 + 𝑐 = 1 6 sin(𝑥6) + 𝑐 
+On comparing  
+𝑘 sin(𝑥6) = 1 6 sin(𝑥6) 
+𝑘 = 1 6 
+ 
+OR  
+(ii) I  =   ∫ √𝑥 √5−𝑥 +√𝑥 5 0 𝑑𝑥 
+Applying, 
+∫ 𝑓(𝑥)
+𝑎
+0
+= ∫ 𝑓(𝑎 − 𝑥)
+𝑎
+0
+𝑑𝑥 
+ 
+𝐼 = ∫ √5−𝑥 √𝑥 +√5−𝑥 5 0  𝑑𝑥 
+2𝐼 = ∫ √5−𝑥 𝑑𝑥 √5−𝑥 +√𝑥 5 0 + ∫ √𝑥 𝑑𝑥 √5−𝑥 +√𝑥 5 0   
+2𝐼 = ∫ 1𝑑𝑥 =
+5
+0  [𝑥]0 5 
+𝐼 = 
+5
+2 = 2.5 
+ 
+ 
+---------------------------------------------------------------------------------------------------------------------- 
+ISC (CLASS XII) SPECIMEN ANSWER KEY 2026 
+4 
+ 
+Question 6 [2] 
+tan−1 ( 6 10) +  tan−1 ( 8 10) = tan−1
+7
+5
+1−12 25  
+= tan−1 ( 35 13) 
+ 
+ 
+ 
+Question 7 [4] 
+sin−1(𝑥) + sin−1(1 − 𝑥) = cos−1 𝑥 
+⇒ sin−1(𝑥) + sin−1(1 − 𝑥) = π 2 −  sin −1 𝑥 
+⇒  sin−1(1 − 𝑥) = π 2 −  2 sin −1 𝑥 
+⇒ (1 − 𝑥) = sin (π 2 −  2 sin −1 𝑥) 
+⇒ (1 − 𝑥) = cos( 2 sin−1 𝑥) 
+⇒ (1 − 𝑥) = cos(cos−1(1 − 2𝑥2)) 
+⇒ (1 − 𝑥) = 1 − 2𝑥2 
+⇒ 2𝑥2 − 𝑥 = 0 
+∴ 𝑥 = 0, 1 2 
+ 
+ 
+ 
+Question 8  
+ 
+ Given, 𝑦 = (𝐴 + 𝐵𝑥)𝑒−2𝑥 
+Differentiating w.r.t ‘𝑥’ 
+⟹ 
+𝑑𝑦
+𝑑𝑥 = (𝐴 + 𝐵𝑥)(−2𝑒−2𝑥) + 𝑒−2𝑥𝐵 
+⟹ 
+𝑑𝑦
+𝑑𝑥 = (−2𝑦) + 𝑒−2𝑥𝐵 
+⟹ 
+𝑑𝑦
+𝑑𝑥 + 2𝑦 = 𝑒−2𝑥𝐵                    (i) 
+Differentiating w.r.t ‘𝑥’ 
+⟹ 
+𝑑2𝑦
+𝑑𝑥2 + 2
+𝑑𝑦
+𝑑𝑥 = −2𝑒−2𝑥𝐵          (ii) 
+(i) and (ii) ⟹ 
+𝑑2𝑦
+𝑑𝑥2 + 2
+𝑑𝑦
+𝑑𝑥 = −2 (
+𝑑𝑦
+𝑑𝑥 + 2𝑦)    
+⟹ 
+𝑑2𝑦
+𝑑𝑥2 + 4
+𝑑𝑦
+𝑑𝑥 + 4𝑦 = 0, Hence Proved. 
+[4] 
+ 
+ 
+ 
+---------------------------------------------------------------------------------------------------------------------- 
+ISC (CLASS XII) SPECIMEN ANSWER KEY 2026 
+5 
+Question 9 [4] 
+(i) Differential equation 
+𝑥 𝑑𝑦  𝑑𝑥 = 𝑦 − 𝑥 𝑡𝑎𝑛 ( 𝑦 𝑥 ) 
+ 𝑑𝑦  𝑑𝑥 = 𝑦 𝑥 −  𝑡𝑎𝑛 ( 𝑦 𝑥 ) 
+ Let 𝑦 =  𝑣𝑥 ⇒ 
+𝑑𝑦
+𝑑𝑥 = 𝑣 + 𝑥
+𝑑𝑣
+𝑑𝑥  
+ ⇒ 𝑣 + 𝑥
+𝑑𝑣
+𝑑𝑥 = 𝑣 − 𝑡𝑎𝑛𝑣  
+ ⇒ 
+𝑑𝑣
+tan 𝑣 = −
+𝑑𝑥
+𝑥   
+Integrating both sides 
+⇒ ∫ cot 𝑣 𝑑𝑣 = − ∫
+𝑑𝑥
+𝑥  
+⇒ log| sin 𝑣| = −log𝑥 + log𝑐  
+⇒ log| sin
+𝑦
+𝑥 | = −log𝑥 + log𝑐 = log
+𝑐
+𝑥   
+⇒ 𝑥 sin 𝑦 𝑥 = 𝑐 
+ 
+OR 
+(ii)      (1 + 𝑥2) 𝑑𝑦 𝑑𝑥 + 2𝑥𝑦 = 4𝑥2        
+             
+𝑑𝑦
+𝑑𝑥 +
+2𝑥𝑦
+(1+𝑥2) =
+4𝑥2
+(1+𝑥2)        
+Comparing with 
+𝑑𝑦
+𝑑𝑥 + 𝑃𝑦 = 𝑄 
+𝑃 =
+2𝑥
+(1+𝑥2)  𝑄 =
+4𝑥2
+(1+𝑥2)   
+            I.F. = 𝑒∫ 2𝑥 1+𝑥2𝑑𝑥 
+ 
+            I.F. = 𝑒log (1+𝑥2) 
+ 
+            I.F. = (1 + 𝑥2) 
+Thus, the solution of the differential equation is, 
+           𝑦 (1 + 𝑥2) =∫ 4𝑥2 (1+𝑥2) (1 + 𝑥2)𝑑𝑥  
+      ⟹    𝑦(1 + 𝑥2) = 4𝑥3
+3 + 𝑐 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+---------------------------------------------------------------------------------------------------------------------- 
+ISC (CLASS XII) SPECIMEN ANSWER KEY 2026 
+6 
+Question 10 [4] 
+(i) (a) P (no odd person) = P(HHH) + P(TTT) = 1 2 × 1 2 × 1 2 + 1 2 × 1 2 × 1 2 = 1 4                       
+ (b) P (odd person) = 1 − 1 4 = 3 4        
+ (c) P (odd person in 4th round) = 1 4 × 1 4 × 1 4 × 3 4 = 3 256        
+OR  
+(ii) (a) Let: 
+• A: student chose Mode A → P(A) = 0.40 
+• B: student chose Mode B → P(B) = 0.35 
+• C: student chose Mode C → P(C) = 0.25 
+Let E: student rated the class as Excellent 
+Given: 
+• P(E/A) = 0.20, P(E/B) = 0.30, P(E/C) = 0.50 
+ 
+ (b)  𝑃(C/E)  
+=            
+P(C) × P(E/C)
+P(A) × P(E/A) + P(B) × P(E/B) + P(C) × P(E/C)                                                              
+=          
+0.25 ×0.50
+(0.40×0.20) + (0.35×0.30) + (0.25×0.50)     
+=           
+0.25 ×0.50
+(0.08) + (0.105) + (0.125)    
+=           0.403    
+ 
+ (c)  There’s about a 40.3% chance that a student who rated the class as 
+“Excellent” attended Recorded lectures. 
+Now, numerator of,  𝑃(A/E) =   P(A)  ×  P(E/A) = 0.40 × 0.20 = 0.08         
+and 
+Numerator of 𝑃(B/E) = P(B)  ×  P(E/B) =  0.35 × 0.30 = 0.105          
+ 
+By checking the numerators of 𝑃(C/E), 𝑃(B/E) and 𝑃(A/E) we observed  
+0.125 > 0.105 > 0.08. Therefore, recorded lectures (Mode C) have the highest 
+likelihood of being the chosen mode among students who gave an excellent 
+rating. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+---------------------------------------------------------------------------------------------------------------------- 
+ISC (CLASS XII) SPECIMEN ANSWER KEY 2026 
+7 
+Question 11 [6] 
+(i) Let the cost of one paper bag, one scrap book and one pastel sheet be 𝑥, 𝑦 and 𝑧 
+respectively. 
+30𝑥 + 20𝑦 + 10𝑧 = 410 ⇒ 3𝑥 + 2𝑦 + 𝑧 = 41 
+20𝑥 + 10𝑦 + 20𝑧 = 290 ⇒ 2𝑥 + 𝑦 + 2𝑧 = 29 
+20𝑥 + 20𝑦 + 20𝑧 = 440 ⇒ 𝑥 + 𝑦 + 𝑧 = 22 
+ 
+(ii) Given system of equations is equivalent to AX = B 
+Where 𝐴 = [
+3 2 1
+2 1 2
+1 1 1
+] , X = [
+𝑥
+𝑦
+𝑧
+] , 𝐵 = [
+41
+29
+22
+] 
+|𝐴| = −2 ≠ 0 ⇒𝐴−1 exists. 
+adj A = [
+−1 −1 3
+0 2 −4
+1 −1 −1
+] 
+Thus 𝐴−1 = 1 |𝐴| 𝑎𝑑𝑗 𝐴 = − 1 2 [ −1 −1 3 0 2 −4 1 −1 −1 ] 
+ 𝐴𝑋 = 𝐵 ⇒ 𝑋 = 𝐴−1𝐵 = − 1 2 [ −1 −1 3 0 2 −4 1 −1 −1 ] [ 41 29 22 ] = [ 2 15 5 ] 
+∴ 𝑥 = 2, 𝑦 = 15, 𝑧 = 5 
+ 
+(iii) The cost of one paper bag, one scrap book and one pastel sheet be Rs 2, Rs 15 and 
+Rs 5 respectively. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Question 12 [6] 
+(i) ∫ 𝑥2+ 𝑥 + 1 (𝑥 + 2)(𝑥2+ 1)   dx   
+Let: 
+𝑥2+ 𝑥 + 1
+(𝑥 + 2)(𝑥² + 1)  =
+𝐴
+(𝑥 + 2) +
+𝐵𝑥 + 𝐶
+(𝑥² + 1) 
+Equating the coefficients of 𝑥2, 𝑥 and constant respectively, we get 
+A + B = 1 
+2B + C = 1 
+A + 2C = 1 
+Solving for A, B, C we get, 
+ C = 
+1
+5, B = 
+2
+5 and A = 
+3
+5 
+∴∫ 
+𝑥2+ 𝑥 + 1
+(𝑥 + 2)(𝑥2+ 1)   𝑑𝑥   
+ 
+=  ∫ [ 3 5(𝑥 +  2)  + 2𝑥 +  1 5(𝑥² +  1)]  𝑑𝑥 
+ 
+ 
+ 
+---------------------------------------------------------------------------------------------------------------------- 
+ISC (CLASS XII) SPECIMEN ANSWER KEY 2026 
+8 
+Integrating, we get 
+ 
+= 
+3
+5 ln|𝑥 +  2| + 1 5 [ln|𝑥² +  1| + 𝑡𝑎𝑛⁻¹(𝑥)]+ C 
+ OR  
+(ii) 𝐼 = ∫ 𝑥 (1 + sin 𝑥) 𝑑𝑥  
+3𝜋
+4𝜋
+4
+  
+Here, 𝑎 = 
+𝜋
+4 and 𝑏 = 
+3𝜋
+4 , so 𝑎 + 𝑏 = π. 
+Using, ∫ 𝑓(𝑥)𝑑𝑥 =
+𝑏
+𝑎  ∫ 𝑓(𝑎 + 𝑏 − 𝑥)𝑑𝑥
+𝑏
+𝑎  
+𝐼 =∫ 𝜋 − 𝑥 (1 + sin (𝜋 − 𝑥)) 𝑑𝑥  
+3𝜋
+4𝜋
+4
+ 
+  =∫ 𝜋 − 𝑥 (1 + sin 𝑥) 𝑑𝑥  
+3𝜋
+4𝜋
+4
+ 
+Adding, both integrals,  
+𝐼 + 𝐼 = ∫ 𝑥 + (𝜋 − 𝑥) (1 + sin 𝑥) 𝑑𝑥  
+3𝜋
+4𝜋
+4
+= 𝜋 ∫
+1
+(1 + sin 𝑥) 𝑑𝑥  
+3𝜋
+4
+𝜋
+4
+ 
+⟹2 𝐼 = 𝜋 ∫ 1−sin 𝑥 (1− sin2 𝑥) 𝑑𝑥 = 𝜋 ∫ (𝑠𝑒𝑐2𝑥 −
+3𝜋
+4𝜋
+4
+sec𝑥 tan𝑥 )𝑑𝑥 
+3𝜋
+4𝜋
+4
+ 
+⟹ 2 𝐼 = 𝜋[𝑡𝑎𝑛𝑥 − 𝑠𝑒𝑐𝑥]𝜋
+4
+3𝜋
+4  
+ 𝐼 =  (√2 − 1)𝜋  
+ 
+ 
+ 
+ 
+Question 13 
+(i) (a) express h in terms of radius r and given volume. 
+volume V = 𝜋𝑟2ℎ 
+539
+2𝜋𝑟2 = ℎ 
+ 
+(b) Let the total surface area of the closed cylinder tank 
+be S. Expressing S in term of radius r. 
+ S=2𝜋𝑟ℎ + 2𝜋𝑟2 
+S = 2𝜋𝑟
+539
+2𝜋𝑟2 + 2𝜋𝑟2   
+S = 2𝜋𝑟2 + 539 𝑟  
+(c)  
+𝑑𝑠
+𝑑𝑟 = 4𝜋𝑟 −
+539
+𝑟2  
+Setting, 
+𝑑𝑠
+𝑑𝑟 = 0 for stationary point, we get 
+539 = 4𝜋𝑟3 
+[6] 
+ 
+
+ 
+---------------------------------------------------------------------------------------------------------------------- 
+ISC (CLASS XII) SPECIMEN ANSWER KEY 2026 
+9 
+𝑟 =
+7
+2 unit 
+Now, 
+𝑑2𝑠
+𝑑𝑟2 = 4𝜋 + 
+539×2
+𝑟3 > 0, when r = 
+7
+2 units. 
+Therefore, the total surface area (S) of the tank is minimum when r = 
+7
+2 units. 
+(d) Finding the height of the tank: 
+ℎ =
+539
+2𝜋𝑟2 =
+539×4×7
+2×22×7×7 = 7 𝑢𝑛𝑖𝑡s. 
+ 
+OR 
+(ii) (a)  ℎ(𝑡) = 1 2 (−7𝑡2 + 3𝑡 + 2),  is a polynomial function, and all polynomial functions 
+are continuous and differentiable everywhere on R. 
+∴ The function is differentiable for 𝑡 ≥ 0. 
+ 
+(b) Given, ℎ(𝑡) = 1 2 (−7𝑡2 + 3𝑡 + 2) 
+Differentiating w.r.t ‘t’ we get, 
+𝑑ℎ
+𝑑𝑡 = 
+1
+2 (−14𝑡 + 3) 
+    = −7 (𝑡 −
+3
+14). 
+∴ The instantaneous rate of change of height at t = 
+1
+14 
+= [
+𝑑ℎ
+𝑑𝑡] t = 1 14 =
+3
+2 −
+1
+2 =1 unit. 
+(c)  
+𝑑ℎ
+𝑑𝑡 = −7 (𝑡 −
+3
+14). 
+ Given, t ≥ 0. 
+ In (0,
+3
+14) , 
+𝑑ℎ
+𝑑𝑡  > 0. i.e., ℎ(𝑡) is increasing in (0,
+3
+14). 
+    ∴ ℎ(𝑡) is increasing in (−∞,
+3
+14). is false. 
+(d)  Setting 
+𝑑ℎ
+𝑑𝑡 = 0, for stationary point, we get 
+        −7 (𝑡 −
+3
+14) = 0 
+        ⇒𝑡 =
+3
+14. 
+    Now,
+𝑑2ℎ
+𝑑𝑡2 = −7 < 0. 
+    ∴ ℎ = 𝑓(𝑡) has a local maximum at t = 3 14.. 
+    ∴ Maximum height =[ℎ(𝑡)] 3
+14
+ = 1.161 units. 
+ 
+ 
+ 
+ 
+ 
+ 
+---------------------------------------------------------------------------------------------------------------------- 
+ISC (CLASS XII) SPECIMEN ANSWER KEY 2026 
+10 
+Question 14 [6] 
+(i) Let 𝑃(𝐸) =  9 10 , 𝑃(𝑀) =  4 5  𝑎𝑛𝑑  𝑃(𝑆) =  7 10  
+⟹ 𝑃(𝐸̅) = 1 10 , 𝑃(𝑀̅) = 1 5  𝑎𝑛𝑑 𝑃(𝑆̅) = 3 10  
+           𝑃(𝑋 = 0) =  1 10 × 1 5 × 3 10 = 3 500 
+ 𝑃(𝑋 = 1) =  ( 9 10 × 1 5 × 3 10) + ( 1 10 × 4 5 × 3 10) + ( 1 10 × 1 5 × 7 10) =  46 500 
+ 𝑃(𝑋 = 2) = ( 9 10 × 4 5 × 3 10) + ( 9 10 × 1 5 × 7 10) + ( 1 10 × 4 5 × 7 10) = 199 500 
+ 𝑃(𝑋 = 3) = 9 10 × 4 5 × 7 10 = 252 500 
+ 
+ 
+(ii) 
+ 
+X 0 1 2 3 
+P(X) 3
+500 46 500 
+ 
+199
+500 252 500 
+ 
+(iii) Average number of surprise tests 
+ = 𝐸(𝑋) = 0 + (1 × 46 500) + (2 × 199 500) + (3 × 252 500) = 1200 500 = 2.4   
+ 
+ 
+(iv) Average number of surprise tests = 2.4 > 2.3  
+ 
+Students are getting a good average of surprise tests. So, the current system is 
+balanced, and the teachers do not need to change anything. 
+ 
+SECTION B - 15 MARKS 
+Question 15 [5] 
+(i) (a) or Statement 1 is true and Statement 2 is false.  
+(ii) (a) or 𝑟⃗ = (𝑖̂ + 2𝑗̂ + 2𝑘̂) + 𝜆(𝑖̂ + 𝑗̂ + 𝑘̂), 𝜆 ∈ ℝ 
+𝐴𝐵⃗⃗⃗⃗⃗⃗ = (𝑗̂ + 𝑘̂) − (𝑖̂ + 𝑗̂) = −𝑖̂ + 𝑘̂ 
+𝐴𝐶⃗⃗⃗⃗⃗⃗ = (𝑘̂ + 𝑖̂) − (𝑖̂ + 𝑗̂) = −𝑗̂ + 𝑘̂ 
+𝑛⃗⃗ = 𝐴𝐵⃗⃗⃗⃗⃗⃗ × 𝐴𝐶⃗⃗⃗⃗⃗⃗ = |
+𝑖̂ 𝑗̂ 𝑘̂
+−1 0 1
+0 −1 1
+| = 𝑖̂ + 𝑗̂ + 𝑘̂ 
+𝑟⃗ = 𝑖̂ + 2𝑗̂ + 2𝑘̂ + 𝜆( 𝑖̂ + 𝑗̂ + 𝑘̂) 
+ 
+(iii) (c) or 𝑐 = ±√3 
+Using, 𝑙2 + 𝑚2 + 𝑛2 = 1  
+⇒ 1 𝑐2 + 1 𝑐2 + 1 𝑐2 = 1 ⇒ 3 𝑐2 = 1 
+⇒𝑐2 = 3 
+⇒ 𝑐 = ±√3 
+ 
+ 
+---------------------------------------------------------------------------------------------------------------------- 
+ISC (CLASS XII) SPECIMEN ANSWER KEY 2026 
+11 
+(iv) 
+ 
+ 
+|𝑎⃗ + 𝑏⃗⃗| < 1 ⇒|𝑎⃗ + 𝑏⃗⃗ |2 < 1 ⇒ |𝑎⃗|2 + |𝑏⃗⃗| 2 + 2 𝑎⃗. 𝑏⃗⃗ < 1 
+⇒1 + 1 + 2 𝑎⃗. 𝑏⃗⃗ < 1 ⇒𝑎⃗ ⋅ 𝑏⃗⃗ < − 1 2 ⇒ |𝑎⃗||𝑏⃗⃗| cos 𝜃 < − 1 2 
+ ⇒ cos 𝜃 < −
+1
+2 ⇒ −1 ≤ cos 𝜃 < −
+1
+2 ⇒ 
+2𝜋
+3 < 𝜃 ≤ 𝜋 i.e., 𝜃 ∈  ( 
+2𝜋
+3 , 𝜋] 
+ 
+(v) Placing the coordinate axes as illustrated, coordinates of A is (2,0,0), B (0,4,3 ) and 
+C (1,4,0 ). 
+                                     
+∴𝐵𝐴⃗⃗⃗⃗⃗⃗ = 2𝑖̂ - 4𝑗̂ -3 𝑘̂  and 𝐵𝐶⃗⃗⃗⃗⃗⃗ =  𝑖̂ -3 𝑘̂  
+∴𝐵𝐴⃗⃗⃗⃗⃗⃗ . 𝐵𝐶⃗⃗⃗⃗⃗⃗ = 2 + 9 = 11 
+ 
+ 
+ 
+ 
+Question 16 [2] 
+(i) (a) G is the centroid of 𝛥𝐵𝐶𝐷. The coordinates are 
+ 
+(3 + 4 + 2 3 , 0 + 3 + 3 3 , 1 + 6 + 2 3 ) = (3,2,3) 
+𝐴𝐺⃗⃗⃗⃗⃗⃗ = (3 − 0)𝑖̂ + (2 − 1)𝑗̂ + (3 − 2)𝑘̂ = 3𝑖̂ + 𝑗̂ + 𝑘̂ 
+|𝐴𝐺⃗⃗⃗⃗⃗⃗| = √32 + 12 + 12 = √11 units 
+ 
+(b) 𝐴𝐵⃗⃗⃗⃗⃗⃗ = (3 − 0)𝑖̂ + (0 − 1)𝑗̂ + (1 − 2)𝑘̂ = 3𝑖̂ − 𝑗̂ − 𝑘̂ 
+          𝐴𝐶⃗⃗⃗⃗⃗⃗ = (4 − 0)𝑖̂ + (3 − 1)𝑗̂ + (6 − 2)𝑘̂ = 4𝑖̂ + 2𝑗̂ + 4𝑘̂ 
+Area of ∆ABC = 
+1
+2 |𝐴𝐵⃗⃗⃗⃗⃗⃗ × 𝐴𝐶⃗⃗⃗⃗⃗⃗| 
+𝐴𝐵⃗⃗⃗⃗⃗⃗  ×  𝐴𝐶⃗⃗⃗⃗⃗⃗ = |
+𝑖̂ 𝑗̂  𝑘̂
+3 −1 −1
+4 2 4
+| = −2𝑖̂ − 16 𝑗̂  + 10 𝑘̂ and |𝐴𝐵⃗⃗⃗⃗⃗⃗ × 𝐴𝐶⃗⃗⃗⃗⃗⃗| = 6√10 
+Hence area of ∆ABC = 
+1
+2 |𝐴𝐵⃗⃗⃗⃗⃗⃗ × 𝐴𝐶⃗⃗⃗⃗⃗⃗| = 3√10 sq units 
+ 
+OR  
+(ii) Let 𝑎⃗ = 2𝑥2𝑖̂ + 3𝑥𝑗̂ + 𝑘̂ and 𝑏⃗⃗ = 𝑖̂ − 2𝑗̂ + 𝑥2𝑘̂ 
+∵ angle between the vectors is obtuse 
+⇒ cos 𝜃 < 0 
+⇒ 
+𝑎⃗⃗ .𝑏⃗⃗
+|𝑎⃗⃗ | | 𝑏⃗⃗| < 0 
+⇒ 𝑎⃗ . 𝑏⃗⃗ < 0 
+⇒ 2𝑥2 − 6𝑥 + 𝑥2 < 0 
+ 
+
+ 
+---------------------------------------------------------------------------------------------------------------------- 
+ISC (CLASS XII) SPECIMEN ANSWER KEY 2026 
+12 
+⇒ 3𝑥(𝑥 − 2) < 0 
+⇒ 0 < 𝑥 < 2. i.e. 𝑥 ∈ (0,2) 
+ 
+ 
+Question 17 [4] 
+(i) Let 𝑥+3 5 = 𝑦−1 2 = 𝑧+4 3 = 𝜆. 
+∴𝐷(5𝜆 − 3,2𝜆 + 1,3𝜆 − 4) 
+Dr of AD ⟨5𝜆 − 3,2𝜆 − 1,3𝜆 − 7⟩ and Dr of given line L ⟨5,2,3⟩ 
+AD ⊥ L, so 5(5𝜆 − 3) + 2(2𝜆 − 1) + 3(3𝜆 − 7) = 0 ⇒ 𝜆 = 1 
+Coordinates of D are (2, 3, −1) 
+AD = √(2 − 0)2 + (3 − 2)2 + (−1 − 3)2 = √21 
+Area of ∆ABC = 
+1
+2 × 𝐵𝐶 × 𝐴𝐷 =
+1
+2 × 5 × √21 =
+5
+2 √21 sq. units 
+ 
+ 
+OR  
+(ii) Method-I 
+Let the equation of the plane be 𝑎(𝑥 − 𝑥1) + 𝑏(𝑦 − 𝑦1) + 𝑐(𝑧 − 𝑧1) = 0 is passing 
+through (−1, 0, 2) 
+⇒𝑎(𝑥 + 1) + 𝑏 (𝑦 – 0) + 𝑐 (𝑧 – 2) = 0………………………..(1) 
+Given line 
+𝑥−0
+−2 =
+𝑦−1
+3 =
+𝑧−1
+−1  passing through (0, 1, 1) and having d.r. ⟨−2, 3, −1⟩ 
+ Since the plane contains the line and the point 
+⇒𝑎 (1) + 𝑏 (1) + 𝑐 (1 – 2) =0 ⇒ 𝑎 + 𝑏 – 𝑐 = 0……(2) 
+Also the line and normal to the plane are perpendicular  
+⇒– 2𝑎 + 3 𝑏 – 𝑐 = 0…………….(3) 
+Solving (2) and (3)  
+𝑎
+2 =
+𝑏
+3 =
+𝑐
+5 = 𝑘 
+Hence required equation of the plane is 
+⇒2(𝑥 + 1) + 3(𝑦 − 0) + 5(𝑧 − 2) = 0 
+⇒ 2𝑥 + 3𝑦 + 5𝑧 − 8 = 0 
+Method –II 
+Let the equation of the plane be 𝑎(𝑥 − 𝑥1) + 𝑏(𝑦 − 𝑦1) + 𝑐(𝑧 − 𝑧1) = 0 is passing 
+through (−1, 0, 2) 
+⇒𝑎(𝑥 + 1) + 𝑏 (𝑦 – 0) + 𝑐 (𝑧 – 2) = 0………………………..(1) 
+Given line 
+𝑥−0
+−2 =
+𝑦−1
+3 =
+𝑧−1
+−1  passing through (0, 1, 1) and having d.r. ⟨−2, 3, −1⟩ 
+ Since the plane contains the line and the point 
+⇒𝑎 (1) + 𝑏 (1) + 𝑐 (1 – 2) =0 ⇒ 𝑎 + 𝑏 – 𝑐 = 0……(2) 
+Also, the line and normal to the plane are perpendicular  
+⇒ – 2𝑎 + 3 𝑏 – c = 0…………….(3) 
+Hence required equation of the plane is 
+|
+𝑥 + 1 𝑦 𝑧 − 2
+1 1 −1
+−2 3 −1
+| = 0 
+ 
+ 
+---------------------------------------------------------------------------------------------------------------------- 
+ISC (CLASS XII) SPECIMEN ANSWER KEY 2026 
+13 
+⇒2(𝑥 + 1) + 3(𝑦 − 0) + 5(𝑧 − 2) = 0 
+⇒ 2𝑥 + 3𝑦 + 5𝑧 − 8 = 0 
+ 
+ 
+Question 18 [4] 
+The required area is in two parts – one part above the 𝑥 -axis and the other below the 𝑥 -
+axis. 
+𝐴 = ∫ 𝑦 𝑑𝑥
+4
+0
++ ∫ −𝑦 𝑑𝑥
+5
+4
+= ∫ 𝑥(4 − 𝑥) 𝑑𝑥
+4
+0
++ ∫ 𝑥(𝑥 − 4) 𝑑𝑥
+5
+4
+  
+   = [2𝑥2 − 𝑥3
+3 ] 0
+4
++ [
+𝑥3
+3 − 2𝑥2] 4
+5
+ = (32 −
+64
+3 ) + (
+125
+3 − 50) − (
+64
+3 − 32) 
+    =
+32
+3 −
+25
+3 +
+32
+3 = 13 sq units 
+ 
+ 
+SECTION C - 15 MARKS 
+Question 19 [5] 
+(i) (b) or MC = AC  
+(ii) (b) or Both statements are true but Statement 2 is not the correct explanation of 
+Statement 1. 
+ 
+(iii) Given:𝑥̅ = 53, 𝑦 ̅ = 28,   𝑏𝑦𝑥 =  −1.2, 𝑏𝑥𝑦 =  −0.3 
+Using, 𝑟2 =   𝑏𝑦𝑥 × 𝑏𝑥𝑦 
+                 =  −1.2 × −0.3 = 0.36 
+⇒ 𝑟 =  −0.6 
+Ans : − 0 ∙ 6 
+ 
+(iv) Given , 𝑅(𝑥) =  36𝑥 + 3𝑥2 + 5 
+          ⇒ 𝑀𝑅 =  𝑑 𝑑𝑥 (36𝑥 + 3𝑥2 + 5) 
+        =  36 + 6 𝑥 
+∴𝑀𝑅(𝑥 = 5) =  66  
+Ans: 66 
+ 
+ 
+---------------------------------------------------------------------------------------------------------------------- 
+ISC (CLASS XII) SPECIMEN ANSWER KEY 2026 
+14 
+(v) Given 𝐶(𝑥) =  210𝑥 + 7000 , 𝑅(𝑥) =  280𝑥 
+Minimum number must be sold daily when 𝑅(𝑥) =  𝐶(𝑥) 
+⇒210𝑥 + 7000 =  280𝑥 
+⇒70𝑥 = 7000 
+⇒𝑥 = 100.  
+∴Minimum number that must be sold is 100. 
+Ans: 100 
+ 
+   
+Question 20 [2] 
+(i) 𝐶(𝑥) = 4000 + 14𝑥 − 0.04𝑥2 
+⇒𝐶′(𝑥) = 14 − 0.08𝑥 
+Now, 𝐶′(𝑥) = 0 ⇒ 14 = 0.08𝑥 ⇒ 𝑥 = 175 
+𝐶′′(𝑥) = −0.08 < 0 
+∴C (𝑥) will be maximum at 𝑥 = 175. 
+As per question, we have to minimise the maintenance cost. 
+Since 𝑥 can be 0 to 500 apartments,  
+𝐶(0) = 4000 + 14 × 0 − 0.04 × (0)2 = 4000 
+𝐶(500) = 4000 + 14 × 500 − 0.04 × (500)2 = 1000 
+∴The complex must have 500 apartments to minimise the maintenance cost. 
+ 
+OR  
+(ii) Given, 𝑥 = 100 − 4𝑝 
+⇒𝑝 =
+100 − 𝑥
+4  
+∴𝑅(𝑥)  =  𝑝𝑥 =  
+100𝑥 − 𝑥2
+4  
+⇒𝑀𝑅 =
+𝑑
+𝑑𝑥 (
+100𝑥−𝑥2
+4 ) =
+100−2𝑥
+4      
+∵MR = 0   
+∴𝑥 = 50 
+ 
+ 
+ 
+Question 21 [4] 
+𝑥̅ =
+∑ 𝑥
+𝑛 = 170, 𝑦 ̅ =
+∑ 𝑦
+𝑛 = 192,  
+  𝑏𝑦𝑥 =  𝑟 𝜎𝑦 𝜎𝑥 = 0.6 × 20 60 = 0.2 
+Regression equation 𝑦 on 𝑥 is  
+𝑦 − 192 = 0.2(𝑥 − 170) 
+ 
+ 
+---------------------------------------------------------------------------------------------------------------------- 
+ISC (CLASS XII) SPECIMEN ANSWER KEY 2026 
+15 
+⇒𝑦 − 192 = 0.2𝑥 − 34 
+⇒ 𝑦 = 0.2𝑥 + 158 
+Putting, 𝑥 = 200 
+⇒𝑦 =  0.2(200) + 158 = 198 
+∴Expenditure on food and entertainment = ₹ 198. 
+ 
+ 
+ 
+Question 22 [4] 
+(i) (a) From graph, corner points are: A (0, 60), B (10, 50), C (20,0), D (0, 0)  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+(b) 𝑍 = 𝑝𝑥 + 𝑞𝑦 
+Given, Z is maximum at (0, 60) and (10, 50) 
+∴0. 𝑝 + 60. 𝑝 = 10. 𝑝 + 50. 𝑞 
+⇒10𝑝 = 10𝑞  
+⇒ 𝑝 = 𝑞  
+So, there can be infinite number of optimal solutions. 
+ 
+ OR  
+(ii) (a) Equation of line AD: 𝑥
+25 + 𝑦 20 = 1 ⇒ 2𝑥 + 𝑦 = 50 
+Equation of line EC: 
+𝑥
+40 + 𝑦 20 = 1 ⇒ 𝑥 + 2𝑦 = 40 
+As origin lies in the region, 2𝑥 + 𝑦 ≤ 50 and 𝑥 + 2𝑦 ≤ 40 
+Therefore, the constraints are,  
+2𝑥 + 𝑦 ≤ 50 
+𝑥 + 2𝑦 ≤ 40 
+𝑥 ≥ 0, 𝑦 ≥ 0 
+ 
+(b) Solving simultaneously, the coordinate of B is (20, 10).  
+(c) The corner points are 𝑂(0,0), 𝐶(0,20), 𝐵(20,10) and 𝐴(25,0). 
+At O, Z = 0 
+At C, Z = 20 
+At B, Z = 30 
+At A, Z = 25 
+∴Maximum value of Z is 30. 
+ 
+ 
+

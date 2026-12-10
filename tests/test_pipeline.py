@@ -65,10 +65,12 @@ class TestPdfHeader(unittest.TestCase):
         import audit_phase3_integrity as audit
 
         good = sorted(glob.glob(os.path.join(LIB_DIR, "03_previous_year_papers", "*/*/*.pdf")))
-        bad = sorted(glob.glob(os.path.join(LIB_DIR, "01_syllabus_and_regulations", "*/ISC_Syllabus_*.pdf")))
+        # Remaining HTML placeholders (2026 specimen 801 slot still holds a
+        # saved error page; syllabuses were replaced with real PDFs 2026-12-10)
+        bad = sorted(glob.glob(os.path.join(
+            LIB_DIR, "02_specimen_papers", "801_english_language", "ISC_Specimen_Paper_English_Language_801.pdf")))
         self.assertTrue(good and bad)
         self.assertTrue(audit.check_pdf_header(good[0]))
-        # 302 KB syllabus slots hold saved HTML error pages, not PDFs (see troubleshoot.md 5.2)
         self.assertFalse(audit.check_pdf_header(bad[0]))
 
 
@@ -88,6 +90,42 @@ class TestParseQuestions(unittest.TestCase):
         self.assertEqual(questions[0]["section"], "Section A")
         self.assertEqual(questions[0]["marks"], 2)
         self.assertEqual(questions[0]["question_number"], "1")
+
+    def test_instructions_and_answer_key_are_not_questions(self):
+        # Real specimen papers (SQP+AK): numbered instructions precede
+        # SECTION A; the combined file appends an ANSWER KEY half.
+        # Neither may be parsed as questions (troubleshoot.md 5.4).
+        import extract_phase4_questions as extract
+
+        text = (
+            "Instructions to Candidates\n"
+            "1. You are allowed an additional fifteen minutes for reading.\n"
+            "2. You must NOT start writing during reading time.\n"
+            "SECTION A\n"
+            "Question 1\n"
+            "Define electric flux. [1]\n"
+            "Question 2\n"
+            "State Gauss's law. [2]\n"
+            "ISC (CLASS XII) SPECIMEN ANSWER KEY 2026\n"
+            "ANSWER KEY\n"
+            "SECTION A\n"
+            "Question 1\n"
+            "Solution text that must not be parsed.\n"
+        )
+        questions = extract.parse_questions_from_text(text, "DOC-SPEC-26-861", "861", 2026)
+        self.assertEqual([q["question_number"] for q in questions], ["1", "2"])
+        self.assertNotIn("allowed", questions[0]["question_text"])
+        self.assertNotIn("Solution", " ".join(q["question_text"] for q in questions))
+
+    def test_question_bearing_type_scope(self):
+        # Syllabuses / pupil analyses are reference text, never parsed for
+        # questions (their numbered lists are aims/units, not questions).
+        import extract_phase4_questions as extract
+
+        self.assertNotIn("official_syllabus", extract.QUESTION_BEARING_TYPES)
+        self.assertNotIn("pupil_performance", extract.QUESTION_BEARING_TYPES)
+        self.assertIn("specimen_paper", extract.QUESTION_BEARING_TYPES)
+        self.assertIn("previous_year_paper", extract.QUESTION_BEARING_TYPES)
 
 
 class TestClassifySkill(unittest.TestCase):
