@@ -253,3 +253,14 @@ Migrated and extended 2026-12-10 from the original `TROUBLESHOOTING.md` (now a r
 ---
 
 *Last updated 2026-12-10 alongside the CWD-independence + viewer-Pages repair, the official-PDF replacement passes (§5.1/§5.4: 29 official PDFs, 222 documents / 203 verified / 1,458 questions), and the first full `run_pipeline.py` rerun (§1.6). Add an entry whenever a problem costs more than 15 minutes to diagnose.*
+
+
+---
+
+## 8. githubfixer verification pass (2026-12-12)
+
+### 8.1 Thin lint workflow added alongside the full CI pipeline
+- **Problem:** CI existed (`.github/workflows/ci.yml`) but there was no lightweight `lint.yml` gate; syntax regressions only surfaced inside the full pipeline run.
+- **Cause:** the original repair pass optimised for one comprehensive workflow.
+- **Fix:** added `.github/workflows/lint.yml` (byte-compile plus the existing the existing unit/smoke tests) so a fast, focused check runs on every push and pull request next to the full pipeline, which still regenerates outputs.
+- Re-verified in the 2026-12-12 githubfixer pass across all 11 assigned repositories; see the lint workflow runs for the live result.
